@@ -1,0 +1,37 @@
+table Stappen
+	lineageTag: 3d7eb236-c3cb-4416-ae4a-d22379e0e79a
+
+	column volgorde
+		formatString: 0
+		lineageTag: 7c63850e-453b-4d1c-855a-03355cd56f55
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [volgorde]
+
+		annotation SummarizationSetBy = Automatic
+
+	column stap
+		lineageTag: cb190c35-3250-4d9b-81c1-4b61b1fdfbda
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [stap]
+		sortByColumn: volgorde
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Stappen = calculated
+		mode: import
+		source =
+				
+				DATATABLE (
+				    "volgorde", INTEGER,
+				    "stap", STRING,
+				    {
+				        { 1, "Ruwe spend" },
+				        { 2, "Sonicatiecontainer (aantalfout)" },
+				        { 3, "Overige gesignaleerd (S1–S4)" }
+				    }
+				)
+
+	annotation PBI_Id = 6ceb25f8e01d4364b7f8ab988cb260ca
+

@@ -1,0 +1,451 @@
+table factLabDisposables
+	lineageTag: 9b2539b7-99c7-40b4-a8c6-53026d23822e
+
+	column Column1
+		dataType: int64
+		formatString: 0
+		lineageTag: b0b90ee6-6b56-4d19-a568-1d7046a668f4
+		summarizeBy: sum
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	column omschrijving
+		dataType: string
+		lineageTag: a72e209a-6629-43d0-b3e6-7ca98968e5c9
+		summarizeBy: none
+		sourceColumn: omschrijving
+
+		annotation SummarizationSetBy = Automatic
+
+	column artikelnummer
+		dataType: string
+		lineageTag: 0c6b411e-7968-439c-b9f9-50ca7a1551de
+		summarizeBy: none
+		sourceColumn: artikelnummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column verpakking_besteld
+		dataType: int64
+		formatString: 0
+		lineageTag: 230f5c12-2101-42f4-9e60-760f2244eee2
+		summarizeBy: sum
+		sourceColumn: verpakking_besteld
+
+		annotation SummarizationSetBy = Automatic
+
+	column UMC
+		dataType: string
+		lineageTag: 9f1d91a3-e3d6-4b1d-ba26-91a4649ad5b2
+		summarizeBy: none
+		sourceColumn: UMC
+
+		annotation SummarizationSetBy = Automatic
+
+	column type_verpakking
+		dataType: string
+		lineageTag: 687991cd-389b-4ba9-9d83-fc6575a03e31
+		summarizeBy: none
+		sourceColumn: type_verpakking
+
+		annotation SummarizationSetBy = Automatic
+
+	column prijs_per_verpakking
+		dataType: double
+		lineageTag: a9ce8549-0e13-484d-8e6f-43d4eb5056da
+		summarizeBy: sum
+		sourceColumn: prijs_per_verpakking
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column leverancier
+		dataType: string
+		lineageTag: 729783f1-60cf-45db-8734-6d46726d5d8d
+		summarizeBy: none
+		sourceColumn: leverancier
+
+		annotation SummarizationSetBy = Automatic
+
+	column found_in_database
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 63c893b6-b874-465c-9d72-719b9e429c9f
+		summarizeBy: none
+		sourceColumn: found_in_database
+
+		annotation SummarizationSetBy = Automatic
+
+	column artikelnummer_cleaned
+		dataType: string
+		lineageTag: 59c356b1-158f-4871-84de-83377c9c737c
+		summarizeBy: none
+		sourceColumn: artikelnummer_cleaned
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unnamed: 0.1_db'
+		dataType: int64
+		formatString: 0
+		lineageTag: bdd1bd23-56d3-4cfd-a7c1-03c4b93aa550
+		summarizeBy: sum
+		sourceColumn: Unnamed: 0.1_db
+
+		annotation SummarizationSetBy = Automatic
+
+	column inhoud_gram_db
+		dataType: string
+		lineageTag: ba3b73c6-1b42-4bcf-acd2-5703e17f6585
+		summarizeBy: none
+		sourceColumn: inhoud_gram_db
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_gesteriliseerd_db
+		dataType: string
+		lineageTag: cd2480a4-3b29-4af1-9af3-fb3293d16526
+		summarizeBy: none
+		sourceColumn: is_gesteriliseerd_db
+
+		annotation SummarizationSetBy = Automatic
+
+	column categorie
+		dataType: string
+		lineageTag: dad9ba65-0a2b-4f95-b812-f8518b381354
+		summarizeBy: none
+		sourceColumn: categorie
+
+		annotation SummarizationSetBy = Automatic
+
+	column verpakkingssoort_regex_db
+		dataType: string
+		lineageTag: 5c900155-e70d-464c-956b-acffcd1160bf
+		summarizeBy: none
+		sourceColumn: verpakkingssoort_regex_db
+
+		annotation SummarizationSetBy = Automatic
+
+	column proxy_product_db
+		dataType: string
+		lineageTag: 2e0b3e09-e501-492b-be7a-c241aa665882
+		summarizeBy: none
+		sourceColumn: proxy_product_db
+
+		annotation SummarizationSetBy = Automatic
+
+	column omschrijving_preprocessed
+		dataType: string
+		lineageTag: d6559d5f-3d8b-449a-afb7-c0fa9c69d50b
+		summarizeBy: none
+		sourceColumn: omschrijving_preprocessed
+
+		annotation SummarizationSetBy = Automatic
+
+	column predicted_label
+		dataType: string
+		lineageTag: 5ff6b1ef-09b9-4e83-b188-b9cfccb25b4f
+		summarizeBy: none
+		sourceColumn: predicted_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column predicted_confidence
+		dataType: string
+		lineageTag: fe77f1de-d056-4c82-a137-d17203d299f2
+		summarizeBy: none
+		sourceColumn: predicted_confidence
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_included
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 226b0bc3-7268-4acf-bd25-bb33287bd2fe
+		summarizeBy: none
+		sourceColumn: is_included
+
+		annotation SummarizationSetBy = Automatic
+
+	column verpakkingssoort_regex
+		dataType: string
+		lineageTag: 7ccb119f-30e9-4e3f-8399-839ec087e60f
+		summarizeBy: none
+		sourceColumn: verpakkingssoort_regex
+
+		annotation SummarizationSetBy = Automatic
+
+	column materialen_totaal
+		dataType: string
+		lineageTag: a4adb417-bcf0-4c13-883f-135fbee0e887
+		summarizeBy: none
+		sourceColumn: materialen_totaal
+
+		annotation SummarizationSetBy = Automatic
+
+	column volume_origineel
+		dataType: string
+		lineageTag: 2a88d02a-a7e1-4659-9906-3848472cda5f
+		summarizeBy: none
+		sourceColumn: volume_origineel
+
+		annotation SummarizationSetBy = Automatic
+
+	column volume_ml_final
+		dataType: double
+		lineageTag: 50e3ee75-524f-4204-ad2e-a91ee48df7d0
+		summarizeBy: sum
+		sourceColumn: volume_ml_final
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column grootte_regex
+		dataType: double
+		lineageTag: d9b05c6d-cff9-48ee-86f6-0101c4ac284d
+		summarizeBy: sum
+		sourceColumn: grootte_regex
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column grootte_eenheid_regex
+		dataType: string
+		lineageTag: 8f3156ed-cca6-4c07-b34e-1348b8f20a40
+		summarizeBy: none
+		sourceColumn: grootte_eenheid_regex
+
+		annotation SummarizationSetBy = Automatic
+
+	column grootte_afmetingen
+		dataType: string
+		lineageTag: 160833fd-c17f-4c38-9df5-079e13d3af28
+		summarizeBy: none
+		sourceColumn: grootte_afmetingen
+
+		annotation SummarizationSetBy = Automatic
+
+	column recategorized
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: a6933025-c9b6-48e7-a7c7-b67b64ed5cd7
+		summarizeBy: none
+		sourceColumn: recategorized
+
+		annotation SummarizationSetBy = Automatic
+
+	column omschrijving_hc
+		dataType: string
+		lineageTag: 001e58b5-a042-42e9-8f15-f35fc4fe232d
+		summarizeBy: none
+		sourceColumn: omschrijving_hc
+
+		annotation SummarizationSetBy = Automatic
+
+	column artikelnummer_hc
+		dataType: string
+		lineageTag: 97c218f7-d054-47f1-92f7-31e790fa9c02
+		summarizeBy: none
+		sourceColumn: artikelnummer_hc
+
+		annotation SummarizationSetBy = Automatic
+
+	column categorie_hc
+		dataType: string
+		lineageTag: e4ae3cf5-b278-4cc6-b518-d83f94101433
+		summarizeBy: none
+		sourceColumn: categorie_hc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Handmatige correctie'
+		dataType: string
+		lineageTag: 7a4413ea-630c-4177-91bc-ad02cb9e2d04
+		summarizeBy: none
+		sourceColumn: Handmatige correctie
+
+		annotation SummarizationSetBy = Automatic
+
+	column stuks_per_verpakking_final
+		dataType: int64
+		formatString: 0
+		lineageTag: 4710ed61-7aa7-40c0-a230-493a80d54e56
+		summarizeBy: sum
+		sourceColumn: stuks_per_verpakking_final
+
+		annotation SummarizationSetBy = Automatic
+
+	column spv_final_source
+		dataType: string
+		lineageTag: ae88d5ed-7a4c-4eca-8f51-9b87eb6170a9
+		summarizeBy: none
+		sourceColumn: spv_final_source
+
+		annotation SummarizationSetBy = Automatic
+
+	column spv_info
+		dataType: string
+		lineageTag: 01053cec-33fb-40e9-a5f3-8ad8fb18ea4c
+		summarizeBy: none
+		sourceColumn: spv_info
+
+		annotation SummarizationSetBy = Automatic
+
+	column milieu_impact
+		dataType: double
+		lineageTag: b77f3eec-eec5-4d6d-a357-9245bb3f8df7
+		summarizeBy: sum
+		sourceColumn: milieu_impact
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column proxy_product
+		dataType: string
+		lineageTag: a2f5ec3e-0343-4582-a805-391bedc8b5d2
+		summarizeBy: none
+		sourceColumn: proxy_product
+
+		annotation SummarizationSetBy = Automatic
+
+	column gewicht_per_stuk
+		dataType: double
+		lineageTag: b4198b6d-14ea-407e-8baf-19ba47efb7e6
+		summarizeBy: sum
+		sourceColumn: gewicht_per_stuk
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column materialen
+		dataType: string
+		lineageTag: e7e10bd9-6c11-4943-9b83-7137929a8586
+		summarizeBy: none
+		sourceColumn: materialen
+
+		annotation SummarizationSetBy = Automatic
+
+	column stuks_totaal
+		dataType: int64
+		formatString: 0
+		lineageTag: 42d8ce3b-d62a-481e-8a10-04c72c3de6fa
+		summarizeBy: sum
+		sourceColumn: stuks_totaal
+
+		annotation SummarizationSetBy = Automatic
+
+	column prijs_per_stuk
+		dataType: double
+		lineageTag: 022f868c-02f6-4f9e-8413-0fd65d7ca6ae
+		summarizeBy: sum
+		sourceColumn: prijs_per_stuk
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column prijs_per_stuk_median
+		dataType: double
+		lineageTag: fd0f818b-d0e0-4ec0-8671-1e45fc07d594
+		summarizeBy: sum
+		sourceColumn: prijs_per_stuk_median
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column sterke_afwijking_median_pps_50x
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: a976fb1c-16ad-48f2-a840-9ae245d162ee
+		summarizeBy: none
+		sourceColumn: sterke_afwijking_median_pps_50x
+
+		annotation SummarizationSetBy = Automatic
+
+	column prijs_verpakking_dichterbij_median
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: f4680155-ad65-40cb-8c1a-c1b645e3685b
+		summarizeBy: none
+		sourceColumn: prijs_verpakking_dichterbij_median
+
+		annotation SummarizationSetBy = Automatic
+
+	column steriliteit_final
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: bb99db7b-2142-4e90-82f6-fd41fb517994
+		summarizeBy: none
+		sourceColumn: steriliteit_final
+
+		annotation SummarizationSetBy = Automatic
+
+	column milieu_impact_steriel_alle_stuks
+		dataType: double
+		lineageTag: 1e19ec99-80cf-44ac-861b-8c667a581133
+		summarizeBy: sum
+		sourceColumn: milieu_impact_steriel_alle_stuks
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column milieu_impact_totaal
+		dataType: double
+		lineageTag: 841b1edf-71e2-4683-aa82-5c6268ddd473
+		summarizeBy: sum
+		sourceColumn: milieu_impact_totaal
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column milieu_impact_steriel_totaal
+		dataType: double
+		lineageTag: 68c93749-fd80-4a25-b153-25278d418643
+		summarizeBy: sum
+		sourceColumn: milieu_impact_steriel_totaal
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column _regel_prijs = factLabDisposables[prijs_per_stuk] * factLabDisposables[stuks_totaal]
+		lineageTag: 9f417636-bc91-46dc-b973-e053be388292
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column _regel_prijs2 = ```
+			factLabDisposables[verpakking_besteld] * factLabDisposables[prijs_per_verpakking] 
+			```
+		lineageTag: 146713fd-00c4-41f6-85fe-d6e4d00c4b6c
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition factLabDisposables = m
+		mode: import
+		source =
+				let
+				    Bron = Excel.Workbook(File.Contents("C:\Users\ian_a\Projects\UMCG-scope3\00_raw\Output_LabDisposables_final_060826_UMCG2024.xlsx"), null, true),
+				    Blad1_Sheet = Bron{[Item="Blad1",Kind="Sheet"]}[Data],
+				    #"Headers met verhoogd niveau" = Table.PromoteHeaders(Blad1_Sheet, [PromoteAllScalars=true]),
+				    #"Type gewijzigd" = Table.TransformColumnTypes(#"Headers met verhoogd niveau",{{"Column1", Int64.Type}, {"omschrijving", type text}, {"artikelnummer", type any}, {"verpakking_besteld", Int64.Type}, {"UMC", type text}, {"type_verpakking", type text}, {"prijs_per_verpakking", type number}, {"leverancier", type text}, {"found_in_database", type logical}, {"artikelnummer_cleaned", type text}, {"Unnamed: 0.1_db", Int64.Type}, {"inhoud_gram_db", type any}, {"is_gesteriliseerd_db", type text}, {"categorie", type text}, {"verpakkingssoort_regex_db", type text}, {"proxy_product_db", type any}, {"omschrijving_preprocessed", type text}, {"predicted_label", type any}, {"predicted_confidence", type any}, {"is_included", type logical}, {"verpakkingssoort_regex", type text}, {"materialen_totaal", type text}, {"volume_origineel", type text}, {"volume_ml_final", type number}, {"grootte_regex", type number}, {"grootte_eenheid_regex", type text}, {"grootte_afmetingen", type text}, {"recategorized", type logical}, {"omschrijving_hc", type any}, {"artikelnummer_hc", type any}, {"categorie_hc", type any}, {"Handmatige correctie", type any}, {"stuks_per_verpakking_final", Int64.Type}, {"spv_final_source", type text}, {"spv_info", type text}, {"milieu_impact", type number}, {"proxy_product", type text}, {"gewicht_per_stuk", type number}, {"materialen", type text}, {"stuks_totaal", Int64.Type}, {"prijs_per_stuk", type number}, {"prijs_per_stuk_median", type number}, {"sterke_afwijking_median_pps_50x", type logical}, {"prijs_verpakking_dichterbij_median", type logical}, {"steriliteit_final", type logical}, {"milieu_impact_steriel_alle_stuks", type number}, {"milieu_impact_totaal", type number}, {"milieu_impact_steriel_totaal", type number}})
+				in
+				    #"Type gewijzigd"
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

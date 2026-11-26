@@ -1,0 +1,4 @@
+relationship c5c88d0a-c0fd-5d80-fdd4-09f17884ffac
+	fromColumn: totaalspend.'Boek.datum'
+	toColumn: dimKalender.Datum
+

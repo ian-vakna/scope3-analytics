@@ -1,0 +1,112 @@
+table _Measures
+	lineageTag: e30587f4-978b-41ae-8e38-7154e8d8a83b
+
+	measure 'Spend proportie met milieu impact' = ```
+			
+			VAR totaal = SUM(factLabDisposables[_regel_prijs])
+			VAR met_impact = CALCULATE( SUM(factLabDisposables[_regel_prijs]), NOT ISBLANK( factLabDisposables[milieu_impact_totaal] ) )
+			VAR result = DIVIDE( met_impact, totaal ) 
+			RETURN result
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 20ff5759-1cd0-467b-a33c-66709e811f2d
+
+	measure 'Spend proportie per leverancier' = ```
+			
+			VAR totaal = CALCULATE( SUM(factLabDisposables[_regel_prijs]), REMOVEFILTERS( factLabDisposables[leverancier] ) )
+			VAR leverancier = SUM(factLabDisposables[_regel_prijs])
+			VAR result = DIVIDE( leverancier, totaal ) 
+			RETURN result
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 1361350f-dcb5-417f-92d7-4971da1c8ddb
+
+	measure 'Waterval bedrag foute data' =
+			
+			VAR Ruw          = SUM ( '03a_regels_signalen'[spend] )
+			VAR Sonicatie    = CALCULATE ( SUM ( '03a_regels_signalen'[spend] ), '03a_regels_signalen'[signaalgroep] = "sonicatiecontainer (aantalfout)" )
+			VAR Gesignaleerd = CALCULATE ( SUM ( '03a_regels_signalen'[spend] ), '03a_regels_signalen'[signaalgroep] = "gesignaleerd S1–S4" )
+			RETURN
+			    IF (
+			        ISINSCOPE ( Stappen[stap] ),
+			        SWITCH (
+			            SELECTEDVALUE ( Stappen[stap] ),
+			            "Ruwe spend",                      Ruw,
+			            "Sonicatiecontainer (aantalfout)", -Sonicatie,
+			            "Overige gesignaleerd (S1–S4)",    -Gesignaleerd
+			        ),
+			        Ruw - Sonicatie - Gesignaleerd          -- totaalbalk: spend zonder signaal
+			    )
+		formatString: "€"\ #,0.00;-"€"\ #,0.00;"€"\ #,0.00
+		lineageTag: 692acb9e-601a-4a07-a9bf-1ca57ce8a778
+
+	measure '% spend' =
+			
+			VAR Totaal = SUM ( '03a_regels_signalen'[spend] )
+			VAR Spend =
+			    SWITCH (
+			        SELECTEDVALUE ( Signalen[signaal] ),
+			        "S1 top-spend",             CALCULATE ( SUM ( '03a_regels_signalen'[spend] ), '03a_regels_signalen'[s1_top_spend] = TRUE () ),
+			        "S2 afwijkend van artikel", CALCULATE ( SUM ( '03a_regels_signalen'[spend] ), '03a_regels_signalen'[s2_afwijkend_artikel] = TRUE () ),
+			        "S3 afwijkend in groep",    CALCULATE ( SUM ( '03a_regels_signalen'[spend] ), '03a_regels_signalen'[s3_afwijkend_groep] = TRUE () ),
+			        "S4 extreem aantal",        CALCULATE ( SUM ( '03a_regels_signalen'[spend] ), '03a_regels_signalen'[s4_extreem_aantal] = TRUE () ),
+			        "S5 prijs € 0",             CALCULATE ( SUM ( '03a_regels_signalen'[spend] ), '03a_regels_signalen'[s5_prijs_nul] = TRUE () )
+			    )
+			RETURN DIVIDE ( Spend, Totaal )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 90f20188-f8c4-43e6-9a24-861902728436
+
+	measure '% regels' =
+			
+			VAR Totaal = COUNTROWS ( '03a_regels_signalen' )
+			VAR Aantal =
+			    SWITCH (
+			        SELECTEDVALUE ( Signalen[signaal] ),
+			        "S1 top-spend",             CALCULATE ( COUNTROWS ( '03a_regels_signalen' ), '03a_regels_signalen'[s1_top_spend] = TRUE () ),
+			        "S2 afwijkend van artikel", CALCULATE ( COUNTROWS ( '03a_regels_signalen' ), '03a_regels_signalen'[s2_afwijkend_artikel] = TRUE () ),
+			        "S3 afwijkend in groep",    CALCULATE ( COUNTROWS ( '03a_regels_signalen' ), '03a_regels_signalen'[s3_afwijkend_groep] = TRUE () ),
+			        "S4 extreem aantal",        CALCULATE ( COUNTROWS ( '03a_regels_signalen' ), '03a_regels_signalen'[s4_extreem_aantal] = TRUE () ),
+			        "S5 prijs € 0",             CALCULATE ( COUNTROWS ( '03a_regels_signalen' ), '03a_regels_signalen'[s5_prijs_nul] = TRUE () )
+			    )
+			RETURN DIVIDE ( Aantal, Totaal )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 723d9489-79d5-42d2-91f5-6586919c9a58
+
+	measure 'spend zonder signaal' = CALCULATE( SUM('03a_regels_signalen'[spend]), '03a_regels_signalen'[aantal_signalen] = 0 )
+		formatString: #,0.00\ "€";-#,0.00\ "€";#,0.00\ "€"
+		lineageTag: b9326d07-fad6-4024-98ae-17ce2375a721
+
+	measure 'Mogelijk ontbrekende spend' =
+			
+			CALCULATE (
+			    SUM ( '03a_regels_signalen'[spend_geschat] ),
+			    '03a_regels_signalen'[s5_prijs_nul] = TRUE (),
+			    NOT ISBLANK ( '03a_regels_signalen'[spend_geschat] )
+			)
+		formatString: "€"\ #,0.00;-"€"\ #,0.00;"€"\ #,0.00
+		lineageTag: ae9a325c-136b-4775-80f5-fd42c4c93a2d
+
+	measure 'Mogelijke ontbrekende spend leverancier rank' =
+			
+			RANK (
+			    DENSE,
+			    ALLSELECTED ( '03a_regels_signalen'[leverancier_norm] ),
+			    ORDERBY ( [Mogelijk ontbrekende spend], DESC )
+			)
+		formatString: 0
+		lineageTag: 24ba8b0f-99c8-40b7-aea7-51fd24c5cb17
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Bron = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Kolom 1" = _t]),
+				    #"Type gewijzigd" = Table.TransformColumnTypes(Bron,{{"Kolom 1", type text}}),
+				    #"Kolommen verwijderd" = Table.RemoveColumns(#"Type gewijzigd",{"Kolom 1"})
+				in
+				    #"Kolommen verwijderd"
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

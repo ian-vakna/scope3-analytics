@@ -1,0 +1,85 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e96a05d417628005ca40",
+  "position": {
+    "x": 58.883861236802417,
+    "y": 399.63800904977376,
+    "z": 1000,
+    "height": 286.69683257918552,
+    "width": 368.74811463046757,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dimKalender"
+                    }
+                  },
+                  "Property": "Jaar"
+                }
+              },
+              "queryRef": "dimKalender.Jaar",
+              "nativeQueryRef": "Jaar",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dimKalender"
+                        }
+                      },
+                      "Property": "Kwartaal"
+                    }
+                  },
+                  "Function": 5
+                }
+              },
+              "queryRef": "CountNonNull(dimKalender.Kwartaal)",
+              "nativeQueryRef": "Totaal van Kwartaal"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "dimKalender"
+                      }
+                    },
+                    "Property": "Kwartaal"
+                  }
+                },
+                "Function": 5
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

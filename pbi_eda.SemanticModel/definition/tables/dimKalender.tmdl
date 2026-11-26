@@ -1,0 +1,350 @@
+table dimKalender
+	lineageTag: 2ad06c21-172f-49e0-8400-05c8fac3ca0e
+	dataCategory: Time
+
+	column Datum
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: ee13c186-984d-4cec-8d55-89585fafc58e
+		summarizeBy: none
+		sourceColumn: Datum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column pk_datum
+		dataType: int64
+		formatString: 0
+		lineageTag: f5d51356-8dd2-4578-acd9-bbaf17c7e5b3
+		summarizeBy: none
+		sourceColumn: pk_datum
+
+		annotation SummarizationSetBy = Automatic
+
+	column weekdag_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: 53896019-f34f-4ffa-abf3-cb9f0e5b08e4
+		summarizeBy: none
+		sourceColumn: weekdag_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column maandag_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: 0410eaa7-7f1c-4473-bfe7-ce64d64e2c7f
+		summarizeBy: none
+		sourceColumn: maandag_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekdag
+		dataType: string
+		lineageTag: 3a1be7ce-7e84-4a46-ae55-4086116bbcf6
+		summarizeBy: none
+		sourceColumn: Weekdag
+		sortByColumn: weekdag_nummer
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column weekdag_afkorting
+		dataType: string
+		lineageTag: 1c1dceaa-b37a-4742-af4c-1931fa2c555b
+		summarizeBy: none
+		sourceColumn: weekdag_afkorting
+		sortByColumn: weekdag_nummer
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column week_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: fa760274-9471-435c-ba3f-a87bd89f37dc
+		summarizeBy: none
+		sourceColumn: week_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column maand_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: a67549fc-1bec-4a8e-adef-635b79c26c01
+		summarizeBy: none
+		sourceColumn: maand_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column jaar_maand_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: c5f6471b-b992-4822-8412-f60c849f94c8
+		summarizeBy: none
+		sourceColumn: jaar_maand_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column Maand
+		dataType: string
+		lineageTag: d8213df2-aa34-495b-82c7-84b1c6b458c6
+		summarizeBy: none
+		sourceColumn: Maand
+		sortByColumn: maand_nummer
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column maand_afkorting
+		dataType: string
+		lineageTag: 8ccc959e-f866-43ec-a3b1-366cf8420ee7
+		summarizeBy: none
+		sourceColumn: maand_afkorting
+		sortByColumn: maand_nummer
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column kwartaal_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: 07d1e11a-b7cb-415d-adc0-d6af08581442
+		summarizeBy: none
+		sourceColumn: kwartaal_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kwartaal
+		dataType: string
+		lineageTag: 8e2322fa-dd37-4a2d-94ef-304431f8a18a
+		summarizeBy: none
+		sourceColumn: Kwartaal
+
+		annotation SummarizationSetBy = Automatic
+
+	column tertiair_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: de1a20cd-0aba-4d51-a806-f1ca211fa96a
+		summarizeBy: none
+		sourceColumn: tertiair_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tertair
+		dataType: string
+		lineageTag: c16004ee-b849-459b-9d1a-66b384450462
+		summarizeBy: none
+		sourceColumn: Tertair
+
+		annotation SummarizationSetBy = Automatic
+
+	column jaarhelft_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: 9e28af7a-f54b-4705-bbfd-1ed607341387
+		summarizeBy: none
+		sourceColumn: jaarhelft_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column Jaarhelft
+		dataType: string
+		lineageTag: 58fe0578-fd9b-4344-9b1f-b3ee36e8fdf1
+		summarizeBy: none
+		sourceColumn: Jaarhelft
+
+		annotation SummarizationSetBy = Automatic
+
+	column Jaar
+		dataType: int64
+		formatString: 0
+		lineageTag: 90608c9b-27bf-4ee5-ac81-de97242f3c57
+		summarizeBy: none
+		sourceColumn: Jaar
+
+		annotation SummarizationSetBy = Automatic
+
+	column jaar_kort
+		dataType: string
+		lineageTag: 064c1df9-38c2-4124-a518-fc381f7c6539
+		summarizeBy: none
+		sourceColumn: jaar_kort
+
+		annotation SummarizationSetBy = Automatic
+
+	column jaar_maand_afk
+		dataType: string
+		lineageTag: 52d1cf64-49ed-4c15-8ee2-5fc0d52f21e0
+		summarizeBy: none
+		sourceColumn: jaar_maand_afk
+		sortByColumn: jaar_maand_nummer
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column jaar_kort_maand_afk
+		dataType: string
+		lineageTag: 6cbeff9b-8bf6-439a-a934-3579fdcd33e1
+		summarizeBy: none
+		sourceColumn: jaar_kort_maand_afk
+		sortByColumn: jaar_maand_nummer
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column jaar_week_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: 04f2526b-fcfa-493b-baaf-ef488ac2c3f1
+		summarizeBy: none
+		sourceColumn: jaar_week_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column jaar_kwartaal
+		dataType: string
+		lineageTag: fd0b7a0b-6696-4432-803a-63a52fd37bf9
+		summarizeBy: none
+		sourceColumn: jaar_kwartaal
+
+		annotation SummarizationSetBy = Automatic
+
+	column jaar_kwartaal_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: 7addd70c-b566-4c6d-9e20-ae280936fbe8
+		summarizeBy: none
+		sourceColumn: jaar_kwartaal_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column jaar_tertiair_nummer
+		dataType: int64
+		formatString: 0
+		lineageTag: e8c462ec-86cb-4cb4-959d-871b093cb895
+		summarizeBy: none
+		sourceColumn: jaar_tertiair_nummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column isVandaag
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 982df9ea-d55b-474c-9614-2b841e52953e
+		summarizeBy: none
+		sourceColumn: isVandaag
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Relatieve week'
+		dataType: int64
+		formatString: 0
+		lineageTag: 71a53f1e-34b8-4653-b820-f69812ddf6f6
+		summarizeBy: none
+		sourceColumn: Relatieve week
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Relatieve maand'
+		dataType: int64
+		formatString: 0
+		lineageTag: e5bde15d-a025-488b-8f1c-c1c9d00b38d6
+		summarizeBy: none
+		sourceColumn: Relatieve maand
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Relatieve kwartaal'
+		dataType: int64
+		formatString: 0
+		lineageTag: 09102c29-07e3-4a26-9f07-f2d38de3a79f
+		summarizeBy: none
+		sourceColumn: Relatieve kwartaal
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Relatieve tertiair'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3c872fc8-0015-4210-a4ad-a2c4cda2fcea
+		summarizeBy: none
+		sourceColumn: Relatieve tertiair
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Relatieve jaar'
+		dataType: int64
+		formatString: 0
+		lineageTag: abe75af4-bc92-423b-b731-1fb23562e0a8
+		summarizeBy: none
+		sourceColumn: Relatieve jaar
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dimKalender = m
+		mode: import
+		source = ```
+				let
+				    StartDate = dimKalenderStart,
+				    EndDate = #date(Date.Year(DateTime.LocalNow()), 12, 31),
+				    NumberOfDates = Duration.Days(EndDate - StartDate) + 1,
+				    Dates = List.Dates(StartDate, NumberOfDates, #duration(1,0,0,0)),
+				    #"Converted to Table" = Table.FromList(Dates, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
+				    #"Renamed Columns" = Table.RenameColumns(#"Converted to Table",{{"Column1", "Datum"}}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Renamed Columns",{{"Datum", type date}}),
+				    #"Inserted pk_datum" = Table.AddColumn(#"Changed Type", "pk_datum", each Number.From(Date.ToText([Datum], "yyyyMMdd")), Int64.Type),
+				    insert_day_number = Table.AddColumn(#"Inserted pk_datum", "weekdag_nummer", each Date.DayOfWeek([Datum]), Int64.Type),
+				    #"Inserted maandag nummer" = Table.AddColumn(insert_day_number, "maandag_nummer", each Date.Day([Datum]), Int64.Type),
+				    #"Inserted Day Name" = Table.AddColumn(#"Inserted maandag nummer", "Weekdag", each Text.Proper(Date.DayOfWeekName([Datum])), type text),
+				    #"Inserted Day Abbreviation" = Table.AddColumn(#"Inserted Day Name", "weekdag_afkorting", each Text.Start([Weekdag], 2), type text),
+				    #"Inserted Week Number" = Table.AddColumn(#"Inserted Day Abbreviation", "week_nummer", each Date.WeekOfYear([Datum]), Int64.Type),
+				    #"Inserted Month Number" = Table.AddColumn(#"Inserted Week Number", "maand_nummer", each Date.Month([Datum]), Int64.Type),
+				    #"Inserted Month Year Number" = Table.AddColumn(#"Inserted Month Number", "jaar_maand_nummer", each [maand_nummer] + Date.Year([Datum])*100, Int64.Type),
+				    #"Inserted Month Name" = Table.AddColumn(#"Inserted Month Year Number", "Maand", each Text.Proper(Date.MonthName([Datum])), type text),
+				    #"Inserted Month Abbreviation" = Table.AddColumn(#"Inserted Month Name", "maand_afkorting", each Text.Start([Maand], 3), type text),
+				    #"Inserted Quarter number" = Table.AddColumn(#"Inserted Month Abbreviation", "kwartaal_nummer", each Number.RoundUp([maand_nummer]/3), Int64.Type),
+				    #"Inserted Quarter" = Table.AddColumn(#"Inserted Quarter number", "Kwartaal", each "Q" & Text.From([kwartaal_nummer]), type text),
+				    #"Inserted Third" = Table.AddColumn(#"Inserted Quarter", "tertiair_nummer", each Number.RoundUp([maand_nummer]/4), Int64.Type),
+				    #"Inserted tertair" = Table.AddColumn(#"Inserted Third", "Tertair", each "T" & Text.From([tertiair_nummer]), type text),
+				    #"Inserted Half" = Table.AddColumn(#"Inserted tertair", "jaarhelft_nummer", each Number.RoundUp([maand_nummer]/6), Int64.Type),
+				    #"Inserted jaarhelft" = Table.AddColumn(#"Inserted Half", "Jaarhelft", each "H" & Text.From([jaarhelft_nummer]), type text),
+				    #"Inserted Year" = Table.AddColumn(#"Inserted jaarhelft", "Jaar", each Date.Year([Datum]), Int64.Type),
+				    #"Inserted jaar kort" = Table.AddColumn(#"Inserted Year", "jaar_kort", each "'" & Text.End(Number.ToText([Jaar]), 2), type text),
+				    #"Inserted Year month abbr" = Table.AddColumn(#"Inserted jaar kort", "jaar_maand_afk", each Text.From([Jaar]) & " " & [maand_afkorting], type text),
+				    #"Inserted jaar kort maand afk" = Table.AddColumn(#"Inserted Year month abbr", "jaar_kort_maand_afk", each [jaar_kort] & " " & [maand_afkorting], type text),
+				    #"Inserted year week number" = Table.AddColumn(#"Inserted jaar kort maand afk", "jaar_week_nummer", each Number.From(Text.From([Jaar]) & ( if [week_nummer] > 9 then Text.From([week_nummer]) else "0" & Text.From([week_nummer]) )), Int64.Type),
+				    #"Inserted Year quarter" = Table.AddColumn(#"Inserted year week number", "jaar_kwartaal", each Text.From([Jaar]) & " " & [Kwartaal], type text),
+				    #"Inserted Year quarter number" = Table.AddColumn(#"Inserted Year quarter", "jaar_kwartaal_nummer", each Number.From(Text.From([Jaar]) & Text.From([kwartaal_nummer])), Int64.Type),
+				    #"Inserted Year tertiar number" = Table.AddColumn(#"Inserted Year quarter number", "jaar_tertiair_nummer", each [Jaar] * 10 + [tertiair_nummer], Int64.Type),
+				    #"Inserted isVandaag" = Table.AddColumn(#"Inserted Year tertiar number", "isVandaag", each Date.From(DateTime.LocalNow()) = [Datum], type logical),
+				    recordVandaag = Table.SelectRows(#"Inserted isVandaag", each [isVandaag] = true){0},
+				    #"Inserted relatieve week" = Table.AddColumn(#"Inserted isVandaag", "Relatieve week", each 
+				    let
+				        StartVanWeekRegel = Date.StartOfWeek([Datum], Day.Monday),
+				        StartVanWeekVandaag = Date.StartOfWeek(recordVandaag[Datum], Day.Monday),
+				        VerschilInDagen = Duration.Days(StartVanWeekRegel - StartVanWeekVandaag)
+				    in
+				        VerschilInDagen / 7, Int64.Type
+				    ),
+				    #"Inserted relatieve maand" = Table.AddColumn(#"Inserted relatieve week", "Relatieve maand", each ( ([Jaar] * 12) + [maand_nummer] ) - ( (recordVandaag[Jaar] * 12) + recordVandaag[maand_nummer] ), Int64.Type),
+				    #"Inserted relatieve kwartaal" = Table.AddColumn(#"Inserted relatieve maand", "Relatieve kwartaal", each ( ([Jaar] * 4) + [kwartaal_nummer] ) - ( (recordVandaag[Jaar] * 4) + recordVandaag[kwartaal_nummer] ), Int64.Type),
+				    #"Inserted relatieve tertiair" = Table.AddColumn(#"Inserted relatieve kwartaal", "Relatieve tertiair", each ( ([Jaar] * 3) + [tertiair_nummer] ) - ( (recordVandaag[Jaar] * 3) + recordVandaag[tertiair_nummer] ), Int64.Type),
+				    #"Inserted relatieve jaar" = Table.AddColumn(#"Inserted relatieve tertiair", "Relatieve jaar", each [Jaar] - recordVandaag[Jaar], Int64.Type)
+				in
+				    #"Inserted relatieve jaar"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

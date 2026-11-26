@@ -1,0 +1,251 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU11",
+      "reportVersionAtImport": {
+        "visual": "2.15.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Vakna_UMCG192677943790318.json",
+      "reportVersionAtImport": {
+        "visual": "2.15.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f9bab25669f6340f4269",
+        "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dimKalender"
+              }
+            },
+            "Property": "Jaar"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "ba18b089e4944f5d8015",
+        "displayName": "Jaar kwartaal",
+        "ordinal": 1,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dimKalender"
+              }
+            },
+            "Property": "jaar_kwartaal"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "00dc0da9471ebeb4dd0b",
+        "displayName": "Jaar maand",
+        "ordinal": 2,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dimKalender"
+              }
+            },
+            "Property": "jaar_maand_afk"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "3da07847801a4587730b",
+        "ordinal": 3,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dimKalender"
+              }
+            },
+            "Property": "Tertair"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "8bd590e0e94a998e3b66",
+        "ordinal": 4,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dimKalender"
+              }
+            },
+            "Property": "Kwartaal"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "8f7f5361384a69d3c681",
+        "ordinal": 5,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dimKalender"
+              }
+            },
+            "Property": "Maand"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "97006441da95bea37b5f",
+        "displayName": "Week",
+        "ordinal": 6,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dimKalender"
+              }
+            },
+            "Property": "week_nummer"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "158c8cf57cb1c74780b1",
+        "ordinal": 7,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dimKalender"
+              }
+            },
+            "Property": "Weekdag"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      }
+    ],
+    "filterSortOrder": "Custom"
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU11",
+          "path": "BaseThemes/Fluent2-CY26SU11.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "images_(5)2179374455629124.png",
+          "path": "images_(5)2179374455629124.png",
+          "type": "Image"
+        },
+        {
+          "name": "Logo_Vakna_tekst_rechts24674456074166184.png",
+          "path": "Logo_Vakna_tekst_rechts24674456074166184.png",
+          "type": "Image"
+        },
+        {
+          "name": "Logo_Vakna_tekst_rechts5762331781543698.png",
+          "path": "Logo_Vakna_tekst_rechts5762331781543698.png",
+          "type": "Image"
+        },
+        {
+          "name": "SHL_BI_(1)508004649545589507152586160215435.png",
+          "path": "SHL_BI_(1)508004649545589507152586160215435.png",
+          "type": "Image"
+        },
+        {
+          "name": "SHL_BI_(1)50800464954558958623542043998402.png",
+          "path": "SHL_BI_(1)50800464954558958623542043998402.png",
+          "type": "Image"
+        },
+        {
+          "name": "Vakna_BI_donker2390499283632811.png",
+          "path": "Vakna_BI_donker2390499283632811.png",
+          "type": "Image"
+        },
+        {
+          "name": "Vakna_UMCG192677943790318.json",
+          "path": "Vakna_UMCG192677943790318.json",
+          "type": "CustomTheme"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true,
+    "customMemoryLimit": "1048576",
+    "customTimeoutLimit": "225"
+  },
+  "linguisticSchemaSyncVersion": 2
+}

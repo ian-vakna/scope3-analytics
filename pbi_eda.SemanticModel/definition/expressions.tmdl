@@ -1,0 +1,8 @@
+/// Begindatum voor de kalender dimensie
+expression dimKalenderStart = #date(2022, 1, 1) meta [IsParameterQuery=true, Type="Date", IsParameterQueryRequired=true]
+	lineageTag: b13ce960-30dc-4240-8643-56250d19254f
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Date
+

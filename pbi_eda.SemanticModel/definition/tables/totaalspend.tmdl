@@ -1,0 +1,347 @@
+table totaalspend
+	lineageTag: 573e48d2-b890-40ba-95c0-9fd9086d9a55
+
+	column 'Doc.nr.'
+		dataType: string
+		lineageTag: af7e3175-ff46-46a4-ab33-f354a3991625
+		summarizeBy: none
+		sourceColumn: Doc.nr.
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kpl of WBS'
+		dataType: string
+		lineageTag: dd727929-528c-4fff-9afb-e11a315e7581
+		summarizeBy: none
+		sourceColumn: Kpl of WBS
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kpl of WBS omschrijving'
+		dataType: string
+		lineageTag: c0e265c8-0f5b-4b4a-b6a4-3fe050fbb682
+		summarizeBy: none
+		sourceColumn: Kpl of WBS omschrijving
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sector
+		dataType: string
+		lineageTag: b199e211-d7b1-4459-8e91-8832bea8da38
+		summarizeBy: none
+		sourceColumn: Sector
+
+		annotation SummarizationSetBy = Automatic
+
+	column Afdeling
+		dataType: string
+		lineageTag: 6f132596-331f-48c3-9fa3-612300a50067
+		summarizeBy: none
+		sourceColumn: Afdeling
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Boek.datum'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: dc62a246-7998-44c6-939e-ba5183013935
+		summarizeBy: none
+		sourceColumn: Boek.datum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DocSrt
+		dataType: string
+		lineageTag: 19d45a43-c859-4a68-8766-c0bed0108193
+		summarizeBy: none
+		sourceColumn: DocSrt
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Doc.srt.status'
+		dataType: string
+		lineageTag: 31a2df31-0b0b-45fe-a0ee-a236965171ce
+		summarizeBy: none
+		sourceColumn: Doc.srt.status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kost.soort'
+		dataType: string
+		lineageTag: fe69d6a2-c102-4ef3-87a6-ae05531cb4ef
+		summarizeBy: none
+		sourceColumn: Kost.soort
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kst categorie4'
+		dataType: string
+		lineageTag: 4fef1e49-d6c0-40bb-bf38-59d41ccb4988
+		summarizeBy: none
+		sourceColumn: Kst categorie4
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kst categorie5'
+		dataType: string
+		lineageTag: 62ec0b73-3ca2-44e7-a29d-1d50a09622f4
+		summarizeBy: none
+		sourceColumn: Kst categorie5
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kst categorie6'
+		dataType: string
+		lineageTag: ee6aebb3-4e37-4b01-aef5-a9fa00291b8f
+		summarizeBy: none
+		sourceColumn: Kst categorie6
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tegenrek.'
+		dataType: string
+		lineageTag: 0ff1a211-9eea-4cea-a868-445d5a35d04c
+		summarizeBy: none
+		sourceColumn: Tegenrek.
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kostensoortomschr.'
+		dataType: string
+		lineageTag: 65d01a45-b9ea-4a94-8024-c8c0bacd710e
+		summarizeBy: none
+		sourceColumn: Kostensoortomschr.
+
+		annotation SummarizationSetBy = Automatic
+
+	column ' Totl. ingev. hoevh.'
+		dataType: int64
+		formatString: 0
+		lineageTag: 34a1df62-c61d-44ba-b6b5-0ab30931d6c8
+		summarizeBy: sum
+		sourceColumn: " Totl. ingev. hoevh."
+
+		annotation SummarizationSetBy = Automatic
+
+	column GeboekEH
+		dataType: string
+		lineageTag: 4d3b0969-ac97-4821-bacf-0377b51879d6
+		summarizeBy: none
+		sourceColumn: GeboekEH
+
+		annotation SummarizationSetBy = Automatic
+
+	column '      Wrd./versl.val.'
+		dataType: decimal
+		formatString: "€"\ #,0.###############;#,0.###############\ -"€";"€"\ #,0.###############
+		lineageTag: dcb88add-11d0-47a7-9e9d-be711bdad2a9
+		summarizeBy: sum
+		sourceColumn: "      Wrd./versl.val."
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"nl-NL"}
+
+	column Vest
+		dataType: string
+		lineageTag: 82d2a1a1-6451-44d3-a4bb-f6c02e86136a
+		summarizeBy: none
+		sourceColumn: Vest
+
+		annotation SummarizationSetBy = Automatic
+
+	column Artikel
+		dataType: string
+		lineageTag: 2dadd2b5-5b29-46be-a5d6-7f97152a497e
+		summarizeBy: none
+		sourceColumn: Artikel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Artikelomschrijving
+		dataType: string
+		lineageTag: 9455f2fc-5024-4ed1-a8ea-bf6a706911e9
+		summarizeBy: none
+		sourceColumn: Artikelomschrijving
+
+		annotation SummarizationSetBy = Automatic
+
+	column Omschrijving
+		dataType: string
+		lineageTag: 9b2f55fd-65e1-4996-af87-31cbcfc7b27c
+		summarizeBy: none
+		sourceColumn: Omschrijving
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ink.doc.'
+		dataType: string
+		lineageTag: c9eb8be2-38d2-48be-b625-2e09279e0e87
+		summarizeBy: none
+		sourceColumn: Ink.doc.
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pos
+		dataType: string
+		lineageTag: 53c0a3af-792c-4eea-a578-177cd9de717f
+		summarizeBy: none
+		sourceColumn: Pos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Leveranciersnr
+		dataType: string
+		lineageTag: 2e27920a-f403-42da-ae60-7dc281f905a5
+		summarizeBy: none
+		sourceColumn: Leveranciersnr
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Lev naam'
+		dataType: string
+		lineageTag: f28a0ad6-c283-4171-adb3-c5ef2ea4c943
+		summarizeBy: none
+		sourceColumn: Lev naam
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Straat + huisnummer'
+		dataType: string
+		lineageTag: 4c7d5e26-845f-4a1e-88f5-48e312c835f2
+		summarizeBy: none
+		sourceColumn: Straat + huisnummer
+
+		annotation SummarizationSetBy = Automatic
+
+	column Postcode
+		dataType: string
+		lineageTag: d2e69697-4a7a-4a5f-9090-a354f4e16a8a
+		summarizeBy: none
+		sourceColumn: Postcode
+
+		annotation SummarizationSetBy = Automatic
+
+	column Plaats
+		dataType: string
+		lineageTag: 203a30e0-9c56-4d76-958b-5fc441beb899
+		summarizeBy: none
+		sourceColumn: Plaats
+
+		annotation SummarizationSetBy = Automatic
+
+	column Landcode
+		dataType: string
+		lineageTag: cd32f54c-af46-4ff9-acb5-7ead363a2c99
+		summarizeBy: none
+		sourceColumn: Landcode
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'BTW ID nr'
+		dataType: string
+		lineageTag: 52c8ab95-e9f9-453f-9b27-e9a029121bfb
+		summarizeBy: none
+		sourceColumn: BTW ID nr
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Artikelnr.lev.'
+		dataType: string
+		lineageTag: a9d7896a-ffbf-4489-9f5e-a3f514994b87
+		summarizeBy: none
+		sourceColumn: Artikelnr.lev.
+
+		annotation SummarizationSetBy = Automatic
+
+	column Artikelsoort
+		dataType: string
+		lineageTag: 51468d5a-40fd-457f-9ea0-2b40ea3d3b88
+		summarizeBy: none
+		sourceColumn: Artikelsoort
+
+		annotation SummarizationSetBy = Automatic
+
+	column UNSPSC
+		dataType: string
+		lineageTag: e9f195d9-e0f2-47f5-ade4-531eed05faa7
+		summarizeBy: none
+		sourceColumn: UNSPSC
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'UNSPSC description'
+		dataType: string
+		lineageTag: bc354b18-5ded-44c7-966e-7e2496bb6d32
+		summarizeBy: none
+		sourceColumn: UNSPSC description
+
+		annotation SummarizationSetBy = Automatic
+
+	column Risicoklasse
+		dataType: string
+		lineageTag: 91fd6315-3a2a-4c58-8df0-d033fb5af84d
+		summarizeBy: none
+		sourceColumn: Risicoklasse
+
+		annotation SummarizationSetBy = Automatic
+
+	column AOC
+		dataType: string
+		lineageTag: 5d9699d6-cb5e-4092-b2c5-9518a3941a44
+		summarizeBy: none
+		sourceColumn: AOC
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'AOC Omschrijving'
+		dataType: string
+		lineageTag: 08b7aebc-45fd-447b-84a7-733cffeaa43f
+		summarizeBy: none
+		sourceColumn: AOC Omschrijving
+
+		annotation SummarizationSetBy = Automatic
+
+	column Budgethoudernaam
+		dataType: string
+		lineageTag: 5d81a7f7-33a0-43b9-9ab2-448e403d1811
+		summarizeBy: none
+		sourceColumn: Budgethoudernaam
+
+		annotation SummarizationSetBy = Automatic
+
+	column Budgethouderemailadres
+		dataType: string
+		lineageTag: 1d765e88-3390-454f-8f8e-1ec8f755edb0
+		summarizeBy: none
+		sourceColumn: Budgethouderemailadres
+
+		annotation SummarizationSetBy = Automatic
+
+	column Inkoopgroep
+		dataType: string
+		lineageTag: f3c6204b-1215-4778-b19b-544caaeb2463
+		summarizeBy: none
+		sourceColumn: Inkoopgroep
+
+		annotation SummarizationSetBy = Automatic
+
+	partition totaalspend = m
+		mode: import
+		source =
+				let
+				    Bron = Python.Execute("import sys, io, os, msoffcrypto, pandas as pd#(lf)from pathlib import Path#(lf)from dotenv import load_dotenv#(lf)#(lf)PROJECT = Path(r""C:\Users\ian_a\Projects\UMCG-scope3\01_eda_inkoop"")#(lf)#(lf)sys.path.insert(0, str(PROJECT))#(lf)oude_map = os.getcwd()#(lf)os.chdir(PROJECT)#(lf)try:#(lf)    from paden import INKOOP_RUW#(lf)finally:#(lf)    os.chdir(oude_map)#(lf)from paden import INKOOP_RUW#(lf)#(lf)env = next((p / "".env"" for p in [PROJECT, *PROJECT.parents] if (p / "".env"").exists()), None)#(lf)if env is None:#(lf)    raise FileNotFoundError(f""Geen .env gevonden in of boven {PROJECT}"")#(lf)load_dotenv(env, override=True)#(lf)#(lf)buffer = io.BytesIO()#(lf)with open(INKOOP_RUW, ""rb"") as f:#(lf)    bestand = msoffcrypto.OfficeFile(f)#(lf)    bestand.load_key(password=os.environ[""SPEND_WW""])#(lf)    bestand.decrypt(buffer)#(lf)#(lf)buffer.seek(0)#(lf)df = pd.read_excel(buffer, engine=""openpyxl"")"),
+				    df1 = Bron{[Name="df"]}[Value],
+				    #"Geëxtraheerde tekst vóór scheidingsteken" = Table.TransformColumns(df1, {{"Tegenrek.", each Text.BeforeDelimiter(_, "."), type text}}),
+				    #"Type met landinstellingen wijzigen" = Table.TransformColumnTypes(#"Geëxtraheerde tekst vóór scheidingsteken", {{"      Wrd./versl.val.", Currency.Type}}, "en-US"),
+				    #"Type gewijzigd" = Table.TransformColumnTypes(#"Type met landinstellingen wijzigen",{{"Boek.datum", type date}}),
+				    #"Type met landinstellingen wijzigen1" = Table.TransformColumnTypes(#"Type gewijzigd", {{" Totl. ingev. hoevh.", Int64.Type}}, "en-US")
+				in
+				    #"Type met landinstellingen wijzigen1"
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,30 @@
+# Power BI
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+*.pbix
+
+# Archieven en grote bronbestanden (EXIOBASE: versie en DOI vastleggen in documentatie)
+*.zip
+
+# Output van notebooks (grafieken en exports kunnen data bevatten)
+**/*_output/
+
+
+.env
+
+# Data: nooit in git
+00_raw/
+01_clean/
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.csv
+
+# Uitzondering: mappingtabellen wél meenemen
+!02_mapping/*.csv
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/

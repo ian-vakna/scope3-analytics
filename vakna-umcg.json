@@ -1,0 +1,33 @@
+{
+  "name": "Vakna UMCG",
+  "dataColors": ["#003087","#2F5BB7","#A9C4EE","#3A4160","#5A6280","#CBD0DD","#A8B8D6","#787780"],
+  "background": "#FAF9F4",
+  "foreground": "#242424",
+  "tableAccent": "#003087",
+  "textClasses": {
+    "title": { "color": "#003087", "fontFace": "Segoe UI Semibold" },
+    "header": { "color": "#003087" },
+    "label": { "color": "#787780" }
+  },
+  "visualStyles": {
+    "*": { "*": {
+      "background": [{ "show": true, "color": { "solid": { "color": "#FAF9F4" } }, "transparency": 0 }],
+      "border": [{ "show": false }],
+      "visualHeader": [{
+        "show": true,
+        "background": { "solid": { "color": "#FAF9F4" } },
+        "foreground": { "solid": { "color": "#003087" } },
+        "border": { "solid": { "color": "#FAF9F4" } },
+        "transparency": 0
+      }],
+      "spacing": [{
+        "customizeSpacing": true,
+        "spaceBelowTitleArea": 2
+      }]
+    }},
+    "page": { "*": {
+      "background": [{ "color": { "solid": { "color": "#214A91" } }, "transparency": 0 }],
+      "outspace": [{ "color": { "solid": { "color": "#214A91" } } }]
+    }}
+  }
+}

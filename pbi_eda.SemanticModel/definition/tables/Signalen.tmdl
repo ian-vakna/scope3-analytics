@@ -1,0 +1,39 @@
+table Signalen
+	lineageTag: f02a4665-6e7b-4241-b329-162061783c86
+
+	column volgorde
+		formatString: 0
+		lineageTag: 12f933a2-6d0e-436a-a8b5-cf21f4eed086
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [volgorde]
+
+		annotation SummarizationSetBy = Automatic
+
+	column signaal
+		lineageTag: f7262f2b-f78e-4474-badb-d9cb77971e98
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [signaal]
+		sortByColumn: volgorde
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Signalen = calculated
+		mode: import
+		source =
+				
+				DATATABLE (
+				    "volgorde", INTEGER,
+				    "signaal", STRING,
+				    {
+				        { 1, "S1 top-spend" },
+				        { 2, "S2 afwijkend van artikel" },
+				        { 3, "S3 afwijkend in groep" },
+				        { 4, "S4 extreem aantal" },
+				        { 5, "S5 prijs € 0" }
+				    }
+				)
+
+	annotation PBI_Id = 74487e1a6ab8403aa56e3cf654efe4e9
+
