@@ -1,0 +1,170 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "9096bbcd7cdf6fc8dd7a",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 231.66666666666669,
+    "width": 1330,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendClean"
+                    }
+                  },
+                  "Property": "methode"
+                }
+              },
+              "queryRef": "factSpendClean.methode",
+              "nativeQueryRef": "methode",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendClean"
+                    }
+                  },
+                  "Property": "spend_meetellen"
+                }
+              },
+              "queryRef": "factSpendClean.spend_meetellen",
+              "nativeQueryRef": "spend_meetellen",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "factSpendClean"
+                        }
+                      },
+                      "Property": "bedrag_gecorrigeerd"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(factSpendClean.bedrag_gecorrigeerd)",
+              "nativeQueryRef": "Som van bedrag_gecorrigeerd"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "factSpendClean"
+                        }
+                      },
+                      "Property": "bron_rij"
+                    }
+                  },
+                  "Function": 5
+                }
+              },
+              "queryRef": "Sum(factSpendClean.bron_rij)",
+              "nativeQueryRef": "Totaal van bron_rij"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "0810e1a9b87a5348bc06",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendClean"
+              }
+            },
+            "Property": "spend_meetellen"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "eb5d163f10385252cd89",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "factSpendClean"
+                  }
+                },
+                "Property": "bedrag_gecorrigeerd"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "eb57c26019fddb156290",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendClean"
+              }
+            },
+            "Property": "methode"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e259b995d0b727c026f6",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "factSpendClean"
+                  }
+                },
+                "Property": "bron_rij"
+              }
+            },
+            "Function": 5
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

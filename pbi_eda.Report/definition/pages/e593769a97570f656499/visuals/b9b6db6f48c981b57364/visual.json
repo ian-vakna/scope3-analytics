@@ -1,0 +1,154 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b9b6db6f48c981b57364",
+  "position": {
+    "x": 38.702892199824717,
+    "y": 344.9605609114812,
+    "z": 1000,
+    "height": 514.83575248281136,
+    "width": 767.11993888464474,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendClean"
+                    }
+                  },
+                  "Property": "methode"
+                }
+              },
+              "queryRef": "factSpendClean.methode",
+              "nativeQueryRef": "methode",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendClean"
+                    }
+                  },
+                  "Property": "Kostensoortomschr."
+                }
+              },
+              "queryRef": "factSpendClean.Kostensoortomschr.",
+              "nativeQueryRef": "Kostensoortomschr.",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "factSpendClean"
+                        }
+                      },
+                      "Property": "bedrag_gecorrigeerd"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(factSpendClean.bedrag_gecorrigeerd)",
+              "nativeQueryRef": "Som van bedrag_gecorrigeerd"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "factSpendClean"
+                      }
+                    },
+                    "Property": "bedrag_gecorrigeerd"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6b6bc3052f5cdb1b4a67",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendClean"
+              }
+            },
+            "Property": "Kostensoortomschr."
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "0610266d2c8a77858bea",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "factSpendClean"
+                  }
+                },
+                "Property": "bedrag_gecorrigeerd"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "358486ed48294208795e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendClean"
+              }
+            },
+            "Property": "methode"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

@@ -4,8 +4,8 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 0,
-        "y": 74.921776037278292
+        "x": 124.44979941960676,
+        "y": 39.240927744921052
       },
       "nodes": [
         {
@@ -19,7 +19,7 @@
             "height": 300,
             "width": 234
           },
-          "zIndex": 1
+          "zIndex": 7
         },
         {
           "location": {
@@ -32,7 +32,7 @@
             "height": 300,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 1
         },
         {
           "location": {
@@ -45,7 +45,7 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 2
         },
         {
           "location": {
@@ -58,7 +58,7 @@
             "height": 300,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 3
         },
         {
           "location": {
@@ -71,7 +71,7 @@
             "height": 200,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 4
         },
         {
           "location": {
@@ -84,24 +84,62 @@
             "height": 200,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 5
         },
         {
           "location": {
             "x": 783.10805375319069,
             "y": 0
           },
-          "nodeIndex": "totaalspend",
-          "nodeLineageTag": "573e48d2-b890-40ba-95c0-9fd9086d9a55",
+          "nodeIndex": "factSpendRaw",
           "size": {
             "height": 300,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 1067.1080537531907,
+            "y": 306.24245316828421
+          },
+          "nodeIndex": "factSpendClean",
+          "nodeLineageTag": "06920896-ec44-4b49-9f97-3fbef80df422",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 994.5761959564793,
+            "y": 673.53338322007448
+          },
+          "nodeIndex": "GHG-categorieën",
+          "nodeLineageTag": "1a93f504-9be6-44a5-bd19-82c3df14764b",
+          "size": {
+            "height": 238.11975838078047,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 1330.92700519866,
+            "y": 107.34285432907069
+          },
+          "nodeIndex": "Huizen",
+          "nodeLineageTag": "422d0ace-a9d7-43a6-bf43-b0464d170ec2",
+          "size": {
+            "height": 200,
             "width": 234
           },
           "zIndex": 0
         }
       ],
       "name": "Alle tabellen",
-      "zoomValue": 112.11693641406033,
+      "zoomValue": 89.192590520569553,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,

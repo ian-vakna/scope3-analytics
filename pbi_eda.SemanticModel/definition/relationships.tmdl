@@ -1,4 +1,21 @@
 relationship c5c88d0a-c0fd-5d80-fdd4-09f17884ffac
-	fromColumn: totaalspend.'Boek.datum'
+	fromColumn: factSpendRaw.'Boek.datum'
 	toColumn: dimKalender.Datum
+
+relationship ec9bffb3-6e47-b9ee-9914-9a9911dd723e
+	fromColumn: factSpendClean.'Boek.datum'
+	toColumn: dimKalender.Datum
+
+relationship 20fccfee-ebc1-ced6-6d7e-5c3ed512570a
+	toCardinality: many
+	fromColumn: factSpendClean.fk_ghg_categorie
+	toColumn: GHG-categorieën.Visualvolgorde
+
+relationship 10d39de1-3446-748e-c24e-5621693f2a2d
+	fromColumn: factSpendClean.Ziekenhuis_key
+	toColumn: Huizen.Huisvolgorde
+
+relationship add13537-6bf1-1e51-c3fe-0069b91180ad
+	fromColumn: factSpendRaw.Ziekenhuis_key
+	toColumn: Huizen.Huisvolgorde
 

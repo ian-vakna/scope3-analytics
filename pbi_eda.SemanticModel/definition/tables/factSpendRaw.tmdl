@@ -1,4 +1,4 @@
-table totaalspend
+table factSpendRaw
 	lineageTag: 573e48d2-b890-40ba-95c0-9fd9086d9a55
 
 	column 'Doc.nr.'
@@ -328,7 +328,14 @@ table totaalspend
 
 		annotation SummarizationSetBy = Automatic
 
-	partition totaalspend = m
+	column Ziekenhuis_key = 1
+		formatString: 0
+		lineageTag: d58613ec-2314-4138-9599-eb3b518b80c7
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition factSpendRaw = m
 		mode: import
 		source =
 				let

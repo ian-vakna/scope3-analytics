@@ -18,7 +18,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: f5d51356-8dd2-4578-acd9-bbaf17c7e5b3
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: pk_datum
 
 		annotation SummarizationSetBy = Automatic
@@ -27,7 +27,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: 53896019-f34f-4ffa-abf3-cb9f0e5b08e4
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: weekdag_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -36,7 +36,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: 0410eaa7-7f1c-4473-bfe7-ce64d64e2c7f
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: maandag_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -67,7 +67,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: fa760274-9471-435c-ba3f-a87bd89f37dc
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: week_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -76,7 +76,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: a67549fc-1bec-4a8e-adef-635b79c26c01
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: maand_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -85,7 +85,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: c5f6471b-b992-4822-8412-f60c849f94c8
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: jaar_maand_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -116,7 +116,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: 07d1e11a-b7cb-415d-adc0-d6af08581442
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: kwartaal_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -133,7 +133,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: de1a20cd-0aba-4d51-a806-f1ca211fa96a
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: tertiair_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -150,7 +150,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: 9e28af7a-f54b-4705-bbfd-1ed607341387
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: jaarhelft_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -167,7 +167,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: 90608c9b-27bf-4ee5-ac81-de97242f3c57
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: Jaar
 
 		annotation SummarizationSetBy = Automatic
@@ -206,7 +206,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: 04f2526b-fcfa-493b-baaf-ef488ac2c3f1
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: jaar_week_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -223,7 +223,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: 7addd70c-b566-4c6d-9e20-ae280936fbe8
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: jaar_kwartaal_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -232,7 +232,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: e8c462ec-86cb-4cb4-959d-871b093cb895
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: jaar_tertiair_nummer
 
 		annotation SummarizationSetBy = Automatic
@@ -250,7 +250,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: 71a53f1e-34b8-4653-b820-f69812ddf6f6
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: Relatieve week
 
 		annotation SummarizationSetBy = Automatic
@@ -259,7 +259,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: e5bde15d-a025-488b-8f1c-c1c9d00b38d6
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: Relatieve maand
 
 		annotation SummarizationSetBy = Automatic
@@ -268,7 +268,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: 09102c29-07e3-4a26-9f07-f2d38de3a79f
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: Relatieve kwartaal
 
 		annotation SummarizationSetBy = Automatic
@@ -277,7 +277,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: 3c872fc8-0015-4210-a4ad-a2c4cda2fcea
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: Relatieve tertiair
 
 		annotation SummarizationSetBy = Automatic
@@ -286,7 +286,7 @@ table dimKalender
 		dataType: int64
 		formatString: 0
 		lineageTag: abe75af4-bc92-423b-b731-1fb23562e0a8
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: Relatieve jaar
 
 		annotation SummarizationSetBy = Automatic

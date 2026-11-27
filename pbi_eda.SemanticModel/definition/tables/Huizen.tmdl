@@ -1,0 +1,44 @@
+table Huizen
+	lineageTag: 422d0ace-a9d7-43a6-bf43-b0464d170ec2
+
+	column Huis
+		lineageTag: 96300a2d-c08c-471e-9c16-9a7447c58675
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Huis]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Huisvolgorde
+		formatString: 0
+		lineageTag: 898d1b4c-90bb-4c38-8912-9eba9720f6e4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Huisvolgorde]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Toelichting
+		lineageTag: 181f0123-4a50-40fb-b6c5-83cacaf97a2d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Toelichting]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Huizen = calculated
+		mode: import
+		source =
+				
+				DATATABLE (
+				    "Huis", STRING,
+				    "Huisvolgorde", INTEGER,
+				    "Toelichting", STRING,
+				    {
+				        { "UMCG", 1, "2025, alleen spend, zonder activaregister" },
+				        { "Frisius MC",     2, "2025, BDO-rapport, inclusief nieuwbouw Leeuwarden" }
+				    }
+				)
+
+	annotation PBI_Id = 17234198ef104e60963372719095ffba
+

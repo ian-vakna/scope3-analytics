@@ -96,6 +96,65 @@ table _Measures
 		formatString: 0
 		lineageTag: 24ba8b0f-99c8-40b7-aea7-51fd24c5cb17
 
+	measure 'Frisius tCO2e scop3 3' =
+			
+			VAR Groep = SELECTEDVALUE ( 'GHG-categorieën'[Visualgroep] )
+			RETURN
+			SUMX(
+			    FILTER( VALUES( Huizen[Huisvolgorde] ), Huizen[Huisvolgorde] = 2 ),
+			    SWITCH (
+			        Groep,
+			        "Cat. 1 Goederen en diensten", 102113,   // addendum 2025
+			        "Cat. 2 Kapitaalgoederen",      37022,
+			        "Overig",                       10478,   // cat. 3, 4, 5, 6, 7 en 15
+			        149613                                   // totaal (geen of meerdere groepen)
+			    )
+			)
+		formatString: 0
+		lineageTag: a56f1662-c7a5-4494-a512-aaafd89d9000
+
+	measure 'Frisius % tCO2 scope 3' =
+			
+			DIVIDE (
+			    [Frisius tCO2e scop3 3],
+			    CALCULATE ( [Frisius tCO2e scop3 3], REMOVEFILTERS ( 'GHG-categorieën' ) )
+			)
+		lineageTag: 4f6dbc55-3155-455b-a2a1-2f5863cd5dc7
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Frisius spend € scope 3' =
+			
+			VAR Groep = SELECTEDVALUE ( 'GHG-categorieën'[Visualgroep] )
+			RETURN
+			SUMX(
+			    FILTER( VALUES( Huizen[Huisvolgorde] ), Huizen[Huisvolgorde] = 2 ),
+			    SWITCH (
+			        Groep,
+			        "Cat. 1 Goederen en diensten", 203686496,   // rapport 2025, fig. 4
+			        "Cat. 2 Kapitaalgoederen",      93129165,   // rapport 2025, fig. 6
+			        "Overig",                       BLANK (),   // activity-based, geen spend
+			        296815661                                   // totaal cat. 1 + cat. 2
+			    )
+			)
+		formatString: 0
+		lineageTag: f1f45467-d3f2-43e4-a0e7-fcd937c2eed2
+
+	measure 'Frisius % spend scope 3' =
+			
+			DIVIDE (
+			    [Frisius spend € scope 3],
+			    CALCULATE ( [Frisius spend € scope 3], REMOVEFILTERS ( 'GHG-categorieën' ) )
+			)
+		lineageTag: 7d4193e6-caeb-4632-8223-449e6b5a19d4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Spend UMCG + Frisius' = [Frisius spend € scope 3] + SUM(factSpendClean[bedrag_gecorrigeerd])
+		lineageTag: 53ae878c-dffd-49ec-925a-ac0ec98028f6
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	partition _Measures = m
 		mode: import
 		source =

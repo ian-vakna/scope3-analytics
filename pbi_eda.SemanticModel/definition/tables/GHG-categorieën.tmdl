@@ -1,0 +1,85 @@
+table GHG-categorieën
+	lineageTag: 1a93f504-9be6-44a5-bd19-82c3df14764b
+
+	column Nr
+		formatString: 0
+		lineageTag: c840e493-d500-43fe-8544-771cf0162287
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Nr]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Code
+		lineageTag: fe0d7275-5a51-463c-bd55-991ab354b6ee
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Code]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Categorie
+		lineageTag: a6c7551f-7691-4eb4-afc7-84a3fc33c519
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Categorie]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Richting
+		lineageTag: 46dc5329-ff4b-43db-9e79-7c45a2153a49
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Richting]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Visualgroep
+		lineageTag: 716fbe02-f68f-4348-8f1a-51350241a8d4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Visualgroep]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Visualvolgorde
+		formatString: 0
+		lineageTag: cd9010e4-9ca1-492f-b4cd-3caad708e842
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Visualvolgorde]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition GHG-categorieën = calculated
+		mode: import
+		source =
+				
+				DATATABLE (
+				    "Nr", INTEGER,
+				    "Code", STRING,
+				    "Categorie", STRING,
+				    "Richting", STRING,
+				    "Visualgroep", STRING,
+				    "Visualvolgorde", INTEGER,
+				    {
+				        { 1,  "Cat. 1",  "Ingekochte goederen en diensten",                    "Upstream",   "Cat. 1 Goederen en diensten", 1 },
+				        { 2,  "Cat. 2",  "Kapitaalgoederen",                                   "Upstream",   "Cat. 2 Kapitaalgoederen",     2 },
+				        { 3,  "Cat. 3",  "Brandstof- en energiegerelateerde activiteiten",     "Upstream",   "Overig",                      3 },
+				        { 4,  "Cat. 4",  "Upstream transport en distributie",                  "Upstream",   "Overig",                      3 },
+				        { 5,  "Cat. 5",  "Afval uit bedrijfsvoering",                          "Upstream",   "Overig",                      3 },
+				        { 6,  "Cat. 6",  "Zakelijke reizen",                                   "Upstream",   "Overig",                      3 },
+				        { 7,  "Cat. 7",  "Woon-werkverkeer",                                   "Upstream",   "Overig",                      3 },
+				        { 8,  "Cat. 8",  "Upstream geleasede activa",                          "Upstream",   "Overig",                      3 },
+				        { 9,  "Cat. 9",  "Downstream transport en distributie",                "Downstream", "Overig",                      3 },
+				        { 10, "Cat. 10", "Verwerking van verkochte producten",                 "Downstream", "Overig",                      3 },
+				        { 11, "Cat. 11", "Gebruik van verkochte producten",                    "Downstream", "Overig",                      3 },
+				        { 12, "Cat. 12", "End-of-life verwerking van verkochte producten",     "Downstream", "Overig",                      3 },
+				        { 13, "Cat. 13", "Downstream geleasede activa",                        "Downstream", "Overig",                      3 },
+				        { 14, "Cat. 14", "Franchises",                                         "Downstream", "Overig",                      3 },
+				        { 15, "Cat. 15", "Investeringen",                                      "Downstream", "Overig",                      3 }
+				    }
+				)
+
+	annotation PBI_Id = f3cab00e964c4c2989576b0f515beed7
+
