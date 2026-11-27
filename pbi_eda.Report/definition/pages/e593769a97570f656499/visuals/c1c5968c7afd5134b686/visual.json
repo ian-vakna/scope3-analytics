@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c1c5968c7afd5134b686",
+  "position": {
+    "x": 806.03773584905662,
+    "y": 345.66037735849056,
+    "z": 1004,
+    "height": 514.71698113207549,
+    "width": 612.83018867924534
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendClean"
+                    }
+                  },
+                  "Property": "ghg_categorie_def"
+                }
+              },
+              "queryRef": "factSpendClean.ghg_categorie_def",
+              "nativeQueryRef": "ghg_categorie_def"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "7320299acc1988d74547",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendClean"
+              }
+            },
+            "Property": "ghg_categorie_def"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}
