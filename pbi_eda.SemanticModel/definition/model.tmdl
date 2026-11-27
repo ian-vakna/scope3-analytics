@@ -10,7 +10,7 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_QueryOrder = ["dimKalender","dimKalenderStart","factLabDisposables","_Measures","03a_regels_signalen","factSpendRaw","factSpendClean"]
 
-annotation PBI_ProTooling = ["DevMode"]
+annotation PBI_ProTooling = ["DevMode","DaxQueryView_Desktop"]
 
 ref table dimKalender
 ref table factLabDisposables

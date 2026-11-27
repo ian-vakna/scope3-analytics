@@ -1,0 +1,6 @@
+// Welkom bij de DAX-queryweergave! Meer informatie over DAX-query's vind je op https://aka.ms/dax-queries.
+// Klik met de rechtermuisknop op tabellen, kolommen of metingen in het gegevensvenster voor toegang tot snelle query's of vraag Copilot om hulp bij het schrijven van DAX.
+
+// Selecteer Uitvoeren om deze voorbeeld-DAX-query uit te proberen.
+EVALUATE
+    TOPN(100, 'dimKalender')

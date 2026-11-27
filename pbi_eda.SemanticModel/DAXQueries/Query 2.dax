@@ -1,0 +1,68 @@
+DEFINE
+	VAR __DS0Core = 
+		SUMMARIZECOLUMNS(
+			ROLLUPADDISSUBTOTAL('factSpendClean'[Kostensoortomschr.], "IsGrandTotalRowTotal"),
+			ROLLUPADDISSUBTOTAL('factSpendClean'[methode], "IsGrandTotalColumnTotal"),
+			"Sumbedrag_gecorrigeerd", CALCULATE(SUM('factSpendClean'[bedrag_gecorrigeerd]))
+		)
+
+	VAR __DS0CoreTableByDM1 = 
+		SELECTCOLUMNS(
+			KEEPFILTERS(FILTER(KEEPFILTERS(__DS0Core), [IsGrandTotalColumnTotal] = TRUE)),
+			"IsGrandTotalRowTotal", [IsGrandTotalRowTotal],
+			"'factSpendClean'[Kostensoortomschr.]", 'factSpendClean'[Kostensoortomschr.],
+			"SortBy_DM1_0", [Sumbedrag_gecorrigeerd]
+		)
+
+	VAR __DS0PrimaryWithSortColumns = 
+		NATURALLEFTOUTERJOIN(
+			SUMMARIZE(__DS0Core, 'factSpendClean'[Kostensoortomschr.], [IsGrandTotalRowTotal]),
+			__DS0CoreTableByDM1
+		)
+
+	VAR __DS0PrimaryWindowed = 
+		TOPN(
+			102,
+			__DS0PrimaryWithSortColumns,
+			[IsGrandTotalRowTotal],
+			0,
+			[SortBy_DM1_0],
+			0,
+			'factSpendClean'[Kostensoortomschr.],
+			1
+		)
+
+	VAR __DS0SecondaryBase = 
+		SUMMARIZE(__DS0Core, 'factSpendClean'[methode], [IsGrandTotalColumnTotal])
+
+	VAR __DS0Secondary = 
+		TOPN(102, __DS0SecondaryBase, [IsGrandTotalColumnTotal], 1, 'factSpendClean'[methode], 1)
+
+	VAR __DS0BodyLimited = 
+		NATURALLEFTOUTERJOIN(
+			__DS0PrimaryWindowed,
+			SUBSTITUTEWITHINDEX(
+				__DS0Core,
+				"ColumnIndex",
+				__DS0Secondary,
+				[IsGrandTotalColumnTotal],
+				ASC,
+				'factSpendClean'[methode],
+				ASC
+			)
+		)
+
+EVALUATE
+	__DS0Secondary
+
+ORDER BY
+	[IsGrandTotalColumnTotal], 'factSpendClean'[methode]
+
+EVALUATE
+	__DS0BodyLimited
+
+ORDER BY
+	[IsGrandTotalRowTotal] DESC,
+	[SortBy_DM1_0] DESC,
+	'factSpendClean'[Kostensoortomschr.],
+	[ColumnIndex]
