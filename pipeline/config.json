@@ -1,0 +1,75 @@
+{
+  "jaar": 2025,
+
+  "paden": {
+    "spend_ruw": "C:/Users/ian_a/Projects/UMCG-scope3/00_raw/Totaalbestand spend 2025 - beveiligd.xlsx",
+    "koppeltabellen": "koppeltabellen",
+    "output": "output"
+  },
+  
+  "koppeltabellen": {
+    "correcties_bedrag": "opschoning/correcties_bedrag.csv",
+    "kostensoort_naar_categorie": "afbakening/kostensoort_naar_categorie.csv",
+    "uitzonderingen_regel": "afbakening/uitzonderingen_regel.csv",
+    "regel_labels": "afbakening/regel_labels.csv",
+    "categorie_naar_methode": "afbakening/categorie_naar_methode.csv",
+    "leverancier_mapping": "classificatie/leverancier_mapping.csv",
+    "llm_mapping": "classificatie/llm_mapping.csv",
+    "unspsc_mapping": "classificatie/unspsc_mapping.csv",
+    "kostensoort_mapping": "classificatie/kostensoort_mapping.csv",
+    "exiobase_categorieen": "referentie/exiobase_categorieen.csv",
+    "leverancier_master_uitzonderingen": "opschoning/leverancier_master_uitzonderingen.csv",
+    "emissiefactoren": "referentie/emissiefactoren_exiobase.csv",
+    "prijsindex": "referentie/prijsindex_cbs.csv"
+  },
+
+  "berekening": {
+    "exiobase_prijsjaar": 2024,
+    "btw_in_bedrag": 0.0
+  },
+
+  "controle_leveranciers": {
+    "max_bedrag_zonder_leverancier": 100000
+  },
+
+  "wachtwoord_variabele": "SPEND_WW",
+
+  "csv": {
+    "sep": ";",
+    "encoding": "utf-8-sig"
+  },
+
+  "controle_inlezen": {
+    "aantal_regels": 865284,
+    "totaal_bedrag": 802323505,
+    "tolerantie_bedrag": 1
+  },
+
+  "kolommen": {
+    "bedrag": "Wrd./versl.val.",
+    "hoeveelheid": "Totl. ingev. hoevh.",
+    "boekdatum": "Boek.datum",
+    "codes": ["Kost.soort", "Leveranciersnr", "Tegenrek.", "UNSPSC", "Artikel", "Pos", "Ink.doc.", "Doc.nr."],
+    "codes_zonder_voorloopnullen": ["Kost.soort", "Leveranciersnr"],
+    "persoonsgegevens": ["Budgethoudernaam", "Budgethouderemailadres"]
+  },
+
+  "uitgesloten_categorieen": ["buiten scope", "scope 1/2", "scope 1/2 + cat. 3"],
+
+  "volgorde_exiobase_bronnen": [
+    "leverancier",
+    "regel_label_afbakening",
+    "regel_label_classificatie",
+    "unspsc",
+    "kostensoort"
+  ],
+
+  "controle_vaste_codes": [
+    {
+      "omschrijving": "Roche-kortingen worden verrekend met de Roche-inkoop (besluit C3.6)",
+      "kost_soort": ["4621105", "4621101"],
+      "lev_naam_bevat": "ROCHE",
+      "exiobase_code": "90"
+    }
+  ]
+}
