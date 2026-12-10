@@ -8,7 +8,7 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
-annotation PBI_QueryOrder = ["dimKalender","dimKalenderStart","factLabDisposables","_Measures","03a_regels_signalen","factSpendRaw","factSpendClean"]
+annotation PBI_QueryOrder = ["dimKalender","dimKalenderStart","factLabDisposables","_Measures","03a_regels_signalen","factSpendRaw","factSpendClean","factSpendGeclassificeerd"]
 
 annotation PBI_ProTooling = ["DevMode","DaxQueryView_Desktop"]
 
@@ -22,6 +22,7 @@ ref table factSpendRaw
 ref table factSpendClean
 ref table GHG-categorieën
 ref table Huizen
+ref table factSpendGeclassificeerd
 
 ref cultureInfo en-US
 

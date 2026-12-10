@@ -136,6 +136,19 @@
             "width": 234
           },
           "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1614.92700519866,
+            "y": 306.24245316828421
+          },
+          "nodeIndex": "factSpendGeclassificeerd",
+          "nodeLineageTag": "8cf50517-427b-4658-9671-fda512785083",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "Alle tabellen",

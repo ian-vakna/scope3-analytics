@@ -1,0 +1,210 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "372bed50e475f398b8d2",
+  "position": {
+    "x": 419.31034482758622,
+    "y": 25.221674876847288,
+    "z": 3,
+    "height": 438.22660098522164,
+    "width": 844.92610837438417,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendGeclassificeerd"
+                    }
+                  },
+                  "Property": "ghg_categorie_def"
+                }
+              },
+              "queryRef": "factSpendGeclassificeerd.ghg_categorie_def",
+              "nativeQueryRef": "ghg_categorie_def",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "factSpendGeclassificeerd"
+                        }
+                      },
+                      "Property": "bedrag_gecorrigeerd"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(factSpendGeclassificeerd.bedrag_gecorrigeerd)",
+              "nativeQueryRef": "Som van bedrag_gecorrigeerd"
+            },
+            {
+              "field": {
+                "Arithmetic": {
+                  "Left": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "factSpendGeclassificeerd"
+                            }
+                          },
+                          "Property": "bedrag_gecorrigeerd"
+                        }
+                      },
+                      "Function": 0
+                    }
+                  },
+                  "Right": {
+                    "ScopedEval": {
+                      "Expression": {
+                        "Aggregation": {
+                          "Expression": {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "factSpendGeclassificeerd"
+                                }
+                              },
+                              "Property": "bedrag_gecorrigeerd"
+                            }
+                          },
+                          "Function": 0
+                        }
+                      },
+                      "Scope": []
+                    }
+                  },
+                  "Operator": 3
+                }
+              },
+              "queryRef": "Divide(Sum(factSpendGeclassificeerd.bedrag_gecorrigeerd), ScopedEval(Sum(factSpendGeclassificeerd.bedrag_gecorrigeerd), []))",
+              "nativeQueryRef": "% van eindtotaal voor Som van bedrag_gecorrigeerd"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "factSpendGeclassificeerd"
+                      }
+                    },
+                    "Property": "bedrag_gecorrigeerd"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "fedb6d46d1afa55471a5",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendGeclassificeerd"
+              }
+            },
+            "Property": "ghg_categorie_def"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "8b855f40189ee0c6f60f",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "factSpendGeclassificeerd"
+                  }
+                },
+                "Property": "bedrag_gecorrigeerd"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9a91cd32c688d2c3070a",
+        "field": {
+          "Arithmetic": {
+            "Left": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "factSpendGeclassificeerd"
+                      }
+                    },
+                    "Property": "bedrag_gecorrigeerd"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "Right": {
+              "ScopedEval": {
+                "Expression": {
+                  "Aggregation": {
+                    "Expression": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "factSpendGeclassificeerd"
+                          }
+                        },
+                        "Property": "bedrag_gecorrigeerd"
+                      }
+                    },
+                    "Function": 0
+                  }
+                },
+                "Scope": []
+              }
+            },
+            "Operator": 3
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

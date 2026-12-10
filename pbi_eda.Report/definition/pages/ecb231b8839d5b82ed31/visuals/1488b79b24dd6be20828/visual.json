@@ -1,0 +1,317 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "1488b79b24dd6be20828",
+  "position": {
+    "x": 419.31034482758622,
+    "y": 510.73891625615761,
+    "z": 4,
+    "height": 539.11330049261085,
+    "width": 1402.9556650246304,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendGeclassificeerd"
+                    }
+                  },
+                  "Property": "exiobase_code_def"
+                }
+              },
+              "queryRef": "factSpendGeclassificeerd.exiobase_code_def",
+              "nativeQueryRef": "exiobase_code_def"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendGeclassificeerd"
+                    }
+                  },
+                  "Property": "Kostensoortomschr."
+                }
+              },
+              "queryRef": "factSpendGeclassificeerd.Kostensoortomschr.",
+              "nativeQueryRef": "Kostensoortomschr."
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "factSpendGeclassificeerd"
+                        }
+                      },
+                      "Property": "bedrag_gecorrigeerd"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(factSpendGeclassificeerd.bedrag_gecorrigeerd)",
+              "nativeQueryRef": "Som van bedrag_gecorrigeerd"
+            },
+            {
+              "field": {
+                "Arithmetic": {
+                  "Left": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "factSpendGeclassificeerd"
+                            }
+                          },
+                          "Property": "bedrag_gecorrigeerd"
+                        }
+                      },
+                      "Function": 0
+                    }
+                  },
+                  "Right": {
+                    "ScopedEval": {
+                      "Expression": {
+                        "Aggregation": {
+                          "Expression": {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "factSpendGeclassificeerd"
+                                }
+                              },
+                              "Property": "bedrag_gecorrigeerd"
+                            }
+                          },
+                          "Function": 0
+                        }
+                      },
+                      "Scope": []
+                    }
+                  },
+                  "Operator": 3
+                }
+              },
+              "queryRef": "Divide(Sum(factSpendGeclassificeerd.bedrag_gecorrigeerd), ScopedEval(Sum(factSpendGeclassificeerd.bedrag_gecorrigeerd), []))",
+              "nativeQueryRef": "%",
+              "displayName": "%"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendGeclassificeerd"
+                    }
+                  },
+                  "Property": "Kst categorie4"
+                }
+              },
+              "queryRef": "factSpendGeclassificeerd.Kst categorie4",
+              "nativeQueryRef": "Kst categorie4"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendGeclassificeerd"
+                    }
+                  },
+                  "Property": "Kst categorie5"
+                }
+              },
+              "queryRef": "factSpendGeclassificeerd.Kst categorie5",
+              "nativeQueryRef": "Kst categorie5"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendGeclassificeerd"
+                    }
+                  },
+                  "Property": "Kst categorie6"
+                }
+              },
+              "queryRef": "factSpendGeclassificeerd.Kst categorie6",
+              "nativeQueryRef": "Kst categorie6"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "factSpendGeclassificeerd"
+                      }
+                    },
+                    "Property": "bedrag_gecorrigeerd"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6de0805a40d6a74cc3b3",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "factSpendGeclassificeerd"
+                  }
+                },
+                "Property": "bedrag_gecorrigeerd"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d49d0784f5d369213b67",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendGeclassificeerd"
+              }
+            },
+            "Property": "Kst categorie4"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "be2fd3ce1c4679408af7",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendGeclassificeerd"
+              }
+            },
+            "Property": "Kst categorie5"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "068f2239918d3d388521",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendGeclassificeerd"
+              }
+            },
+            "Property": "Kst categorie6"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "95d8aa8c70145505b232",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendGeclassificeerd"
+              }
+            },
+            "Property": "Kostensoortomschr."
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "49d587d0fafc29aabccc",
+        "field": {
+          "Arithmetic": {
+            "Left": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "factSpendGeclassificeerd"
+                      }
+                    },
+                    "Property": "bedrag_gecorrigeerd"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "Right": {
+              "ScopedEval": {
+                "Expression": {
+                  "Aggregation": {
+                    "Expression": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "factSpendGeclassificeerd"
+                          }
+                        },
+                        "Property": "bedrag_gecorrigeerd"
+                      }
+                    },
+                    "Function": 0
+                  }
+                },
+                "Scope": []
+              }
+            },
+            "Operator": 3
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2c2d4e5e176cce295b7b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendGeclassificeerd"
+              }
+            },
+            "Property": "exiobase_code_def"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

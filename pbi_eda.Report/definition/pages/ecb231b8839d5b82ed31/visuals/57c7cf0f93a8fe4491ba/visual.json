@@ -1,0 +1,142 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "57c7cf0f93a8fe4491ba",
+  "position": {
+    "x": 45.714285714285715,
+    "y": 70.935960591133,
+    "z": 1,
+    "height": 242.75862068965517,
+    "width": 282.16748768472905,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendGeclassificeerd"
+                    }
+                  },
+                  "Property": "methode"
+                }
+              },
+              "queryRef": "factSpendGeclassificeerd.methode",
+              "nativeQueryRef": "methode",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendGeclassificeerd"
+                    }
+                  },
+                  "Property": "terugval_spend_based"
+                }
+              },
+              "queryRef": "factSpendGeclassificeerd.terugval_spend_based",
+              "nativeQueryRef": "terugval_spend_based",
+              "active": false
+            }
+          ]
+        }
+      }
+    },
+    "expansionStates": [
+      {
+        "roles": [
+          "Values"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "factSpendGeclassificeerd.methode"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "factSpendGeclassificeerd"
+                    }
+                  },
+                  "Property": "methode"
+                }
+              }
+            ],
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "factSpendGeclassificeerd.terugval_spend_based"
+            ],
+            "isCollapsed": true,
+            "isPinned": true
+          }
+        ],
+        "root": {}
+      }
+    ],
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "22d9979c05c933578d78",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendGeclassificeerd"
+              }
+            },
+            "Property": "methode"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "14c20573632937cb566a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "factSpendGeclassificeerd"
+              }
+            },
+            "Property": "terugval_spend_based"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

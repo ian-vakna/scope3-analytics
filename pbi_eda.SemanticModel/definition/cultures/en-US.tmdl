@@ -10834,9 +10834,2978 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "entity__measure.frisius_tCO2e_scop3_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Frisius tCO2e scop3 3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "frisius tCO2e scop3 3": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.frisius__tCO2_scope_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Frisius % tCO2 scope 3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "frisius % tCO2 scope 3": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "frisius percentage tco2 scope 3": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "frisius pct tco2 scope 3": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.frisius_spend__scope_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Frisius spend € scope 3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "frisius spend € scope 3": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.frisius__spend_scope_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Frisius % spend scope 3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "frisius % spend scope 3": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "frisius percentage spend scope 3": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "frisius pct spend scope 3": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.spend_UMCG__frisius": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Spend UMCG + Frisius"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "spend UMCG + frisius": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_raw.ziekenhuis_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendRaw",
+			          "ConceptualProperty": "Ziekenhuis_key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ziekenhuis key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ziekenhuis_key": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "ziekenhuis solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis interpretation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis resolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis answer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "ziekenhuis mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "ziekenhuis secret": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "ziekenhuis source": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_clean.ziekenhuis_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendClean",
+			          "ConceptualProperty": "Ziekenhuis_key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ziekenhuis key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ziekenhuis_key": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "ziekenhuis solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis interpretation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis resolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ziekenhuis answer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "ziekenhuis mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "ziekenhuis secret": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "ziekenhuis source": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "huizen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Huizen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "huizen": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "huizen.Hui": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Huizen",
+			          "ConceptualProperty": "Huis"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Hui": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "huizen.huisvolgorde": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Huizen",
+			          "ConceptualProperty": "Huisvolgorde"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "huisvolgorde": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "huizen.toelichting": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Huizen",
+			          "ConceptualProperty": "Toelichting"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "toelichting": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fact spend geclassificeerd": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "factSpendGeclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "statistic spend geclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "element spend geclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "information spend geclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "statement spend geclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "detail spend geclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "circumstance spend geclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "point spend geclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "occurrence spend geclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "happening spend geclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "deed spend geclassificeerd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.Doc_nr_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Doc.nr."
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Doc.nr.": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.kpl_of_WBS": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Kpl of WBS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kpl of WBS": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kpl of WB": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.kpl_of_WBS_omschrijving": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Kpl of WBS omschrijving"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kpl of WBS omschrijving": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kpl of WB omschrijving": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.sector": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Sector"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sector": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "subdivision": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "division": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "segment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "quarter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.afdeling": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Afdeling"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "afdeling": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.boek_datum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Boek.datum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "boek.datum": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_spend_geclassificeerd.doc_srt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "DocSrt"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "doc srt": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DocSrt": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.Doc_srt_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Doc.srt.status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Doc.srt.status": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "doc.srt. category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "doc.srt. importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "doc.srt. prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "doc.srt. prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "doc.srt. condition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "doc.srt. class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "doc.srt. grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "doc.srt. level": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "doc.srt. position": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "doc.srt. rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.kost_soort": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Kost.soort"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kost.soort": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.kst_categorie4": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Kst categorie4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kst categorie4": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.kst_categorie5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Kst categorie5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kst categorie5": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.kst_categorie6": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Kst categorie6"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kst categorie6": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.tegenrek_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Tegenrek."
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tegenrek.": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.kostensoortomschr_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Kostensoortomschr."
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kostensoortomschr.": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.totl__ingev__hoevh_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Totl. ingev. hoevh."
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "totl. ingev. hoevh.": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.geboek_EH": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "GeboekEH"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "geboek EH": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "GeboekEH": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.Wrd__versl_val_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Wrd./versl.val."
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Wrd./versl.val.": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.vest": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Vest"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vest": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "t-shirt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "tee": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.artikel": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Artikel"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "artikel": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.artikelomschrijving": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Artikelomschrijving"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "artikelomschrijving": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.omschrijving": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Omschrijving"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "omschrijving": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.Ink_doc_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Ink.doc."
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Ink.doc.": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.pos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Pos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.leveranciersnr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Leveranciersnr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "leveranciersnr": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.lev_naam": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Lev naam"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lev naam": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.straat__huisnummer": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Straat + huisnummer"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "straat + huisnummer": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.postcode": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Postcode"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "postcode": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.plaat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Plaats"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "plaat": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.landcode": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Landcode"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "landcode": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.BTW_ID_nr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "BTW ID nr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "BTW ID nr": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID nr": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "btw identification nr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "btw identity nr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "btw identifier nr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "btw credential nr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "identification nr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity nr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier nr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential nr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.Artikelnr_lev_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Artikelnr.lev."
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Artikelnr.lev.": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.artikelsoort": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Artikelsoort"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "artikelsoort": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.unspsc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "UNSPSC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "unspsc": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.UNSPSC_description": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "UNSPSC description"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "UNSPSC description": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "description": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "unspsc appearance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "unspsc descriptor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "unspsc explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "unspsc specification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "appearance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "descriptor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "specification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "unspsc account": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "unspsc overview": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.risicoklasse": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Risicoklasse"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "risicoklasse": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.aoc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "AOC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aoc": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.AOC_omschrijving": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "AOC Omschrijving"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "AOC omschrijving": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.inkoopgroep": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "Inkoopgroep"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "inkoopgroep": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.bedrag_positief": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "bedrag_positief"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bedrag positief": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "bedrag_positief": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.bedrag_negatief": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "bedrag_negatief"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bedrag negatief": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "bedrag_negatief": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.is_wb": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "is_wbs"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "is wb": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "is_wbs": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "wb": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.thema": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "thema"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "thema": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.ghg_categorie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "ghg_categorie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ghg categorie": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ghg_categorie": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.methode": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "methode"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "methode": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.bron_activiteitsdata": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "bron_activiteitsdata"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bron activiteitsdata": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "bron_activiteitsdata": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.terugval_spend_based": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "terugval_spend_based"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "terugval spend based": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "terugval_spend_based": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.zekerheid_categorie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "zekerheid_categorie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zekerheid categorie": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zekerheid_categorie": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.heterogeen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "heterogeen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "heterogeen": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.toelichting": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "toelichting"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "toelichting": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.mapping_gevonden": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "mapping_gevonden"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mapping gevonden": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mapping_gevonden": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.spend_meetellen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "spend_meetellen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "spend meetellen": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "spend_meetellen": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.lev_sleutel": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "lev_sleutel"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lev sleutel": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "lev_sleutel": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.uitzondering_toelichting": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "uitzondering_toelichting"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "uitzondering toelichting": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "uitzondering_toelichting": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.uitzondering_toegepast": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "uitzondering_toegepast"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "uitzondering toegepast": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "uitzondering_toegepast": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.alleen_hoeveelheid": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "alleen_hoeveelheid"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "alleen hoeveelheid": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "alleen_hoeveelheid": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.omschrijving_norm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "omschrijving_norm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "omschrijving norm": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "omschrijving_norm": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "omschrijving standard": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "omschrijving average": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "omschrijving custom": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "omschrijving rule": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "omschrijving model": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "omschrijving type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "omschrijving mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "omschrijving median": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "omschrijving pattern": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.cat_llm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "cat_llm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cat llm": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cat_llm": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.nr_llm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "nr_llm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nr llm": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nr_llm": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.herkomst": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "herkomst"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "herkomst": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.ghg_categorie_def": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "ghg_categorie_def"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ghg categorie def": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ghg_categorie_def": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.bron_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "bron_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bron label": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "bron_label": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "bron sticker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "bron tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "bron decal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "bron name tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.589
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.cat_leverancier": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "cat_leverancier"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cat leverancier": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cat_leverancier": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.nr_leverancier": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "nr_leverancier"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nr leverancier": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nr_leverancier": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.bron_rij": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "bron_rij"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bron rij": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "bron_rij": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.bedrag_gecorrigeerd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "bedrag_gecorrigeerd"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bedrag gecorrigeerd": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "bedrag_gecorrigeerd": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.correctie_reden": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "correctie_reden"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "correctie reden": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "correctie_reden": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.abs_bedrag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "abs_bedrag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "abs bedrag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "abs_bedrag": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.teken": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "teken"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "teken": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.storno_paar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "storno_paar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "storno paar": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "storno_paar": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.netto_negatief": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "netto_negatief"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "netto negatief": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "netto_negatief": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.master_sleutel": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "master_sleutel"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "master sleutel": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "master_sleutel": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.master_naam": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "master_naam"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "master naam": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "master_naam": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.exiobase_code_mapping": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "exiobase_code_mapping"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "exiobase code mapping": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "exiobase_code_mapping": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "exiobase id mapping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "exiobase key mapping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.onderbouwing_mapping": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "onderbouwing_mapping"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "onderbouwing mapping": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "onderbouwing_mapping": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.match_mapping": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "match_mapping"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "match mapping": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "match_mapping": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "mapping": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.unspsc_sleutel": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "unspsc_sleutel"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "unspsc sleutel": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "unspsc_sleutel": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.exiobase_code_unspsc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "exiobase_code_unspsc"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "exiobase code unspsc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "exiobase_code_unspsc": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "exiobase id unspsc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "exiobase key unspsc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.exiobase_code_def": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "exiobase_code_def"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "exiobase code def": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "exiobase_code_def": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "exiobase id def": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "exiobase key def": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.bron_exiobase": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "bron_exiobase"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bron exiobase": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "bron_exiobase": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.llm_sleutel": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "llm_sleutel"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "llm sleutel": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "llm_sleutel": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd.exiobase_code_llm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "factSpendGeclassificeerd",
+			          "ConceptualProperty": "exiobase_code_llm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "exiobase code llm": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "exiobase_code_llm": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "exiobase id llm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "exiobase key llm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "fact_spend_clean_has_master_sleutel": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendClean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_clean": {
+			          "Target": {
+			            "Entity": "fact_spend_clean"
+			          }
+			        },
+			        "fact_spend_clean.master_sleutel": {
+			          "Target": {
+			            "Entity": "fact_spend_clean.master_sleutel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_clean"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_clean.master_sleutel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_clean_have_master_sleutels"
+			        }
+			      ]
+			    },
+			    "fact_spend_clean_has_netto_negatief": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendClean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_clean": {
+			          "Target": {
+			            "Entity": "fact_spend_clean"
+			          }
+			        },
+			        "fact_spend_clean.netto_negatief": {
+			          "Target": {
+			            "Entity": "fact_spend_clean.netto_negatief"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_clean"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_clean.netto_negatief"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_clean_have_netto_negatiefs"
+			        }
+			      ]
+			    },
+			    "fact_spend_clean_has_storno_paar": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendClean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_clean": {
+			          "Target": {
+			            "Entity": "fact_spend_clean"
+			          }
+			        },
+			        "fact_spend_clean.storno_paar": {
+			          "Target": {
+			            "Entity": "fact_spend_clean.storno_paar"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_clean"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_clean.storno_paar"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_clean_have_storno_paars"
+			        }
+			      ]
+			    },
+			    "fact_spend_clean_has_teken": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendClean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_clean": {
+			          "Target": {
+			            "Entity": "fact_spend_clean"
+			          }
+			        },
+			        "fact_spend_clean.teken": {
+			          "Target": {
+			            "Entity": "fact_spend_clean.teken"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_clean"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_clean.teken"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_clean_have_tekens"
+			        }
+			      ]
+			    },
+			    "fact_spend_clean_has_abs_bedrag": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendClean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_clean": {
+			          "Target": {
+			            "Entity": "fact_spend_clean"
+			          }
+			        },
+			        "fact_spend_clean.abs_bedrag": {
+			          "Target": {
+			            "Entity": "fact_spend_clean.abs_bedrag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_clean"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_clean.abs_bedrag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_clean_have_abs_bedrags"
+			        }
+			      ]
+			    },
+			    "fact_spend_clean_has_correctie_reden": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendClean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_clean": {
+			          "Target": {
+			            "Entity": "fact_spend_clean"
+			          }
+			        },
+			        "fact_spend_clean.correctie_reden": {
+			          "Target": {
+			            "Entity": "fact_spend_clean.correctie_reden"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_clean"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_clean.correctie_reden"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_clean_have_correctie_redens"
+			        }
+			      ]
+			    },
 			    "fact_spend_clean_has_bedrag_gecorrigeerd": {
 			      "Binding": {
 			        "ConceptualEntity": "factSpendClean"
@@ -20723,6 +23692,51 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
+			    "fact_spend_geclassificeerd_in_postcode": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.postcode": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.postcode"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "fact_spend_geclassificeerd.postcode"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.postcode"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_are_in_postcodes"
+			        }
+			      ]
+			    },
 			    "fact_spend_clean_in_postcode": {
 			      "Binding": {
 			        "ConceptualEntity": "factSpendClean"
@@ -20906,204 +23920,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "some_fact_lab_disposables_are_included_fact_lab_disposables"
-			        }
-			      ]
-			    },
-			    "fact_spend_clean_has_correctie_reden": {
-			      "Binding": {
-			        "ConceptualEntity": "factSpendClean"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_spend_clean": {
-			          "Target": {
-			            "Entity": "fact_spend_clean"
-			          }
-			        },
-			        "fact_spend_clean.correctie_reden": {
-			          "Target": {
-			            "Entity": "fact_spend_clean.correctie_reden"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_spend_clean"
-			            },
-			            "Object": {
-			              "Role": "fact_spend_clean.correctie_reden"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_spend_clean_have_correctie_redens"
-			        }
-			      ]
-			    },
-			    "fact_spend_clean_has_abs_bedrag": {
-			      "Binding": {
-			        "ConceptualEntity": "factSpendClean"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_spend_clean": {
-			          "Target": {
-			            "Entity": "fact_spend_clean"
-			          }
-			        },
-			        "fact_spend_clean.abs_bedrag": {
-			          "Target": {
-			            "Entity": "fact_spend_clean.abs_bedrag"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_spend_clean"
-			            },
-			            "Object": {
-			              "Role": "fact_spend_clean.abs_bedrag"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_spend_clean_have_abs_bedrags"
-			        }
-			      ]
-			    },
-			    "fact_spend_clean_has_teken": {
-			      "Binding": {
-			        "ConceptualEntity": "factSpendClean"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_spend_clean": {
-			          "Target": {
-			            "Entity": "fact_spend_clean"
-			          }
-			        },
-			        "fact_spend_clean.teken": {
-			          "Target": {
-			            "Entity": "fact_spend_clean.teken"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_spend_clean"
-			            },
-			            "Object": {
-			              "Role": "fact_spend_clean.teken"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_spend_clean_have_tekens"
-			        }
-			      ]
-			    },
-			    "fact_spend_clean_has_storno_paar": {
-			      "Binding": {
-			        "ConceptualEntity": "factSpendClean"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_spend_clean": {
-			          "Target": {
-			            "Entity": "fact_spend_clean"
-			          }
-			        },
-			        "fact_spend_clean.storno_paar": {
-			          "Target": {
-			            "Entity": "fact_spend_clean.storno_paar"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_spend_clean"
-			            },
-			            "Object": {
-			              "Role": "fact_spend_clean.storno_paar"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_spend_clean_have_storno_paars"
-			        }
-			      ]
-			    },
-			    "fact_spend_clean_has_netto_negatief": {
-			      "Binding": {
-			        "ConceptualEntity": "factSpendClean"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_spend_clean": {
-			          "Target": {
-			            "Entity": "fact_spend_clean"
-			          }
-			        },
-			        "fact_spend_clean.netto_negatief": {
-			          "Target": {
-			            "Entity": "fact_spend_clean.netto_negatief"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_spend_clean"
-			            },
-			            "Object": {
-			              "Role": "fact_spend_clean.netto_negatief"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_spend_clean_have_netto_negatiefs"
-			        }
-			      ]
-			    },
-			    "fact_spend_clean_has_master_sleutel": {
-			      "Binding": {
-			        "ConceptualEntity": "factSpendClean"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_spend_clean": {
-			          "Target": {
-			            "Entity": "fact_spend_clean"
-			          }
-			        },
-			        "fact_spend_clean.master_sleutel": {
-			          "Target": {
-			            "Entity": "fact_spend_clean.master_sleutel"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_spend_clean"
-			            },
-			            "Object": {
-			              "Role": "fact_spend_clean.master_sleutel"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_spend_clean_have_master_sleutels"
 			        }
 			      ]
 			    },
@@ -21305,6 +24121,3141 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
+			    "GHGcategorieën_has_entity__measure_frisius_tCO2e_scop3_3": {
+			      "Binding": {
+			        "ConceptualEntity": "GHG-categorieën"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "GHGcategorieën": {
+			          "Target": {
+			            "Entity": "GHGcategorieën"
+			          }
+			        },
+			        "entity__measure.frisius_tCO2e_scop3_3": {
+			          "Target": {
+			            "Entity": "entity__measure.frisius_tCO2e_scop3_3"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "GHGcategorieën"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.frisius_tCO2e_scop3_3"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "GHGcategorieëns_have_frisius_tCO2e_scop3_3"
+			        }
+			      ]
+			    },
+			    "huizen_has_entity__measure_frisius_tCO2e_scop3_3": {
+			      "Binding": {
+			        "ConceptualEntity": "Huizen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "huizen": {
+			          "Target": {
+			            "Entity": "huizen"
+			          }
+			        },
+			        "entity__measure.frisius_tCO2e_scop3_3": {
+			          "Target": {
+			            "Entity": "entity__measure.frisius_tCO2e_scop3_3"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "huizen"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.frisius_tCO2e_scop3_3"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "huizens_have_frisius_tCO2e_scop3_3"
+			        }
+			      ]
+			    },
+			    "GHGcategorieën_has_entity__measure_frisius__tCO2_scope_3": {
+			      "Binding": {
+			        "ConceptualEntity": "GHG-categorieën"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "GHGcategorieën": {
+			          "Target": {
+			            "Entity": "GHGcategorieën"
+			          }
+			        },
+			        "entity__measure.frisius__tCO2_scope_3": {
+			          "Target": {
+			            "Entity": "entity__measure.frisius__tCO2_scope_3"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "GHGcategorieën"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.frisius__tCO2_scope_3"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "GHGcategorieëns_have_frisius__tCO2_scope_3"
+			        }
+			      ]
+			    },
+			    "huizen_has_entity__measure_frisius__tCO2_scope_3": {
+			      "Binding": {
+			        "ConceptualEntity": "Huizen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "huizen": {
+			          "Target": {
+			            "Entity": "huizen"
+			          }
+			        },
+			        "entity__measure.frisius__tCO2_scope_3": {
+			          "Target": {
+			            "Entity": "entity__measure.frisius__tCO2_scope_3"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "huizen"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.frisius__tCO2_scope_3"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "huizens_have_frisius__tCO2_scope_3"
+			        }
+			      ]
+			    },
+			    "GHGcategorieën_has_entity__measure_frisius_spend__scope_3": {
+			      "Binding": {
+			        "ConceptualEntity": "GHG-categorieën"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "GHGcategorieën": {
+			          "Target": {
+			            "Entity": "GHGcategorieën"
+			          }
+			        },
+			        "entity__measure.frisius_spend__scope_3": {
+			          "Target": {
+			            "Entity": "entity__measure.frisius_spend__scope_3"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "GHGcategorieën"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.frisius_spend__scope_3"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "GHGcategorieëns_have_frisius_spend__scope_3"
+			        }
+			      ]
+			    },
+			    "huizen_has_entity__measure_frisius_spend__scope_3": {
+			      "Binding": {
+			        "ConceptualEntity": "Huizen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "huizen": {
+			          "Target": {
+			            "Entity": "huizen"
+			          }
+			        },
+			        "entity__measure.frisius_spend__scope_3": {
+			          "Target": {
+			            "Entity": "entity__measure.frisius_spend__scope_3"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "huizen"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.frisius_spend__scope_3"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "huizens_have_frisius_spend__scope_3"
+			        }
+			      ]
+			    },
+			    "GHGcategorieën_has_entity__measure_frisius__spend_scope_3": {
+			      "Binding": {
+			        "ConceptualEntity": "GHG-categorieën"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "GHGcategorieën": {
+			          "Target": {
+			            "Entity": "GHGcategorieën"
+			          }
+			        },
+			        "entity__measure.frisius__spend_scope_3": {
+			          "Target": {
+			            "Entity": "entity__measure.frisius__spend_scope_3"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "GHGcategorieën"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.frisius__spend_scope_3"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "GHGcategorieëns_have_frisius__spend_scope_3"
+			        }
+			      ]
+			    },
+			    "huizen_has_entity__measure_frisius__spend_scope_3": {
+			      "Binding": {
+			        "ConceptualEntity": "Huizen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "huizen": {
+			          "Target": {
+			            "Entity": "huizen"
+			          }
+			        },
+			        "entity__measure.frisius__spend_scope_3": {
+			          "Target": {
+			            "Entity": "entity__measure.frisius__spend_scope_3"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "huizen"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.frisius__spend_scope_3"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "huizens_have_frisius__spend_scope_3"
+			        }
+			      ]
+			    },
+			    "GHGcategorieën_has_entity__measure_spend_UMCG__frisius": {
+			      "Binding": {
+			        "ConceptualEntity": "GHG-categorieën"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "GHGcategorieën": {
+			          "Target": {
+			            "Entity": "GHGcategorieën"
+			          }
+			        },
+			        "entity__measure.spend_UMCG__frisius": {
+			          "Target": {
+			            "Entity": "entity__measure.spend_UMCG__frisius"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "GHGcategorieën"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.spend_UMCG__frisius"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "GHGcategorieëns_have_spend_UMCG__frisius"
+			        }
+			      ]
+			    },
+			    "huizen_has_entity__measure_spend_UMCG__frisius": {
+			      "Binding": {
+			        "ConceptualEntity": "Huizen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "huizen": {
+			          "Target": {
+			            "Entity": "huizen"
+			          }
+			        },
+			        "entity__measure.spend_UMCG__frisius": {
+			          "Target": {
+			            "Entity": "entity__measure.spend_UMCG__frisius"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "huizen"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.spend_UMCG__frisius"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "huizens_have_spend_UMCG__frisius"
+			        }
+			      ]
+			    },
+			    "fact_spend_clean_has_entity__measure_spend_UMCG__frisius": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendClean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_clean": {
+			          "Target": {
+			            "Entity": "fact_spend_clean"
+			          }
+			        },
+			        "entity__measure.spend_UMCG__frisius": {
+			          "Target": {
+			            "Entity": "entity__measure.spend_UMCG__frisius"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_clean"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.spend_UMCG__frisius"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_clean_have_spend_UMCG__frisius"
+			        }
+			      ]
+			    },
+			    "huizen_has_Hui": {
+			      "Binding": {
+			        "ConceptualEntity": "Huizen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "huizen": {
+			          "Target": {
+			            "Entity": "huizen"
+			          }
+			        },
+			        "huizen.Hui": {
+			          "Target": {
+			            "Entity": "huizen.Hui"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "huizen"
+			            },
+			            "Object": {
+			              "Role": "huizen.Hui"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "huizens_have_Hui"
+			        }
+			      ]
+			    },
+			    "huizen_has_huisvolgorde": {
+			      "Binding": {
+			        "ConceptualEntity": "Huizen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "huizen": {
+			          "Target": {
+			            "Entity": "huizen"
+			          }
+			        },
+			        "huizen.huisvolgorde": {
+			          "Target": {
+			            "Entity": "huizen.huisvolgorde"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "huizen"
+			            },
+			            "Object": {
+			              "Role": "huizen.huisvolgorde"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "huizens_have_huisvolgordes"
+			        }
+			      ]
+			    },
+			    "huizen_has_toelichting": {
+			      "Binding": {
+			        "ConceptualEntity": "Huizen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "huizen": {
+			          "Target": {
+			            "Entity": "huizen"
+			          }
+			        },
+			        "huizen.toelichting": {
+			          "Target": {
+			            "Entity": "huizen.toelichting"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "huizen"
+			            },
+			            "Object": {
+			              "Role": "huizen.toelichting"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "huizens_have_toelichtings"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_Doc_nr_": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.Doc_nr_": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.Doc_nr_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.Doc_nr_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_Doc_nr_"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_kpl_of_WBS": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.kpl_of_WBS": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.kpl_of_WBS"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.kpl_of_WBS"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_kpl_of_WBS"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_kpl_of_WBS_omschrijving": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.kpl_of_WBS_omschrijving": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.kpl_of_WBS_omschrijving"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.kpl_of_WBS_omschrijving"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_kpl_of_WBS_omschrijving"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_sector": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.sector": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.sector"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.sector"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_sectors"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_afdeling": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.afdeling": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.afdeling"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.afdeling"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_afdelings"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_boek_datum": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.boek_datum": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.boek_datum"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.boek_datum"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_boek_data"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_doc_srt": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.doc_srt": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.doc_srt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.doc_srt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_doc_srts"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_Doc_srt_status": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.Doc_srt_status": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.Doc_srt_status"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.Doc_srt_status"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_Doc_srt_statuses"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_kost_soort": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.kost_soort": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.kost_soort"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.kost_soort"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_kost_soorts"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_kst_categorie4": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.kst_categorie4": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.kst_categorie4"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.kst_categorie4"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_kst_categorie4"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_kst_categorie5": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.kst_categorie5": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.kst_categorie5"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.kst_categorie5"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_kst_categorie5"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_kst_categorie6": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.kst_categorie6": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.kst_categorie6"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.kst_categorie6"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_kst_categorie6"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_tegenrek_": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.tegenrek_": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.tegenrek_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.tegenrek_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_tegenrek_"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_kostensoortomschr_": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.kostensoortomschr_": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.kostensoortomschr_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.kostensoortomschr_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_kostensoortomschr_"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_totl__ingev__hoevh_": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.totl__ingev__hoevh_": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.totl__ingev__hoevh_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.totl__ingev__hoevh_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_totl__ingev__hoevh_"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_geboek_EH": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.geboek_EH": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.geboek_EH"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.geboek_EH"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_geboek_EHs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_Wrd__versl_val_": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.Wrd__versl_val_": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.Wrd__versl_val_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.Wrd__versl_val_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_Wrd__versl_val_"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_vest": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.vest": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.vest"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.vest"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_vests"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_artikel": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.artikel": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.artikel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.artikel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_artikels"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_artikelomschrijving": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.artikelomschrijving": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.artikelomschrijving"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.artikelomschrijving"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_artikelomschrijvings"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_omschrijving": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.omschrijving": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.omschrijving"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.omschrijving"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_omschrijvings"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_Ink_doc_": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.Ink_doc_": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.Ink_doc_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.Ink_doc_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_Ink_doc_"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_pos": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.pos": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.pos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.pos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_pos"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_leveranciersnr": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.leveranciersnr": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.leveranciersnr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.leveranciersnr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_leveranciersnrs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_lev_naam": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.lev_naam": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.lev_naam"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.lev_naam"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_lev_naams"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_straat__huisnummer": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.straat__huisnummer": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.straat__huisnummer"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.straat__huisnummer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_straat__huisnummers"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_postcode": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.postcode": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.postcode"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.postcode"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_postcodes"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_plaat": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.plaat": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.plaat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.plaat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_plaats"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_landcode": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.landcode": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.landcode"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.landcode"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_landcodes"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_BTW_ID_nr": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.BTW_ID_nr": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.BTW_ID_nr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.BTW_ID_nr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_BTW_ID_nr"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_Artikelnr_lev_": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.Artikelnr_lev_": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.Artikelnr_lev_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.Artikelnr_lev_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_Artikelnr_lev_"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_artikelsoort": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.artikelsoort": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.artikelsoort"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.artikelsoort"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_artikelsoorts"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_unspsc": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.unspsc": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.unspsc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.unspsc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_unspscs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_UNSPSC_description": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.UNSPSC_description": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.UNSPSC_description"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.UNSPSC_description"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_UNSPSC_descriptions"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_risicoklasse": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.risicoklasse": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.risicoklasse"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.risicoklasse"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_risicoklasses"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_aoc": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.aoc": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.aoc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.aoc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_aocs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_AOC_omschrijving": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.AOC_omschrijving": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.AOC_omschrijving"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.AOC_omschrijving"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_AOC_omschrijvings"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_inkoopgroep": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.inkoopgroep": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.inkoopgroep"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.inkoopgroep"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_inkoopgroeps"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_bedrag_positief": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.bedrag_positief": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.bedrag_positief"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.bedrag_positief"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_bedrag_positiefs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_bedrag_negatief": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.bedrag_negatief": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.bedrag_negatief"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.bedrag_negatief"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_bedrag_negatiefs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_is_wb": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.is_wb": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.is_wb"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.is_wb"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_is_wb"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_thema": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.thema": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.thema"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.thema"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_themas"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_ghg_categorie": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.ghg_categorie": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.ghg_categorie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.ghg_categorie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_ghg_categories"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_methode": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.methode": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.methode"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.methode"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_methodes"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_bron_activiteitsdata": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.bron_activiteitsdata": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.bron_activiteitsdata"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.bron_activiteitsdata"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_bron_activiteitsdatas"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_terugval_spend_based": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.terugval_spend_based": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.terugval_spend_based"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.terugval_spend_based"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_terugval_spend_based"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_zekerheid_categorie": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.zekerheid_categorie": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.zekerheid_categorie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.zekerheid_categorie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_zekerheid_categories"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_heterogeen": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.heterogeen": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.heterogeen"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.heterogeen"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_heterogeens"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_toelichting": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.toelichting": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.toelichting"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.toelichting"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_toelichtings"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_mapping_gevonden": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.mapping_gevonden": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.mapping_gevonden"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.mapping_gevonden"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_mapping_gevondens"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_spend_meetellen": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.spend_meetellen": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.spend_meetellen"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.spend_meetellen"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_spend_meetellen"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_lev_sleutel": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.lev_sleutel": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.lev_sleutel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.lev_sleutel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_lev_sleutels"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_uitzondering_toelichting": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.uitzondering_toelichting": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.uitzondering_toelichting"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.uitzondering_toelichting"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_uitzondering_toelichtings"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_uitzondering_toegepast": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.uitzondering_toegepast": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.uitzondering_toegepast"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.uitzondering_toegepast"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_uitzondering_toegepasts"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_alleen_hoeveelheid": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.alleen_hoeveelheid": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.alleen_hoeveelheid"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.alleen_hoeveelheid"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_alleen_hoeveelheids"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_omschrijving_norm": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.omschrijving_norm": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.omschrijving_norm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.omschrijving_norm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_omschrijving_norms"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_cat_llm": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.cat_llm": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.cat_llm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.cat_llm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_cat_llms"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_nr_llm": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.nr_llm": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.nr_llm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.nr_llm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_nr_llms"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_herkomst": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.herkomst": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.herkomst"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.herkomst"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_herkomsts"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_ghg_categorie_def": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.ghg_categorie_def": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.ghg_categorie_def"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.ghg_categorie_def"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_ghg_categorie_defs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_bron_label": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.bron_label": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.bron_label"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.bron_label"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_bron_labels"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_cat_leverancier": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.cat_leverancier": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.cat_leverancier"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.cat_leverancier"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_cat_leveranciers"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_nr_leverancier": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.nr_leverancier": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.nr_leverancier"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.nr_leverancier"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_nr_leveranciers"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_bron_rij": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.bron_rij": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.bron_rij"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.bron_rij"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_bron_rijs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_bedrag_gecorrigeerd": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.bedrag_gecorrigeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.bedrag_gecorrigeerd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.bedrag_gecorrigeerd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_bedrag_gecorrigeerds"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_correctie_reden": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.correctie_reden": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.correctie_reden"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.correctie_reden"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_correctie_redens"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_abs_bedrag": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.abs_bedrag": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.abs_bedrag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.abs_bedrag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_abs_bedrags"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_teken": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.teken": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.teken"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.teken"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_tekens"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_storno_paar": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.storno_paar": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.storno_paar"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.storno_paar"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_storno_paars"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_netto_negatief": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.netto_negatief": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.netto_negatief"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.netto_negatief"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_netto_negatiefs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_master_sleutel": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.master_sleutel": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.master_sleutel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.master_sleutel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_master_sleutels"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_master_naam": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.master_naam": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.master_naam"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.master_naam"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_master_naams"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_exiobase_code_mapping": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.exiobase_code_mapping": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.exiobase_code_mapping"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.exiobase_code_mapping"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_exiobase_code_mapping"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_onderbouwing_mapping": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.onderbouwing_mapping": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.onderbouwing_mapping"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.onderbouwing_mapping"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_onderbouwing_mapping"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_match_mapping": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.match_mapping": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.match_mapping"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.match_mapping"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_match_mapping"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_unspsc_sleutel": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.unspsc_sleutel": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.unspsc_sleutel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.unspsc_sleutel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_unspsc_sleutels"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_exiobase_code_unspsc": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.exiobase_code_unspsc": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.exiobase_code_unspsc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.exiobase_code_unspsc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_exiobase_code_unspscs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_exiobase_code_def": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.exiobase_code_def": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.exiobase_code_def"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.exiobase_code_def"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_exiobase_code_defs"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_bron_exiobase": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.bron_exiobase": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.bron_exiobase"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.bron_exiobase"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_bron_exiobases"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_llm_sleutel": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.llm_sleutel": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.llm_sleutel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.llm_sleutel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_llm_sleutels"
+			        }
+			      ]
+			    },
+			    "fact_spend_geclassificeerd_has_exiobase_code_llm": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendGeclassificeerd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_geclassificeerd": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd"
+			          }
+			        },
+			        "fact_spend_geclassificeerd.exiobase_code_llm": {
+			          "Target": {
+			            "Entity": "fact_spend_geclassificeerd.exiobase_code_llm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_geclassificeerd"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_geclassificeerd.exiobase_code_llm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_geclassificeerd_have_exiobase_code_llms"
+			        }
+			      ]
+			    },
 			    "fact_spend_raw_has_dim_kalender": {
 			      "Binding": {
 			        "ConceptualEntity": "factSpendRaw"
@@ -21348,6 +27299,52 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_kalenders_have_fact_spend_raw"
+			        }
+			      ]
+			    },
+			    "fact_spend_raw_has_huizen": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendRaw"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_raw": {
+			          "Target": {
+			            "Entity": "fact_spend_raw"
+			          }
+			        },
+			        "huizen": {
+			          "Target": {
+			            "Entity": "huizen"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_raw"
+			            },
+			            "Object": {
+			              "Role": "huizen"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_raw_have_huizens"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "huizen"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_raw"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "huizens_have_fact_spend_raw"
 			        }
 			      ]
 			    },
@@ -21427,6 +27424,52 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fact_spend_clean_have_GHGcategorieëns"
+			        }
+			      ]
+			    },
+			    "fact_spend_clean_has_huizen": {
+			      "Binding": {
+			        "ConceptualEntity": "factSpendClean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_spend_clean": {
+			          "Target": {
+			            "Entity": "fact_spend_clean"
+			          }
+			        },
+			        "huizen": {
+			          "Target": {
+			            "Entity": "huizen"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_spend_clean"
+			            },
+			            "Object": {
+			              "Role": "huizen"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_spend_clean_have_huizens"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "huizen"
+			            },
+			            "Object": {
+			              "Role": "fact_spend_clean"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "huizens_have_fact_spend_clean"
 			        }
 			      ]
 			    }

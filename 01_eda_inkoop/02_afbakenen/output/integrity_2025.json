@@ -1,0 +1,33 @@
+{
+  "reporting_year": 2025,
+  "generated_at": "2026-12-09T11:32:40+00:00",
+  "input": {
+    "path": "C:\\Users\\ian_a\\Projects\\UMCG-scope3\\01_eda_inkoop\\01_kolommen_begrijpen\\output\\spend_2025.parquet",
+    "sha256": "5b229f582dbf0f9b04668ef91b7fefd239594821e5a741a19be1d55138b3cf53"
+  },
+  "mapping": {
+    "path": "C:\\Users\\ian_a\\Projects\\UMCG-scope3\\01_eda_inkoop\\02_afbakenen\\kostensoort_naar_categorie.csv",
+    "sha256": "7ca9088e487f18763e9a35c6b906d8208e2b27eb10cd1457152ce4ee963cebbe"
+  },
+  "exceptions": {
+    "path": "C:\\Users\\ian_a\\Projects\\UMCG-scope3\\01_eda_inkoop\\02_afbakenen\\uitzonderingen_regel.csv",
+    "sha256": "2c8a4e55e3cb82d6a61a354b8d471be78cda1d12ae9d46ec6bf52bb454054c34"
+  },
+  "totals_before": {
+    "rows": 865284,
+    "net_eur": 802323504.57,
+    "absolute_eur": 1004314311.65
+  },
+  "totals_after": {
+    "rows": 865284,
+    "net_eur": 802323504.57,
+    "absolute_eur": 1004314311.65
+  },
+  "unmapped_cost_types": 0,
+  "rows_without_label": 0,
+  "flags": {
+    "alleen_hoeveelheid": 112863,
+    "is_wbs": 54999,
+    "amount_missing": 0
+  }
+}
