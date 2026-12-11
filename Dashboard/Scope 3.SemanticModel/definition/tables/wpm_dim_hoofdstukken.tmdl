@@ -1,0 +1,35 @@
+table wpm_dim_hoofdstukken
+	lineageTag: e4133237-cf29-4819-95ef-51d1ec7548cc
+
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c761073-45fd-4add-ab0b-03d7eaaac781
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column wpm_hoofdstuk
+		dataType: string
+		lineageTag: 8b51752e-3d4a-479a-ad4e-acb766cee9aa
+		summarizeBy: none
+		sourceColumn: wpm_hoofdstuk
+
+		annotation SummarizationSetBy = Automatic
+
+	partition wpm_dim_hoofdstukken = m
+		mode: import
+		source =
+				let
+				    Bron = wpm_data,
+				    wpm_hoofdstukken_Sheet = Bron{[Item="wpm_hoofdstukken",Kind="Sheet"]}[Data],
+				    #"Headers met verhoogd niveau" = Table.PromoteHeaders(wpm_hoofdstukken_Sheet, [PromoteAllScalars=true]),
+				    #"Type gewijzigd" = Table.TransformColumnTypes(#"Headers met verhoogd niveau",{{"id", Int64.Type}, {"wpm_hoofdstuk", type text}})
+				in
+				    #"Type gewijzigd"
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

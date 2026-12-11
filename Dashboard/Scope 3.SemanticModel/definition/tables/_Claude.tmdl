@@ -1,0 +1,717 @@
+table _Claude
+	lineageTag: 770a04c2-933f-4dcd-b7c9-e86ade9d9d41
+
+	/// Rapportagejaar: het geselecteerde jaar. Bij meerdere of geen selectie: het laatste geselecteerde jaar met spend- of afvaldata.
+	measure Rapportagejaar =
+			VAR _jarenMetData =
+			    FILTER (
+			        VALUES ( _dim_kalender[Jaar] ),
+			        VAR _jaar = _dim_kalender[Jaar]
+			        RETURN
+			            CALCULATE (
+			                NOT ISEMPTY ( spend_fct_dummy ) || NOT ISEMPTY ( afval_fct_per_jaar ),
+			                REMOVEFILTERS (),
+			                _dim_kalender[Jaar] = _jaar
+			            )
+			    )
+			VAR _laatsteMetData = MAXX ( _jarenMetData, _dim_kalender[Jaar] )
+			RETURN
+			    IF (
+			        HASONEVALUE ( _dim_kalender[Jaar] ),
+			        VALUES ( _dim_kalender[Jaar] ),
+			        COALESCE ( _laatsteMetData, MAX ( _dim_kalender[Jaar] ) )
+			    )
+		formatString: 0
+		displayFolder: 5. Jaar en WPM-proxy
+		lineageTag: 4f970ff2-2422-4483-ae17-44146e0f99df
+
+	/// Meest recente jaar met WPM-data dat niet later is dan het rapportagejaar (vastgestelde keuze 2).
+	measure 'WPM bronjaar' =
+			VAR _jaar = [Rapportagejaar]
+			VAR _laatsteDatum =
+			    CALCULATE (
+			        MAX ( wpm_fct_per_jaar[jaar] ),
+			        REMOVEFILTERS (),
+			        wpm_fct_per_jaar[jaar] <= DATE ( _jaar, 12, 31 )
+			    )
+			RETURN
+			    IF ( NOT ISBLANK ( _laatsteDatum ), YEAR ( _laatsteDatum ) )
+		formatString: 0
+		displayFolder: 5. Jaar en WPM-proxy
+		lineageTag: 66c50fce-4244-4769-af2e-1f3735506ed7
+
+	/// TRUE als de WPM-emissie uit een eerder jaar komt dan het rapportagejaar.
+	measure 'WPM is proxy' =
+			VAR _jaar = [Rapportagejaar]
+			VAR _bronjaar = [WPM bronjaar]
+			RETURN
+			    NOT ISBLANK ( _bronjaar ) && _bronjaar < _jaar
+		displayFolder: 5. Jaar en WPM-proxy
+		lineageTag: 442afa87-ffa0-42ee-904b-eb390f3879c5
+
+	/// Spend-based emissie (Exiobase) van de regels die meetellen (spend_meetellen = TRUE).
+	measure 'Emissie spend (t CO2e)' =
+			VAR _kg =
+			    CALCULATE (
+			        SUM ( spend_fct_dummy[kg_co2e] ),
+			        spend_fct_dummy[spend_meetellen] = TRUE ()
+			    )
+			RETURN
+			    DIVIDE ( _kg, 1000 )
+		formatString: #,0
+		displayFolder: 1. Emissie
+		lineageTag: a088703a-c88d-4747-a9d9-31174b818738
+
+	/// Activity-based emissie afval (cat. 5).
+	measure 'Emissie afval (t CO2e)' =
+			VAR _kg = SUM ( afval_fct_per_jaar[emissie_ghg_kg_co2e] )
+			RETURN
+			    DIVIDE ( _kg, 1000 )
+		formatString: #,0
+		displayFolder: 1. Emissie
+		lineageTag: ecbd5262-4317-439c-85b9-830517d3a7d0
+
+	/// Emissie zakelijke reizen en woon-werk (cat. 6 en 7) uit WPM, voor het WPM bronjaar. Het jaarfilter wordt vervangen door het bronjaar (proxy). Let op: WPM levert kg CO2, geen CO2e.
+	measure 'Emissie WPM (t CO2e)' =
+			VAR _bronjaar = [WPM bronjaar]
+			VAR _kg =
+			    CALCULATE (
+			        SUM ( wpm_fct_per_jaar[kg_co2] ),
+			        REMOVEFILTERS ( _dim_kalender ),
+			        _dim_kalender[Jaar] = _bronjaar
+			    )
+			RETURN
+			    IF ( NOT ISBLANK ( _bronjaar ), DIVIDE ( _kg, 1000 ) )
+		formatString: #,0
+		displayFolder: 1. Emissie
+		lineageTag: 9c4438d4-194e-439d-a1c5-954013bb0e58
+
+	/// Totale scope 3-emissie: spend + afval + WPM. Filtert een visual op een kolom die alleen in één bron bestaat (bijv. thema of leverancier in spend, afvalstroom in afval), dan tellen de andere bronnen niet mee.
+	measure 'Emissie scope 3 (t CO2e)' =
+			VAR _filterSpend = ISFILTERED ( spend_fct_dummy )
+			VAR _filterAfval =
+			    ISFILTERED ( afval_fct_per_jaar ) || ISFILTERED ( afval_dim_factoren )
+			VAR _filterWpm =
+			    ISFILTERED ( wpm_fct_per_jaar )
+			        || ISFILTERED ( wpm_dim_hoofdstukken )
+			        || ISFILTERED ( wpm_dim_vervoersmiddelen )
+			VAR _spend =
+			    IF ( NOT _filterAfval && NOT _filterWpm, [Emissie spend (t CO2e)] )
+			VAR _afval =
+			    IF ( NOT _filterSpend && NOT _filterWpm, [Emissie afval (t CO2e)] )
+			VAR _wpm =
+			    IF ( NOT _filterSpend && NOT _filterAfval, [Emissie WPM (t CO2e)] )
+			VAR _totaal = _spend + _afval + _wpm
+			RETURN
+			    IF ( NOT ISBLANK ( _spend ) || NOT ISBLANK ( _afval ) || NOT ISBLANK ( _wpm ), _totaal )
+		formatString: #,0
+		displayFolder: 1. Emissie
+		lineageTag: c5465d6f-d303-45af-bfdc-e69ff859b662
+
+	/// Aandeel in de totale scope 3-emissie van het geselecteerde jaar. De noemer negeert filters op categorie, thema, kostensoort, leverancier, organisatie en de bronspecifieke kolommen; jaar- en methodefilters blijven staan.
+	measure 'Aandeel van totaal %' =
+			VAR _emissie = [Emissie scope 3 (t CO2e)]
+			VAR _totaal =
+			    CALCULATE (
+			        [Emissie scope 3 (t CO2e)],
+			        REMOVEFILTERS ( ghg_dim_emissiecategorie ),
+			        REMOVEFILTERS ( spend_fct_dummy ),
+			        REMOVEFILTERS ( afval_fct_per_jaar ),
+			        REMOVEFILTERS ( afval_dim_factoren ),
+			        REMOVEFILTERS ( wpm_fct_per_jaar ),
+			        REMOVEFILTERS ( wpm_dim_hoofdstukken ),
+			        REMOVEFILTERS ( wpm_dim_vervoersmiddelen )
+			    )
+			RETURN
+			    DIVIDE ( _emissie, _totaal )
+		formatString: 0.0%
+		displayFolder: 1. Emissie
+		lineageTag: e5ee4719-f8ed-44fe-b9ba-ed40c56b8a16
+
+	/// Uitgaven met een scope 3-categorie.
+	measure 'Uitgaven (EUR)' =
+			CALCULATE (
+			    SUM ( spend_fct_dummy[bedrag_gecorrigeerd] ),
+			    KEEPFILTERS ( NOT ISBLANK ( spend_fct_dummy[categorie_id] ) )
+			)
+		formatString: € #,0
+		displayFolder: 2. Uitgaven
+		lineageTag: f53eb1b5-f3ad-4ffa-958a-ed5987dfb596
+
+	/// Uitgaven zonder scope 3-categorie (buiten scope 3).
+	measure 'Uitgaven buiten scope (EUR)' =
+			CALCULATE (
+			    SUM ( spend_fct_dummy[bedrag_gecorrigeerd] ),
+			    KEEPFILTERS ( ISBLANK ( spend_fct_dummy[categorie_id] ) )
+			)
+		formatString: € #,0
+		displayFolder: 2. Uitgaven
+		lineageTag: 6bb1c0a6-4f79-4f64-9147-319b213d2abc
+
+	/// kg CO2e per euro over de spend-regels die meetellen.
+	measure 'Intensiteit (kg CO2e per EUR)' =
+			VAR _kg = [Emissie spend (t CO2e)] * 1000
+			VAR _eur =
+			    CALCULATE (
+			        SUM ( spend_fct_dummy[bedrag_gecorrigeerd] ),
+			        spend_fct_dummy[spend_meetellen] = TRUE ()
+			    )
+			RETURN
+			    DIVIDE ( _kg, _eur )
+		formatString: 0.000
+		displayFolder: 2. Uitgaven
+		lineageTag: 1019cbe1-0ae5-48fb-81f4-16b6c1f75d00
+
+	/// Aandeel van de scope 3-emissie berekend met leveranciersspecifieke data of de hybride methode (M-HYBR).
+	measure 'Aandeel leveranciersdata %' =
+			VAR _totaal = [Emissie scope 3 (t CO2e)]
+			VAR _leverancier =
+			    CALCULATE (
+			        [Emissie scope 3 (t CO2e)],
+			        KEEPFILTERS (
+			            FILTER (
+			                ALL ( ghg_dim_berekeningsmethode[methode_type], ghg_dim_berekeningsmethode[methode_id] ),
+			                ghg_dim_berekeningsmethode[methode_type] = "Leveranciersspecifiek"
+			                    || ghg_dim_berekeningsmethode[methode_id] = "M-HYBR"
+			            )
+			        )
+			    )
+			RETURN
+			    DIVIDE ( _leverancier + 0, _totaal )
+		formatString: 0.0%
+		displayFolder: 3. Methode en datakwaliteit
+		lineageTag: 355c1a20-37fc-4c99-ab44-d3a881b5c9eb
+
+	/// Aandeel van de scope 3-emissie berekend spend-based (EEIO).
+	measure 'Aandeel spend-based %' =
+			VAR _totaal = [Emissie scope 3 (t CO2e)]
+			VAR _spendBased =
+			    CALCULATE (
+			        [Emissie scope 3 (t CO2e)],
+			        KEEPFILTERS ( ghg_dim_berekeningsmethode[methode_type] = "Spend-based" )
+			    )
+			RETURN
+			    DIVIDE ( _spendBased + 0, _totaal )
+		formatString: 0.0%
+		displayFolder: 3. Methode en datakwaliteit
+		lineageTag: ef98378b-c8da-4913-bdb6-b52465a44795
+
+	/// Gemiddelde datakwaliteit_rang gewogen naar emissie (1 = best, 4 = slechtst).
+	measure 'Gewogen datakwaliteit' =
+			VAR _perMethode =
+			    ADDCOLUMNS (
+			        VALUES ( ghg_dim_berekeningsmethode[methode_id] ),
+			        "@emissie", [Emissie scope 3 (t CO2e)],
+			        "@rang", CALCULATE ( MAX ( ghg_dim_berekeningsmethode[datakwaliteit_rang] ) )
+			    )
+			VAR _metRang = FILTER ( _perMethode, NOT ISBLANK ( [@rang] ) )
+			VAR _gewogen = SUMX ( _metRang, [@emissie] * [@rang] )
+			VAR _emissie = SUMX ( _metRang, [@emissie] )
+			RETURN
+			    DIVIDE ( _gewogen, _emissie )
+		formatString: 0.0
+		displayFolder: 3. Methode en datakwaliteit
+		lineageTag: fab3fafc-abf8-4ce7-9ef9-8444daea4327
+
+	/// Uitgaven van de regels die activity-based elders worden berekend, met spend-based als secundaire methode (spend_meetellen = FALSE, methode_id_secundair = M-SPEND). Via de inactieve relatie op methode_id_secundair.
+	measure 'Uitgaven fallback (EUR)' =
+			CALCULATE (
+			    SUM ( spend_fct_dummy[bedrag_gecorrigeerd] ),
+			    spend_fct_dummy[spend_meetellen] = FALSE (),
+			    KEEPFILTERS ( spend_fct_dummy[methode_id_secundair] = "M-SPEND" ),
+			    USERELATIONSHIP ( spend_fct_dummy[methode_id_secundair], ghg_dim_berekeningsmethode[methode_id] )
+			)
+		formatString: € #,0
+		displayFolder: 4. Fallback spend-based (controle)
+		lineageTag: f394a2c3-3f41-4e2d-8c29-a7b115b1b782
+
+	/// Verhouding bedrag_exiobase / bedrag_gecorrigeerd over alle spend-regels die meetellen, ongeacht filters. Benadering van de prijscorrectie die de pipeline per regel toepast.
+	measure 'Prijscorrectiefactor Exiobase' =
+			CALCULATE (
+			    DIVIDE (
+			        SUM ( spend_fct_dummy[bedrag_exiobase] ),
+			        SUM ( spend_fct_dummy[bedrag_gecorrigeerd] )
+			    ),
+			    REMOVEFILTERS (),
+			    spend_fct_dummy[spend_meetellen] = TRUE ()
+			)
+		formatString: 0.000
+		displayFolder: 4. Fallback spend-based (controle)
+		lineageTag: 16f3c389-bc5b-4d23-9b78-64e7348dede9
+
+	/// Spend-based schatting ter controle voor cat. 5, 6 en 7. Telt NOOIT mee in Emissie scope 3.
+	measure 'Emissie fallback spend-based (t CO2e)' =
+			VAR _prijscorrectie = [Prijscorrectiefactor Exiobase]
+			VAR _kg =
+			    CALCULATE (
+			        SUMX (
+			            spend_fct_dummy,
+			            spend_fct_dummy[bedrag_gecorrigeerd]
+			                * RELATED ( ghg_dim_exiobase_factoren[ef_kg_co2e_per_eur] )
+			        ),
+			        spend_fct_dummy[spend_meetellen] = FALSE (),
+			        KEEPFILTERS ( spend_fct_dummy[methode_id_secundair] = "M-SPEND" ),
+			        USERELATIONSHIP ( spend_fct_dummy[methode_id_secundair], ghg_dim_berekeningsmethode[methode_id] )
+			    )
+			RETURN
+			    DIVIDE ( _kg * _prijscorrectie, 1000 )
+		formatString: #,0
+		displayFolder: 4. Fallback spend-based (controle)
+		lineageTag: a4bb13c2-d564-4657-9dbf-0e594e0c5a58
+
+	/// Activity-based emissie van de categorieën met een spend-based fallback: afval (cat. 5) en WPM (cat. 6 en 7).
+	measure 'Emissie activity-based (t CO2e)' =
+			VAR _afval = [Emissie afval (t CO2e)]
+			VAR _wpm = [Emissie WPM (t CO2e)]
+			RETURN
+			    IF ( NOT ISBLANK ( _afval ) || NOT ISBLANK ( _wpm ), _afval + _wpm )
+		formatString: #,0
+		displayFolder: 4. Fallback spend-based (controle)
+		lineageTag: 2eb67c1f-02e0-41f1-bc41-42a89cf504b4
+
+	/// (activity-based emissie - spend-based fallback) / spend-based fallback, per categorie.
+	measure 'Verschil activity vs spend %' =
+			VAR _activity = [Emissie activity-based (t CO2e)]
+			VAR _fallback = [Emissie fallback spend-based (t CO2e)]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _activity ) && NOT ISBLANK ( _fallback ),
+			        DIVIDE ( _activity - _fallback, _fallback )
+			    )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 4. Fallback spend-based (controle)
+		lineageTag: 54717b9c-08fe-41d8-837b-bc22d4e999da
+
+	/// Melding als WPM-data van een eerder jaar als benadering wordt gebruikt; anders leeg.
+	measure 'WPM proxy melding' =
+			VAR _jaar = [Rapportagejaar]
+			VAR _bronjaar = [WPM bronjaar]
+			RETURN
+			    IF (
+			        [WPM is proxy],
+			        "Cat. 6 en 7: WPM-data over " & _bronjaar & " gebruikt als benadering voor " & _jaar & ".",
+			        ""
+			    )
+		displayFolder: 6. Teksten
+		lineageTag: cb19bd11-9750-47e0-bfba-f8bb5a7450d8
+
+	/// Subtitel voor emissievisuals: eenheid plus, indien van toepassing, de WPM-proxymelding.
+	measure 'Subtitel emissie' =
+			VAR _melding = [WPM proxy melding]
+			RETURN
+			    "ton CO₂e · rapportagejaar " & [Rapportagejaar]
+			        & IF ( _melding <> "", " · " & _melding )
+		displayFolder: 6. Teksten
+		lineageTag: 7b692ef4-8e06-4c15-a473-37ca77c03927
+
+	/// Subtitel voor mobiliteitsvisuals: eenheid, WPM-bronjaar en of het een benadering is.
+	measure 'Subtitel mobiliteit' =
+			VAR _jaar = [Rapportagejaar]
+			VAR _bronjaar = [WPM bronjaar]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( _bronjaar ), "ton CO₂ · geen WPM-data beschikbaar",
+			        [WPM is proxy],
+			            "ton CO₂ · WPM-data over " & _bronjaar & ", gebruikt als benadering voor " & _jaar,
+			        "ton CO₂ · WPM-data over " & _bronjaar
+			    )
+		displayFolder: 6. Teksten
+		lineageTag: 6f464025-2e39-4770-9532-6d083119d7ae
+
+	/// Status per scope 3-categorie voor het GHG Protocol-overzicht (11.1): gerapporteerd, uitgesloten of relevant zonder data.
+	measure Rapportagestatus =
+			VAR _relevant = SELECTEDVALUE ( ghg_dim_emissiecategorie[is_relevant] )
+			VAR _emissie = [Emissie scope 3 (t CO2e)]
+			RETURN
+			    IF (
+			        HASONEVALUE ( ghg_dim_emissiecategorie[categorie_id] ),
+			        SWITCH (
+			            TRUE (),
+			            _relevant = "Nee", "Uitgesloten (onderbouwd)",
+			            _emissie > 0, "Gerapporteerd",
+			            "Relevant, nog geen data"
+			        )
+			    )
+		displayFolder: 7. Compliance
+		lineageTag: 5b84794d-5647-4c31-b165-405b5f63e4f2
+
+	/// Aantal scope 3-categorieën dat als relevant is aangemerkt.
+	measure 'Relevante categorieën' =
+			CALCULATE (
+			    COUNTROWS ( ghg_dim_emissiecategorie ),
+			    ghg_dim_emissiecategorie[scope_nr] = 3,
+			    ghg_dim_emissiecategorie[is_relevant] = "Ja"
+			)
+		formatString: 0
+		displayFolder: 7. Compliance
+		lineageTag: cc08cb48-f4b5-412e-b9fd-cdd1aa0eb60f
+
+	/// Aantal relevante scope 3-categorieën zonder gerapporteerde emissie (gat in de rapportage).
+	measure 'Relevante categorieën zonder data' =
+			VAR _relevant =
+			    CALCULATETABLE (
+			        VALUES ( ghg_dim_emissiecategorie[categorie_id] ),
+			        ghg_dim_emissiecategorie[scope_nr] = 3,
+			        ghg_dim_emissiecategorie[is_relevant] = "Ja"
+			    )
+			VAR _zonderData =
+			    FILTER ( _relevant, NOT ( [Emissie scope 3 (t CO2e)] > 0 ) )
+			RETURN
+			    COUNTROWS ( _zonderData ) + 0
+		formatString: 0
+		displayFolder: 7. Compliance
+		lineageTag: 55f3ef83-7521-41d7-811a-36b1ebdaf6b8
+
+	/// Rang van de leverancier op spend-emissie (1 = hoogste), binnen de overige filters.
+	measure 'Rang leverancier' =
+			VAR _emissie = [Emissie spend (t CO2e)]
+			VAR _leveranciers =
+			    CALCULATETABLE (
+			        VALUES ( spend_fct_dummy[master_naam] ),
+			        REMOVEFILTERS ( spend_fct_dummy[master_naam] )
+			    )
+			RETURN
+			    IF (
+			        HASONEVALUE ( spend_fct_dummy[master_naam] ) && _emissie > 0,
+			        RANKX ( _leveranciers, [Emissie spend (t CO2e)], _emissie, DESC, SKIP )
+			    )
+		formatString: 0
+		displayFolder: 8. Leveranciers
+		lineageTag: cbf2be4c-1882-4ff5-ab46-a25b42861e36
+
+	/// Pareto: cumulatief aandeel in de spend-emissie van deze leverancier plus alle leveranciers met een hogere emissie.
+	measure 'Cumulatief aandeel leverancier %' =
+			VAR _emissie = [Emissie spend (t CO2e)]
+			VAR _leveranciers =
+			    FILTER (
+			        CALCULATETABLE (
+			            ADDCOLUMNS ( VALUES ( spend_fct_dummy[master_naam] ), "@emissie", [Emissie spend (t CO2e)] ),
+			            REMOVEFILTERS ( spend_fct_dummy[master_naam] )
+			        ),
+			        [@emissie] > 0
+			    )
+			VAR _totaal = SUMX ( _leveranciers, [@emissie] )
+			VAR _cumulatief = SUMX ( FILTER ( _leveranciers, [@emissie] >= _emissie ), [@emissie] )
+			RETURN
+			    IF (
+			        HASONEVALUE ( spend_fct_dummy[master_naam] ) && _emissie > 0,
+			        DIVIDE ( _cumulatief, _totaal )
+			    )
+		formatString: 0.0%
+		displayFolder: 8. Leveranciers
+		lineageTag: 76ef7ae6-cd26-4dfe-809c-475cfb7cd554
+
+	/// Aantal leveranciers dat samen 80% van de spend-emissie veroorzaakt (hoogste emissie eerst).
+	measure 'Leveranciers voor 80% emissie' =
+			VAR _leveranciers =
+			    FILTER (
+			        CALCULATETABLE (
+			            ADDCOLUMNS ( VALUES ( spend_fct_dummy[master_naam] ), "@emissie", [Emissie spend (t CO2e)] ),
+			            REMOVEFILTERS ( spend_fct_dummy[master_naam] )
+			        ),
+			        [@emissie] > 0
+			    )
+			VAR _totaal = SUMX ( _leveranciers, [@emissie] )
+			VAR _metCumulatief =
+			    ADDCOLUMNS (
+			        _leveranciers,
+			        "@cumulatief",
+			            SUMX (
+			                WINDOW ( 1, ABS, 0, REL, _leveranciers, ORDERBY ( [@emissie], DESC, spend_fct_dummy[master_naam], ASC ) ),
+			                [@emissie]
+			            )
+			    )
+			RETURN
+			    COUNTROWS ( FILTER ( _metCumulatief, [@cumulatief] - [@emissie] < 0.8 * _totaal ) )
+		formatString: #,0
+		displayFolder: 8. Leveranciers
+		lineageTag: 40bdab9c-0443-4b0c-9c01-5079ba11b3b1
+
+	/// Aantal leveranciers met spend die meetelt in scope 3.
+	measure 'Aantal leveranciers' =
+			CALCULATE (
+			    DISTINCTCOUNT ( spend_fct_dummy[master_naam] ),
+			    spend_fct_dummy[spend_meetellen] = TRUE ()
+			)
+		formatString: #,0
+		displayFolder: 8. Leveranciers
+		lineageTag: 7202e1d8-0e37-43a4-a157-fc2908126331
+
+	/// Thema met de hoogste spend-emissie binnen de huidige selectie (bijv. per leverancier).
+	measure 'Belangrijkste thema' =
+			VAR _perThema =
+			    FILTER (
+			        ADDCOLUMNS ( VALUES ( spend_fct_dummy[thema] ), "@emissie", [Emissie spend (t CO2e)] ),
+			        [@emissie] > 0
+			    )
+			VAR _top = TOPN ( 1, _perThema, [@emissie], DESC )
+			RETURN
+			    MAXX ( _top, spend_fct_dummy[thema] )
+		displayFolder: 8. Leveranciers
+		lineageTag: c7079158-acb5-4d27-8f8d-2c2c729633d0
+
+	/// Afgelegde kilometers uit WPM voor het WPM bronjaar (zelfde proxylogica als Emissie WPM).
+	measure 'Afstand WPM (km)' =
+			VAR _bronjaar = [WPM bronjaar]
+			VAR _km =
+			    CALCULATE (
+			        SUM ( wpm_fct_per_jaar[km] ),
+			        REMOVEFILTERS ( _dim_kalender ),
+			        _dim_kalender[Jaar] = _bronjaar
+			    )
+			RETURN
+			    IF ( NOT ISBLANK ( _bronjaar ), _km )
+		formatString: #,0
+		displayFolder: 9. Mobiliteit en afval
+		lineageTag: 784c1e7d-147b-447e-97a6-6059ea5f5b54
+
+	/// Gram CO2 per afgelegde kilometer (WPM).
+	measure 'Emissie per km (g CO2)' = DIVIDE ( [Emissie WPM (t CO2e)] * 1000000, [Afstand WPM (km)] )
+		formatString: #,0
+		displayFolder: 9. Mobiliteit en afval
+		lineageTag: 4f59f453-6528-427a-b2d3-3cafb7addc65
+
+	/// Gewicht afval in ton.
+	measure 'Gewicht afval (t)' = DIVIDE ( SUM ( afval_fct_per_jaar[gewicht_kg] ), 1000 )
+		formatString: #,0.0
+		displayFolder: 9. Mobiliteit en afval
+		lineageTag: 766e77c7-09ae-4ff7-b945-52fcb955efb5
+
+	/// kg CO2e per kg afval: laat zien welke stromen en verwerkingswijzen per kilo het zwaarst wegen.
+	measure 'Intensiteit afval (kg CO2e per kg)' = DIVIDE ( SUM ( afval_fct_per_jaar[emissie_ghg_kg_co2e] ), SUM ( afval_fct_per_jaar[gewicht_kg] ) )
+		formatString: 0.000
+		displayFolder: 9. Mobiliteit en afval
+		lineageTag: d0f8978d-4fad-4c73-a4e8-e5403b9d21ee
+
+	/// Aantal relevante scope 3-categorieën waarvoor emissie is gerapporteerd.
+	measure 'Gerapporteerde relevante categorieën' = [Relevante categorieën] - [Relevante categorieën zonder data]
+		formatString: 0
+		displayFolder: 7. Compliance
+		lineageTag: afaf3385-73db-4915-938e-9e975737a7ea
+
+	/// Aandeel van de relevante scope 3-categorieën waarvoor emissie is gerapporteerd.
+	measure 'Dekking relevante categorieën %' = DIVIDE ( [Gerapporteerde relevante categorieën], [Relevante categorieën] )
+		formatString: 0%
+		displayFolder: 7. Compliance
+		lineageTag: 04ae47de-2e70-4733-bd6b-0e56c52553b1
+
+	/// Kleurcode voor de Rapportagestatus (voorwaardelijke opmaak).
+	measure Statuskleur =
+			SWITCH (
+			    [Rapportagestatus],
+			    "Gerapporteerd", "#386641",
+			    "Relevant, nog geen data", "#BC4749",
+			    "Uitgesloten (onderbouwd)", "#6B6B60"
+			)
+		displayFolder: 7. Compliance
+		lineageTag: 380f4cc0-5942-44df-9ee3-fcdd1a30f73e
+
+	/// Wat er per scope 3-categorie nog moet gebeuren om aan GHG Protocol 11.1 te voldoen.
+	measure Compliance-aandachtspunt =
+			VAR _status = [Rapportagestatus]
+			VAR _wpm = [Emissie WPM (t CO2e)] > 0
+			VAR _spend = [Emissie spend (t CO2e)]
+			VAR _spendShare = [Aandeel spend-based %]
+			VAR _punten =
+			    IF ( _status = "Relevant, nog geen data", "Verzamel data of onderbouw waarom de categorie wordt uitgesloten. " )
+			        & IF (
+			            _wpm,
+			            "WPM levert CO₂, geen CO₂e"
+			                & IF ( [WPM is proxy], "; data over " & [WPM bronjaar] & " als benadering" )
+			                & ". "
+			        )
+			        & IF ( _wpm && _spend > 0, "Ook spend-regels meegeteld: controleer op dubbeltelling. " )
+			        & IF (
+			            _status = "Gerapporteerd" && _spendShare >= 0.5,
+			            "Overwegend spend-based: vervang voor de grootste leveranciers door leveranciersdata. "
+			        )
+			RETURN
+			    IF (
+			        HASONEVALUE ( ghg_dim_emissiecategorie[categorie_id] ),
+			        IF (
+			            _punten = "",
+			            IF ( _status = "Uitgesloten (onderbouwd)", "Uitsluiting en onderbouwing vermelden in het rapport.", "Geen" ),
+			            TRIM ( _punten )
+			        )
+			    )
+		displayFolder: 7. Compliance
+		lineageTag: 580db41f-848d-468e-b21b-2f00fecc8935
+
+	/// Aandeel in de spend-emissie (spend die meetelt). De noemer negeert filters op spend-kolommen (leverancier, kostensoort, thema, organisatie); jaar- en categoriefilters blijven staan.
+	measure 'Aandeel spend-emissie %' =
+			DIVIDE (
+			    [Emissie spend (t CO2e)],
+			    CALCULATE ( [Emissie spend (t CO2e)], REMOVEFILTERS ( spend_fct_dummy ) )
+			)
+		formatString: 0.0%
+		displayFolder: 10. Acties
+		lineageTag: c8f81e67-f3eb-47f4-bd01-e3ff6acc5f29
+
+	/// Intensiteit (kg CO2e per EUR) ten opzichte van het gemiddelde van alle spend die meetelt. 1,0 = gemiddeld.
+	measure 'Intensiteit index' =
+			DIVIDE (
+			    [Intensiteit (kg CO2e per EUR)],
+			    CALCULATE ( [Intensiteit (kg CO2e per EUR)], REMOVEFILTERS ( spend_fct_dummy ) )
+			)
+		formatString: 0.0"×"
+		displayFolder: 10. Acties
+		lineageTag: 29ae9dd3-6075-4e25-bbd4-df805a669c8d
+
+	/// Aanbevolen actie per kostensoort op basis van aandeel in de spend-emissie (drempel 3%) en intensiteit (drempel 1,25× gemiddeld).
+	measure 'Actie kostensoort' =
+			VAR _aandeel = [Aandeel spend-emissie %]
+			VAR _index = [Intensiteit index]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _aandeel ),
+			        SWITCH (
+			            TRUE (),
+			            _aandeel >= 0.03 && _index >= 1.25, "1 · Aanpakken: CO₂-eisen stellen en minder intensief alternatief zoeken",
+			            _aandeel >= 0.03, "2 · Volume of gebruik verminderen",
+			            _index >= 1.25, "3 · Bij volgende aanbesteding minder intensief alternatief kiezen",
+			            "4 · Monitoren"
+			        )
+			    )
+		displayFolder: 10. Acties
+		lineageTag: 5f30c454-0ddd-4285-a5a1-08329a580772
+
+	/// Aanbevolen actie per leverancier: leveranciers binnen de 80% van de spend-emissie benaderen voor eigen CO2-data, bij hoge intensiteit ook voor een reductieplan.
+	measure 'Actie leverancier' =
+			VAR _cumulatief = [Cumulatief aandeel leverancier %]
+			VAR _index = [Intensiteit index]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _cumulatief ),
+			        SWITCH (
+			            TRUE (),
+			            _cumulatief <= 0.8 && _index >= 1.25, "1 · Gesprek: reductieplan en eigen CO₂-data",
+			            _cumulatief <= 0.8, "2 · Leveranciersspecifieke CO₂-data opvragen",
+			            "3 · Monitoren"
+			        )
+			    )
+		displayFolder: 10. Acties
+		lineageTag: 628e8af8-ea4c-4809-a0d8-9d34627ed14c
+
+	/// Aanbevolen actie per sector of afdeling: agenderen bij een aandeel van 5% of meer, alternatieven zoeken bij hoge intensiteit.
+	measure 'Actie afdeling' =
+			VAR _aandeel = [Aandeel spend-emissie %]
+			VAR _index = [Intensiteit index]
+			VAR _thema = [Belangrijkste thema]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _aandeel ),
+			        SWITCH (
+			            TRUE (),
+			            _aandeel >= 0.05, "Agenderen bij budgethouder: " & _thema,
+			            _index >= 1.25, "Alternatieven zoeken voor " & _thema,
+			            "Monitoren"
+			        )
+			    )
+		displayFolder: 10. Acties
+		lineageTag: 963888eb-365b-4496-9a19-2ff9b2f7293b
+
+	/// WPM-emissie van auto's op benzine, diesel, hybride en andere fossiele brandstoffen (niet 100% elektrisch).
+	measure 'Emissie fossiele auto (t CO2)' =
+			CALCULATE (
+			    [Emissie WPM (t CO2e)],
+			    KEEPFILTERS (
+			        FILTER (
+			            ALL ( wpm_fct_per_jaar[wpm_vervoersmiddel] ),
+			            LEFT ( wpm_fct_per_jaar[wpm_vervoersmiddel], 4 ) = "Auto"
+			                && NOT CONTAINSSTRING ( wpm_fct_per_jaar[wpm_vervoersmiddel], "elektrisch" )
+			        )
+			    )
+			)
+		formatString: #,0
+		displayFolder: 10. Acties
+		lineageTag: fa2cc0ad-cb7f-4fef-9fe7-6389c5183819
+
+	/// Aandeel van fossiele auto's in de mobiliteitsemissie (WPM).
+	measure 'Aandeel fossiele auto %' = DIVIDE ( [Emissie fossiele auto (t CO2)], [Emissie WPM (t CO2e)] )
+		formatString: 0%
+		displayFolder: 10. Acties
+		lineageTag: 08eb631f-ed80-4940-b115-9b0784677b45
+
+	/// Reductiepotentieel als 10% van de fossiele auto-kilometers met het OV wordt gereisd (tegen de gemiddelde OV-emissie per km uit WPM).
+	measure 'Besparing 10% auto-km naar OV (t CO2)' =
+			VAR _filterAuto =
+			    FILTER (
+			        ALL ( wpm_fct_per_jaar[wpm_vervoersmiddel] ),
+			        LEFT ( wpm_fct_per_jaar[wpm_vervoersmiddel], 4 ) = "Auto"
+			            && NOT CONTAINSSTRING ( wpm_fct_per_jaar[wpm_vervoersmiddel], "elektrisch" )
+			    )
+			VAR _autoT = [Emissie fossiele auto (t CO2)]
+			VAR _autoKm = CALCULATE ( [Afstand WPM (km)], KEEPFILTERS ( _filterAuto ) )
+			VAR _ovGramPerKm =
+			    CALCULATE (
+			        [Emissie per km (g CO2)],
+			        REMOVEFILTERS ( wpm_fct_per_jaar[wpm_vervoersmiddel] ),
+			        LEFT ( wpm_fct_per_jaar[wpm_vervoersmiddel], 3 ) = "OV "
+			    )
+			RETURN
+			    IF ( _autoT > 0, 0.1 * ( _autoT - _autoKm * COALESCE ( _ovGramPerKm, 0 ) / 1000000 ) )
+		formatString: #,0
+		displayFolder: 10. Acties
+		lineageTag: acf92e4b-8307-4983-97f7-092033e7ed46
+
+	/// Aandeel van het afvalgewicht dat wordt verbrand.
+	measure 'Aandeel verbranding %' =
+			DIVIDE (
+			    CALCULATE ( [Gewicht afval (t)], KEEPFILTERS ( afval_fct_per_jaar[verwerkingswijze] = "Verbranding" ) ),
+			    [Gewicht afval (t)]
+			)
+		formatString: 0%
+		displayFolder: 10. Acties
+		lineageTag: d4d148ba-1b69-4119-933d-256fc1060a57
+
+	/// Reductiepotentieel als 25% van het verbrande afval wordt gescheiden en gerecycled (tegen de gemiddelde recycling-intensiteit van het jaar).
+	measure 'Besparing 25% verbranding naar recycling (t CO2e)' =
+			VAR _gewicht = CALCULATE ( [Gewicht afval (t)], KEEPFILTERS ( afval_fct_per_jaar[verwerkingswijze] = "Verbranding" ) )
+			VAR _intVerbranding = CALCULATE ( [Intensiteit afval (kg CO2e per kg)], KEEPFILTERS ( afval_fct_per_jaar[verwerkingswijze] = "Verbranding" ) )
+			VAR _intRecycling =
+			    CALCULATE (
+			        [Intensiteit afval (kg CO2e per kg)],
+			        REMOVEFILTERS ( afval_fct_per_jaar ),
+			        afval_fct_per_jaar[verwerkingswijze] = "Recycling"
+			    )
+			RETURN
+			    IF ( _gewicht > 0, 0.25 * _gewicht * MAX ( _intVerbranding - _intRecycling, 0 ) )
+		formatString: #,0.0
+		displayFolder: 10. Acties
+		lineageTag: b7e3937a-c73d-4c80-98b1-ce1801d7b8c8
+
+	/// Kleurcode voor de actiekolommen (voorwaardelijke opmaak): rood = eerst aanpakken, oranje = tweede prioriteit, groen = bij aanbesteding, grijs = monitoren.
+	measure Actiekleur =
+			VAR _actie =
+			    SWITCH (
+			        TRUE (),
+			        ISINSCOPE ( spend_fct_dummy[master_naam] ), [Actie leverancier],
+			        ISINSCOPE ( spend_fct_dummy[Kost.soort] ) || ISINSCOPE ( spend_fct_dummy[Kostensoortomschr.] ), [Actie kostensoort],
+			        ISINSCOPE ( spend_fct_dummy[Afdeling] ) || ISINSCOPE ( spend_fct_dummy[Sector] ), [Actie afdeling]
+			    )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( _actie ), BLANK (),
+			        LEFT ( _actie, 1 ) = "1" || LEFT ( _actie, 9 ) = "Agenderen", "#BC4749",
+			        LEFT ( _actie, 1 ) = "2" || LEFT ( _actie, 12 ) = "Alternatieve", "#B86E00",
+			        CONTAINSSTRING ( _actie, "aanbesteding" ), "#386641",
+			        "#6B6B60"
+			    )
+		displayFolder: 10. Acties
+		lineageTag: d65ad8f2-3392-4417-86a3-60d8c613fe08
+
+	column Leeg
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b4a2409f-6691-4163-b2a5-0f9bec28f8ed
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Leeg]
+
+	partition _Claude = calculated
+		mode: import
+		source = ROW ( "Leeg", 0 )
+

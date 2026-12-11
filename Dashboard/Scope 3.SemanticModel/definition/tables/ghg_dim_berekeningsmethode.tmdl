@@ -1,0 +1,92 @@
+table ghg_dim_berekeningsmethode
+	lineageTag: 7cb4e1f7-e1a4-4cb7-95fc-d63ae18d68fa
+
+	column methode_id
+		dataType: string
+		lineageTag: 89dda883-0075-4cb8-a758-eec961a6cbb1
+		summarizeBy: none
+		sourceColumn: methode_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column methode_naam
+		dataType: string
+		lineageTag: 5b175ceb-721d-4eb2-ae49-09789c05e6cd
+		summarizeBy: none
+		sourceColumn: methode_naam
+		sortByColumn: sortering
+
+		annotation SummarizationSetBy = Automatic
+
+	column methode_naam_ghg
+		dataType: string
+		lineageTag: 1aabe701-bf81-42de-b3d2-695844950c40
+		summarizeBy: none
+		sourceColumn: methode_naam_ghg
+
+		annotation SummarizationSetBy = Automatic
+
+	column methode_type
+		dataType: string
+		lineageTag: 99cb4cb6-bea6-430d-a3b9-98338122a914
+		summarizeBy: none
+		sourceColumn: methode_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column databron_type
+		dataType: string
+		lineageTag: 508bb2fa-6c34-4bc3-9ad6-1bdfb0ddaec3
+		summarizeBy: none
+		sourceColumn: databron_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column datakwaliteit_rang
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f7b341d-6b7d-4615-8008-be787ddf41c2
+		summarizeBy: sum
+		sourceColumn: datakwaliteit_rang
+
+		annotation SummarizationSetBy = Automatic
+
+	column emissiefactorbron_standaard
+		dataType: string
+		lineageTag: 3e801fb2-2170-48f4-836f-a51dda23dea1
+		summarizeBy: none
+		sourceColumn: emissiefactorbron_standaard
+
+		annotation SummarizationSetBy = Automatic
+
+	column omschrijving
+		dataType: string
+		lineageTag: a1cc82cc-dbd2-4bda-a239-1805c7fba6ea
+		summarizeBy: none
+		sourceColumn: omschrijving
+
+		annotation SummarizationSetBy = Automatic
+
+	column sortering
+		dataType: int64
+		formatString: 0
+		lineageTag: 1a372b52-b32f-4b9a-ad44-d470ff96d7f4
+		summarizeBy: sum
+		sourceColumn: sortering
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ghg_dim_berekeningsmethode = m
+		mode: import
+		source =
+				let
+				    Bron = scope3_dimensies,
+				    dim_berekeningsmethode_Table = Bron{[Item="dim_berekeningsmethode",Kind="Table"]}[Data],
+				    #"Type gewijzigd" = Table.TransformColumnTypes(dim_berekeningsmethode_Table,{{"methode_id", type text}, {"methode_naam", type text}, {"methode_naam_ghg", type text}, {"methode_type", type text}, {"databron_type", type text}, {"datakwaliteit_rang", Int64.Type}, {"emissiefactorbron_standaard", type text}, {"omschrijving", type text}, {"sortering", Int64.Type}})
+				in
+				    #"Type gewijzigd"
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

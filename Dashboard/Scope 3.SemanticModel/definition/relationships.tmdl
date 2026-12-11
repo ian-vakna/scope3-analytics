@@ -1,0 +1,57 @@
+relationship AutoDetected_bef022dd-89d3-4d36-906f-548aadce75c1
+	fromColumn: wpm_fct_per_jaar.methode_id
+	toColumn: ghg_dim_berekeningsmethode.methode_id
+
+relationship AutoDetected_0aed8b54-ab1b-42bd-8e4f-ba4737d8099d
+	fromColumn: afval_fct_per_jaar.methode_id
+	toColumn: ghg_dim_berekeningsmethode.methode_id
+
+relationship AutoDetected_c6a491c7-3081-4792-b7fc-906ab35716e0
+	fromColumn: afval_fct_per_jaar.categorie_id
+	toColumn: ghg_dim_emissiecategorie.categorie_id
+
+relationship AutoDetected_a3abb125-b86d-4c30-9e7d-e287bdd8dfb1
+	fromColumn: wpm_fct_per_jaar.wpm_hoofdstuk
+	toColumn: wpm_dim_hoofdstukken.wpm_hoofdstuk
+
+relationship AutoDetected_1c99b19b-549c-4da7-8f85-d0075403b882
+	fromColumn: wpm_fct_per_jaar.wpm_vervoersmiddel
+	toColumn: wpm_dim_vervoersmiddelen.wpm_vervoersmiddel
+
+relationship AutoDetected_d788fd85-8e01-4eb3-86a4-9ac62333c3e8
+	fromColumn: afval_fct_per_jaar.factor_id
+	toColumn: afval_dim_factoren.factor_id
+
+relationship AutoDetected_8fdbf568-fdbb-4d83-980d-ef251fdf7d8a
+	fromColumn: spend_fct_dummy.categorie_id
+	toColumn: ghg_dim_emissiecategorie.categorie_id
+
+relationship a1547d49-1ae5-8f37-ff7b-72a9238e5a5a
+	fromColumn: spend_fct_dummy.methode_id_primair
+	toColumn: ghg_dim_berekeningsmethode.methode_id
+
+relationship 07dde2a1-a2f8-c9e8-f776-0fb5f388dddb
+	isActive: false
+	fromColumn: spend_fct_dummy.methode_id_secundair
+	toColumn: ghg_dim_berekeningsmethode.methode_id
+
+relationship 87a12109-ee31-e58b-6392-4d62a1ada034
+	fromColumn: spend_fct_dummy.'Boek.datum'
+	toColumn: _dim_kalender.Datum
+
+relationship AutoDetected_e064e43c-e994-434a-a595-cd08409490c9
+	fromColumn: wpm_fct_per_jaar.categorie_id
+	toColumn: ghg_dim_emissiecategorie.categorie_id
+
+relationship 57e9e16d-5ca6-46f9-b389-583415544af3
+	fromColumn: afval_fct_per_jaar.jaar
+	toColumn: _dim_kalender.Datum
+
+relationship 86ea79a1-c92f-cd6c-d311-01dc35142bee
+	fromColumn: wpm_fct_per_jaar.jaar
+	toColumn: _dim_kalender.Datum
+
+relationship ae22ada7-62d4-c185-5ff7-f94926827db8
+	fromColumn: spend_fct_dummy.exiobase_code_def
+	toColumn: ghg_dim_exiobase_factoren.exiobase_code
+

@@ -1,0 +1,65 @@
+expression map_pipeline_labels =
+		let
+		    Bron = scope3_dimensies,
+		    map_pipeline_labels_Sheet = Bron{[Item="map_pipeline_labels",Kind="Sheet"]}[Data],
+		    #"Type gewijzigd" = Table.TransformColumnTypes(map_pipeline_labels_Sheet,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}, {"Column6", type text}}),
+		    #"Headers met verhoogd niveau" = Table.PromoteHeaders(#"Type gewijzigd", [PromoteAllScalars=true]),
+		    #"Type gewijzigd1" = Table.TransformColumnTypes(#"Headers met verhoogd niveau",{{"ghg_categorie_def", type text}, {"methode_def", type text}, {"categorie_id", type text}, {"methode_id_primair", type text}, {"methode_id_secundair", type text}, {"opmerking", type text}})
+		in
+		    #"Type gewijzigd1"
+	lineageTag: cd8bb626-134e-4976-b610-c43f4d8e502a
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+
+expression Data =
+		let
+		    Bron = Folder.Files("C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data")
+		in
+		    Bron
+	lineageTag: cbc7373e-a5e4-49fc-8f8a-9c5f511278f3
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+
+expression scope3_dimensies =
+		let
+		    Bron = Data,
+		    #"C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\_scope3_dimensies xlsx" = Bron{[#"Folder Path"="C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\",Name="scope3_dimensies.xlsx"]}[Content],
+		    #"Geïmporteerde Excel-werkmap" = Excel.Workbook(#"C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\_scope3_dimensies xlsx")
+		in
+		    #"Geïmporteerde Excel-werkmap"
+	lineageTag: ba7d15e7-d9a5-4ccf-a2b4-adf379a42060
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+
+expression wpm_data =
+		let
+		    Bron = Data,
+		    #"C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\_wpm_per_jaar xlsx" = Bron{[#"Folder Path"="C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\",Name="wpm_per_jaar.xlsx"]}[Content],
+		    #"Geïmporteerde Excel-werkmap" = Excel.Workbook(#"C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\_wpm_per_jaar xlsx")
+		in
+		    #"Geïmporteerde Excel-werkmap"
+	lineageTag: 35991fc6-d6f7-40c3-acad-c920445607c9
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+
+expression afval_data =
+		let
+		    Bron = Data,
+		    #"C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\_afval xlsx" = Bron{[#"Folder Path"="C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\",Name="afval.xlsx"]}[Content],
+		    #"Geïmporteerde Excel-werkmap" = Excel.Workbook(#"C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\_afval xlsx")
+		in
+		    #"Geïmporteerde Excel-werkmap"
+	lineageTag: 42f734aa-1192-4ec7-b4a3-c3b9568d904f
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

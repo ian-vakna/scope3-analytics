@@ -1,0 +1,93 @@
+table afval_dim_factoren
+	lineageTag: 453435f3-db87-48b4-ad28-d1a97a6fec59
+
+	column factor_id
+		dataType: string
+		lineageTag: 32cbdae4-2d2c-43cf-896e-b5d35645e50b
+		summarizeBy: none
+		sourceColumn: factor_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column factor_naam
+		dataType: string
+		lineageTag: 71572bb9-ad0b-461c-93fb-46d81692add8
+		summarizeBy: none
+		sourceColumn: factor_naam
+
+		annotation SummarizationSetBy = Automatic
+
+	column verwerkingsroute
+		dataType: string
+		lineageTag: 26c5c1e7-af01-4b8f-9ca8-6dbdc2ed4e66
+		summarizeBy: none
+		sourceColumn: verwerkingsroute
+
+		annotation SummarizationSetBy = Automatic
+
+	column ef_ghg_kg_per_ton
+		dataType: int64
+		formatString: 0
+		lineageTag: f010539b-ed97-4b53-8e79-6099b994d284
+		summarizeBy: none
+		sourceColumn: ef_ghg_kg_per_ton
+
+		annotation SummarizationSetBy = Automatic
+
+	column ef_incl_verbranding_kg_per_ton
+		dataType: int64
+		formatString: 0
+		lineageTag: 40ac7edb-a1a6-4c93-86c0-6761698f72ff
+		summarizeBy: none
+		sourceColumn: ef_incl_verbranding_kg_per_ton
+
+		annotation SummarizationSetBy = Automatic
+
+	column ef_volledige_keten_kg_per_ton
+		dataType: int64
+		formatString: 0
+		lineageTag: b12b8222-db8a-45bc-ae94-db30aede8c0f
+		summarizeBy: none
+		sourceColumn: ef_volledige_keten_kg_per_ton
+
+		annotation SummarizationSetBy = Automatic
+
+	column vermeden_kg_per_ton_info
+		dataType: int64
+		formatString: 0
+		lineageTag: a085cbdc-3322-4404-bf8d-3809bb8cd38a
+		summarizeBy: none
+		sourceColumn: vermeden_kg_per_ton_info
+
+		annotation SummarizationSetBy = Automatic
+
+	column bron
+		dataType: string
+		lineageTag: 5e5b1916-ad87-4edc-89c7-dd0bee3602f7
+		summarizeBy: none
+		sourceColumn: bron
+
+		annotation SummarizationSetBy = Automatic
+
+	column opmerking
+		dataType: string
+		lineageTag: af646873-9433-40d7-8bd8-59ba2ab2155e
+		summarizeBy: none
+		sourceColumn: opmerking
+
+		annotation SummarizationSetBy = Automatic
+
+	partition afval_dim_factoren = m
+		mode: import
+		source =
+				let
+				    Bron = afval_data,
+				    dim_afval_factor_Table = Bron{[Item="dim_afval_factor",Kind="Table"]}[Data],
+				    #"Type gewijzigd" = Table.TransformColumnTypes(dim_afval_factor_Table,{{"factor_id", type text}, {"factor_naam", type text}, {"verwerkingsroute", type text}, {"ef_ghg_kg_per_ton", Int64.Type}, {"ef_incl_verbranding_kg_per_ton", Int64.Type}, {"ef_volledige_keten_kg_per_ton", Int64.Type}, {"vermeden_kg_per_ton_info", Int64.Type}, {"bron", type text}, {"opmerking", type text}})
+				in
+				    #"Type gewijzigd"
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

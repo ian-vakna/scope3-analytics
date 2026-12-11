@@ -1,0 +1,139 @@
+table afval_fct_per_jaar
+	lineageTag: 5e393ca4-4f00-459a-9324-d6d7bc4e9510
+
+	column jaar
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9c7ba3db-8df0-465b-b085-f024221699f6
+		summarizeBy: none
+		sourceColumn: jaar
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column bronrij
+		dataType: int64
+		formatString: 0
+		lineageTag: db21c0a5-65b7-4230-b2d6-1aa0ecb058b0
+		summarizeBy: sum
+		sourceColumn: bronrij
+
+		annotation SummarizationSetBy = Automatic
+
+	column hoofdgroep
+		dataType: string
+		lineageTag: d139af6b-72e8-4d14-bec9-bb4932823399
+		summarizeBy: none
+		sourceColumn: hoofdgroep
+
+		annotation SummarizationSetBy = Automatic
+
+	column afvalverwerker
+		dataType: string
+		lineageTag: 3dd00a9d-33d2-4619-b40a-b484af27b847
+		summarizeBy: none
+		sourceColumn: afvalverwerker
+
+		annotation SummarizationSetBy = Automatic
+
+	column afvalstroom
+		dataType: string
+		lineageTag: aa7ff8e6-eb47-413c-a0e5-30ee2532eb7c
+		summarizeBy: none
+		sourceColumn: afvalstroom
+
+		annotation SummarizationSetBy = Automatic
+
+	column locatie
+		dataType: string
+		lineageTag: f805a845-f2a5-40e5-a7c0-5bb6ce02027a
+		summarizeBy: none
+		sourceColumn: locatie
+
+		annotation SummarizationSetBy = Automatic
+
+	column verwerkingswijze
+		dataType: string
+		lineageTag: c65e1d0a-2525-4160-9049-78f653e11fa6
+		summarizeBy: none
+		sourceColumn: verwerkingswijze
+
+		annotation SummarizationSetBy = Automatic
+
+	column gewicht_kg
+		dataType: int64
+		formatString: 0
+		lineageTag: a91589a2-f61c-4612-8cd8-592faeb3c5f9
+		summarizeBy: sum
+		sourceColumn: gewicht_kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column factor_id
+		dataType: string
+		lineageTag: b48adc3c-af93-422d-8c83-7e30ca562737
+		summarizeBy: none
+		sourceColumn: factor_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column categorie_id
+		dataType: string
+		lineageTag: dfa2fa34-ccae-494c-b918-eb1f596c56a4
+		summarizeBy: none
+		sourceColumn: categorie_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column methode_id
+		dataType: string
+		lineageTag: b02ae8ca-7590-4f85-94e5-f939b048c808
+		summarizeBy: none
+		sourceColumn: methode_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column opmerking
+		dataType: string
+		lineageTag: 3421cd32-9389-4a72-9aa6-9c1cd8738e83
+		summarizeBy: none
+		sourceColumn: opmerking
+
+		annotation SummarizationSetBy = Automatic
+
+	column emissie_ghg_kg_co2e
+		dataType: double
+		lineageTag: fea4b815-60ad-47f0-a3f6-1669dd7f74be
+		summarizeBy: sum
+		sourceColumn: emissie_ghg_kg_co2e
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column emissie_incl_verbranding_kg_co2e
+		dataType: double
+		lineageTag: 97124710-d5d9-4aab-8640-4504aecedd14
+		summarizeBy: sum
+		sourceColumn: emissie_incl_verbranding_kg_co2e
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition afval_fct_per_jaar = m
+		mode: import
+		source =
+				let
+				    Bron = afval_data,
+				    feit_afval_Table = Bron{[Item="feit_afval",Kind="Table"]}[Data],
+				    #"Type gewijzigd" = Table.TransformColumnTypes(feit_afval_Table,{{"jaar", Int64.Type}, {"bronrij", Int64.Type}, {"hoofdgroep", type text}, {"afvalverwerker", type text}, {"afvalstroom", type text}, {"locatie", type text}, {"verwerkingswijze", type text}, {"gewicht_kg", Int64.Type}, {"factor_id", type text}, {"categorie_id", type text}, {"methode_id", type text}, {"opmerking", type text}, {"emissie_ghg_kg_co2e", type number}, {"emissie_incl_verbranding_kg_co2e", type number}}),
+				    jaar = Table.TransformColumns(#"Type gewijzigd", {{"jaar", each #date(_, 1, 1), type date}})
+				in
+				    jaar
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

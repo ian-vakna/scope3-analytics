@@ -1,0 +1,215 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "mob_kpi",
+  "position": {
+    "x": 24,
+    "y": 140,
+    "z": 2000,
+    "height": 170,
+    "width": 1872,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Emissie WPM (t CO2e)"
+                }
+              },
+              "queryRef": "_Claude.Emissie WPM (t CO2e)",
+              "nativeQueryRef": "Emissie WPM (t CO2e)",
+              "displayName": "Mobiliteit (t CO₂)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Aandeel fossiele auto %"
+                }
+              },
+              "queryRef": "_Claude.Aandeel fossiele auto %",
+              "nativeQueryRef": "Aandeel fossiele auto %",
+              "displayName": "Daarvan fossiele auto"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Besparing 10% auto-km naar OV (t CO2)"
+                }
+              },
+              "queryRef": "_Claude.Besparing 10% auto-km naar OV (t CO2)",
+              "nativeQueryRef": "Besparing 10% auto-km naar OV (t CO2)",
+              "displayName": "10% auto-km naar OV (t CO₂)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Emissie afval (t CO2e)"
+                }
+              },
+              "queryRef": "_Claude.Emissie afval (t CO2e)",
+              "nativeQueryRef": "Emissie afval (t CO2e)",
+              "displayName": "Afval (t CO₂e)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Aandeel verbranding %"
+                }
+              },
+              "queryRef": "_Claude.Aandeel verbranding %",
+              "nativeQueryRef": "Aandeel verbranding %",
+              "displayName": "Afval verbrand (gewicht)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Besparing 25% verbranding naar recycling (t CO2e)"
+                }
+              },
+              "queryRef": "_Claude.Besparing 25% verbranding naar recycling (t CO2e)",
+              "nativeQueryRef": "Besparing 25% verbranding naar recycling (t CO2e)",
+              "displayName": "25% minder verbranden (t CO₂e)"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "28D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reductiepotentieel: wat levert een maatregel op?'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Subtitel mobiliteit"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

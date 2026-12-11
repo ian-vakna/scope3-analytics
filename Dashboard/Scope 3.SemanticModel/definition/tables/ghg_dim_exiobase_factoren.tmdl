@@ -1,0 +1,140 @@
+table ghg_dim_exiobase_factoren
+	lineageTag: cf39083f-640d-4e4f-adf6-e102593dbeec
+
+	column exiobase_code
+		dataType: string
+		lineageTag: 2e00eb4e-86c0-4de5-890d-d4cc8f5e2a79
+		summarizeBy: none
+		sourceColumn: exiobase_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column exiobase_product
+		dataType: string
+		lineageTag: bfc5b054-4aea-4efd-963f-f69bb13fae8d
+		summarizeBy: none
+		sourceColumn: exiobase_product
+
+		annotation SummarizationSetBy = Automatic
+
+	column ef_kg_co2e_per_eur
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 6ea491a8-b765-4b00-8fef-63318277284e
+		summarizeBy: none
+		sourceColumn: ef_kg_co2e_per_eur
+
+		annotation SummarizationSetBy = Automatic
+
+	column variant
+		dataType: string
+		lineageTag: ee168471-80d1-4907-98b9-9bd8728e92ec
+		summarizeBy: none
+		sourceColumn: variant
+
+		annotation SummarizationSetBy = Automatic
+
+	column ef_mix_zorg_NL
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 3a512c6d-4c76-4fac-b1bd-fdb711e9fd3c
+		summarizeBy: none
+		sourceColumn: ef_mix_zorg_NL
+
+		annotation SummarizationSetBy = Automatic
+
+	column ef_mix_NL_totaal
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 0324b565-3876-4ee9-98ae-d79b994e13be
+		summarizeBy: none
+		sourceColumn: ef_mix_NL_totaal
+
+		annotation SummarizationSetBy = Automatic
+
+	column ef_alleen_NL
+		dataType: double
+		formatString: 0.0000
+		lineageTag: bbd00773-769e-44a1-a20b-69ed642f4e51
+		summarizeBy: none
+		sourceColumn: ef_alleen_NL
+
+		annotation SummarizationSetBy = Automatic
+
+	column inkoop_zorg_NL_meur
+		dataType: double
+		lineageTag: fdda7590-0873-40f3-8864-0655f94d8fd0
+		summarizeBy: none
+		sourceColumn: inkoop_zorg_NL_meur
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column methode_koppeling
+		dataType: string
+		lineageTag: 10f59502-4a43-40b1-8db3-e936348672a4
+		summarizeBy: none
+		sourceColumn: methode_koppeling
+
+		annotation SummarizationSetBy = Automatic
+
+	column onderbouwing
+		dataType: string
+		lineageTag: 72f048b3-e814-4678-b8d9-1755b1a5a064
+		summarizeBy: none
+		sourceColumn: onderbouwing
+
+		annotation SummarizationSetBy = Automatic
+
+	column zekerheid
+		dataType: string
+		lineageTag: 0ed19b93-9bfb-46a4-a736-c68910ff0b8c
+		summarizeBy: none
+		sourceColumn: zekerheid
+
+		annotation SummarizationSetBy = Automatic
+
+	column bron
+		dataType: string
+		lineageTag: 569f8c69-6eb7-4782-a293-2e2f6d2d4e78
+		summarizeBy: none
+		sourceColumn: bron
+
+		annotation SummarizationSetBy = Automatic
+
+	column datum
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 598fb6d8-b6b5-4781-8227-89fdcf3bafda
+		summarizeBy: none
+		sourceColumn: datum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column beoordeeld_door
+		dataType: string
+		lineageTag: c4ef35f2-9cc7-4c61-ba0e-690e763fa42d
+		summarizeBy: none
+		sourceColumn: beoordeeld_door
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ghg_dim_exiobase_factoren = m
+		mode: import
+		source =
+				let
+				    Bron = Data,
+				    #"C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\_emissiefactoren_exiobase csv" = Bron{[#"Folder Path"="C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\",Name="emissiefactoren_exiobase.csv"]}[Content],
+				    #"CSV-bestand geïmporteerd" = Csv.Document(#"C:\Users\ian_a\Projects\UMCG-scope3\Dashboard\Data\_emissiefactoren_exiobase csv",[Delimiter=";", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Headers met verhoogd niveau" = Table.PromoteHeaders(#"CSV-bestand geïmporteerd", [PromoteAllScalars=true]),
+				    #"Type gewijzigd" = Table.TransformColumnTypes(#"Headers met verhoogd niveau",{{"exiobase_code", type text}, {"exiobase_product", type text}, {"ef_kg_co2e_per_eur", type number}, {"variant", type text}, {"ef_mix_zorg_NL", type number}, {"ef_mix_NL_totaal", type number}, {"ef_alleen_NL", type number}, {"inkoop_zorg_NL_meur", type number}, {"methode_koppeling", type text}, {"onderbouwing", type text}, {"zekerheid", type text}, {"bron", type text}, {"datum", type date}, {"beoordeeld_door", type text}}, "en-US")
+				in
+				    #"Type gewijzigd"
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,291 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "mdk_methode_tabel",
+  "position": {
+    "x": 900,
+    "y": 326,
+    "z": 4000,
+    "height": 370,
+    "width": 996,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ghg_dim_emissiecategorie"
+                    }
+                  },
+                  "Property": "categorie_label"
+                }
+              },
+              "queryRef": "ghg_dim_emissiecategorie.categorie_label",
+              "nativeQueryRef": "categorie_label",
+              "displayName": "Categorie"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ghg_dim_berekeningsmethode"
+                    }
+                  },
+                  "Property": "methode_naam"
+                }
+              },
+              "queryRef": "ghg_dim_berekeningsmethode.methode_naam",
+              "nativeQueryRef": "methode_naam",
+              "displayName": "Methode"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ghg_dim_berekeningsmethode"
+                    }
+                  },
+                  "Property": "emissiefactorbron_standaard"
+                }
+              },
+              "queryRef": "ghg_dim_berekeningsmethode.emissiefactorbron_standaard",
+              "nativeQueryRef": "emissiefactorbron_standaard",
+              "displayName": "Emissiefactorbron"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ghg_dim_berekeningsmethode"
+                    }
+                  },
+                  "Property": "datakwaliteit_rang"
+                }
+              },
+              "queryRef": "ghg_dim_berekeningsmethode.datakwaliteit_rang",
+              "nativeQueryRef": "datakwaliteit_rang",
+              "displayName": "Kwaliteit (1-4)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Emissie scope 3 (t CO2e)"
+                }
+              },
+              "queryRef": "_Claude.Emissie scope 3 (t CO2e)",
+              "nativeQueryRef": "Emissie scope 3 (t CO2e)",
+              "displayName": "t CO₂e"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ghg_dim_emissiecategorie"
+                  }
+                },
+                "Property": "categorie_label"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Methode en emissiefactorbron per categorie'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verplichte toelichting op methoden en bronnen (GHG 11.1) · ton CO₂e'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f_mdk_tabel_scope3",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ghg_dim_emissiecategorie"
+              }
+            },
+            "Property": "scope_naam"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "c",
+              "Entity": "ghg_dim_emissiecategorie",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "c"
+                          }
+                        },
+                        "Property": "scope_naam"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Scope 3'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      }
+    ]
+  }
+}
