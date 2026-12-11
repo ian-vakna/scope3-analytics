@@ -1,0 +1,29 @@
+model Model
+	culture: nl-NL
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: nl-NL
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["spend_fct_dummy","ghg_dim_berekeningsmethode","ghg_dim_emissiecategorie","wpm_dim_hoofdstukken","wpm_fct_per_jaar","wpm_dim_vervoersmiddelen","afval_fct_per_jaar","afval_dim_factoren","_dim_kalender","map_pipeline_labels","ghg_dim_exiobase_factoren","Data","scope3_dimensies","wpm_data","afval_data"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table spend_fct_dummy
+ref table ghg_dim_berekeningsmethode
+ref table ghg_dim_emissiecategorie
+ref table wpm_dim_hoofdstukken
+ref table wpm_fct_per_jaar
+ref table wpm_dim_vervoersmiddelen
+ref table afval_fct_per_jaar
+ref table afval_dim_factoren
+ref table _dim_kalender
+ref table ghg_dim_exiobase_factoren
+ref table _Claude
+
+ref cultureInfo nl-NL
+

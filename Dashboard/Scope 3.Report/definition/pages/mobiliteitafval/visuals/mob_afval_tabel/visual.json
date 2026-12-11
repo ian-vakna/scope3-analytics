@@ -1,0 +1,232 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "mob_afval_tabel",
+  "position": {
+    "x": 940,
+    "y": 707,
+    "z": 6000,
+    "height": 349,
+    "width": 956,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "afval_fct_per_jaar"
+                    }
+                  },
+                  "Property": "hoofdgroep"
+                }
+              },
+              "queryRef": "afval_fct_per_jaar.hoofdgroep",
+              "nativeQueryRef": "hoofdgroep",
+              "displayName": "Afvalstroom"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "afval_fct_per_jaar"
+                    }
+                  },
+                  "Property": "verwerkingswijze"
+                }
+              },
+              "queryRef": "afval_fct_per_jaar.verwerkingswijze",
+              "nativeQueryRef": "verwerkingswijze",
+              "displayName": "Verwerking"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Gewicht afval (t)"
+                }
+              },
+              "queryRef": "_Claude.Gewicht afval (t)",
+              "nativeQueryRef": "Gewicht afval (t)",
+              "displayName": "Gewicht (t)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Emissie afval (t CO2e)"
+                }
+              },
+              "queryRef": "_Claude.Emissie afval (t CO2e)",
+              "nativeQueryRef": "Emissie afval (t CO2e)",
+              "displayName": "t CO₂e"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Claude"
+                    }
+                  },
+                  "Property": "Intensiteit afval (kg CO2e per kg)"
+                }
+              },
+              "queryRef": "_Claude.Intensiteit afval (kg CO2e per kg)",
+              "nativeQueryRef": "Intensiteit afval (kg CO2e per kg)",
+              "displayName": "kg CO₂e per kg"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Claude"
+                  }
+                },
+                "Property": "Emissie afval (t CO2e)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {},
+          "selector": {
+            "metadata": "_Claude.Emissie afval (t CO2e)"
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Per afvalstroom: gewicht en emissie per kilo'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gewicht in ton, emissie in ton CO₂e · actie: verbrande stromen beter scheiden'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

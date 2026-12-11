@@ -1,0 +1,45 @@
+table wpm_dim_vervoersmiddelen
+	lineageTag: 141426db-51a7-4714-a5bc-cef744772ddd
+
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: af0da2a4-2b93-45cf-bc7d-203aba39e203
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column wpm_vervoersmiddel
+		dataType: string
+		lineageTag: efeaff8b-d6b1-440e-be70-9ae1189e65d9
+		summarizeBy: none
+		sourceColumn: wpm_vervoersmiddel
+
+		annotation SummarizationSetBy = Automatic
+
+	column kg_co2_factor
+		dataType: double
+		lineageTag: ad77a271-f442-4645-9921-ffa28fefe84c
+		summarizeBy: none
+		sourceColumn: kg_co2_factor
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition wpm_dim_vervoersmiddelen = m
+		mode: import
+		source =
+				let
+				    Bron = wpm_data,
+				    wpm_vervoersmiddelen_Sheet = Bron{[Item="wpm_vervoersmiddelen",Kind="Sheet"]}[Data],
+				    #"Headers met verhoogd niveau" = Table.PromoteHeaders(wpm_vervoersmiddelen_Sheet, [PromoteAllScalars=true]),
+				    #"Type gewijzigd" = Table.TransformColumnTypes(#"Headers met verhoogd niveau",{{"id", Int64.Type}, {"wpm_vervoersmiddel", type text}, {"kg_co2_factor", type number}})
+				in
+				    #"Type gewijzigd"
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

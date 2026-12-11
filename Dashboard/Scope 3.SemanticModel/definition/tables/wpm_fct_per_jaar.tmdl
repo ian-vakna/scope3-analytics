@@ -1,0 +1,96 @@
+table wpm_fct_per_jaar
+	lineageTag: a65326c9-3e73-4b16-8a87-37092bc29ec6
+
+	column methode_id
+		dataType: string
+		lineageTag: acc7a6fc-f0b3-46b8-b51d-19cb268cb8ae
+		summarizeBy: none
+		sourceColumn: methode_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column wpm_hoofdstuk
+		dataType: string
+		lineageTag: c6f5820d-116b-4d71-843b-917e9f23fe06
+		summarizeBy: none
+		sourceColumn: wpm_hoofdstuk
+
+		annotation SummarizationSetBy = Automatic
+
+	column wpm_vervoersmiddel
+		dataType: string
+		lineageTag: 774a0ee8-db9c-44f5-bc4d-bc82fe683651
+		summarizeBy: none
+		sourceColumn: wpm_vervoersmiddel
+
+		annotation SummarizationSetBy = Automatic
+
+	column km
+		dataType: int64
+		formatString: 0
+		lineageTag: 4aef9f88-8ca2-4eb3-9833-d1460442f2d7
+		summarizeBy: sum
+		sourceColumn: km
+
+		annotation SummarizationSetBy = Automatic
+
+	column methode
+		dataType: string
+		lineageTag: 177af49e-3ac4-475e-909a-218ea24bfade
+		summarizeBy: none
+		sourceColumn: methode
+
+		annotation SummarizationSetBy = Automatic
+
+	column kg_co2
+		dataType: int64
+		formatString: 0
+		lineageTag: fe32281b-6c5d-4f7e-b88c-98cbf071174f
+		summarizeBy: sum
+		sourceColumn: kg_co2
+
+		annotation SummarizationSetBy = Automatic
+
+	column jaar
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: cb1612bc-4786-422d-8ffc-14a4b857a4f3
+		summarizeBy: none
+		sourceColumn: jaar
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Opmerking
+		dataType: string
+		lineageTag: 2fe28cc1-c8de-47f4-a5e4-5d2233ee206c
+		summarizeBy: none
+		sourceColumn: Opmerking
+
+		annotation SummarizationSetBy = Automatic
+
+	column categorie_id
+		dataType: string
+		lineageTag: 1a72c9a8-e893-4340-b48e-31eba378bd3d
+		summarizeBy: none
+		sourceColumn: categorie_id
+
+		annotation SummarizationSetBy = Automatic
+
+	partition wpm_fct_per_jaar = m
+		mode: import
+		source =
+				let
+				    Bron = wpm_data,
+				    wpm_per_jaar_Sheet = Bron{[Item="wpm_per_jaar",Kind="Sheet"]}[Data],
+				    #"Headers met verhoogd niveau" = Table.PromoteHeaders(wpm_per_jaar_Sheet, [PromoteAllScalars=true]),
+				    #"Type gewijzigd" = Table.TransformColumnTypes(#"Headers met verhoogd niveau",{{"methode_id", type text}, {"wpm_hoofdstuk", type text}, {"wpm_vervoersmiddel", type text}, {"km", Int64.Type}, {"methode", type text}, {"kg_co2", Int64.Type}, {"jaar", Int64.Type}, {"Opmerking", type text}, {"categorie_id", type text}}),
+				    jaar = Table.TransformColumns(#"Type gewijzigd", {{"jaar", each #date(_, 1, 1), type date}})
+				in
+				    jaar
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

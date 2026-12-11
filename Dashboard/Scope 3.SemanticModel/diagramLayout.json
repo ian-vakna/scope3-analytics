@@ -1,0 +1,174 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1306.7526887307818,
+            "y": 542.62693184927616
+          },
+          "nodeIndex": "afval_dim_factoren",
+          "nodeLineageTag": "453435f3-db87-48b4-ad28-d1a97a6fec59",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 296
+        },
+        {
+          "location": {
+            "x": 825.85454778613121,
+            "y": 413.33124101345442
+          },
+          "nodeIndex": "afval_fct_per_jaar",
+          "nodeLineageTag": "5e393ca4-4f00-459a-9324-d6d7bc4e9510",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 219.18690859183636,
+            "y": 394.67718119829715
+          },
+          "nodeIndex": "ghg_dim_berekeningsmethode",
+          "nodeLineageTag": "7cb4e1f7-e1a4-4cb7-95fc-d63ae18d68fa",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 296
+        },
+        {
+          "location": {
+            "x": 1562.8278134537579,
+            "y": 273.46680168160043
+          },
+          "nodeIndex": "ghg_dim_emissiecategorie",
+          "nodeLineageTag": "2d7d1262-800d-4639-9921-e65600482383",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 300
+        },
+        {
+          "location": {
+            "x": 897.85000942364832,
+            "y": 80.523689306836445
+          },
+          "nodeIndex": "spend_fct_dummy",
+          "nodeLineageTag": "1f5be81a-0ca4-41e0-9e0a-5b222b8b5250",
+          "size": {
+            "height": 200,
+            "width": 262
+          },
+          "zIndex": 0,
+          "expandedHeight": 300
+        },
+        {
+          "location": {
+            "x": 1130.9585239322328,
+            "y": 1101.0706516422865
+          },
+          "nodeIndex": "wpm_dim_hoofdstukken",
+          "nodeLineageTag": "e4133237-cf29-4819-95ef-51d1ec7548cc",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 128
+        },
+        {
+          "location": {
+            "x": 510.8029120169216,
+            "y": 1159.653104401938
+          },
+          "nodeIndex": "wpm_dim_vervoersmiddelen",
+          "nodeLineageTag": "141426db-51a7-4714-a5bc-cef744772ddd",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 152
+        },
+        {
+          "location": {
+            "x": 785.28946054250878,
+            "y": 830.8201583367894
+          },
+          "nodeIndex": "wpm_fct_per_jaar",
+          "nodeLineageTag": "a65326c9-3e73-4b16-8a87-37092bc29ec6",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 272
+        },
+        {
+          "location": {
+            "x": 547.4119932209851,
+            "y": 250.5994477324902
+          },
+          "nodeIndex": "_dim_kalender",
+          "nodeLineageTag": "ae40c841-cf2f-4acb-a4b7-d3ccf07540d6",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 300
+        },
+        {
+          "location": {
+            "x": 1273.8982849049589,
+            "y": 0
+          },
+          "nodeIndex": "ghg_dim_exiobase_factoren",
+          "nodeLineageTag": "cf39083f-640d-4e4f-adf6-e102593dbeec",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 300
+        },
+        {
+          "location": {
+            "x": 1607.7787056628586,
+            "y": 859.37369794428844
+          },
+          "nodeIndex": "_Claude",
+          "nodeLineageTag": "770a04c2-933f-4dcd-b7c9-e86ade9d9d41",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Alle tabellen",
+      "zoomValue": 50.346892102823162,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Alle tabellen",
+  "defaultDiagram": "Alle tabellen"
+}

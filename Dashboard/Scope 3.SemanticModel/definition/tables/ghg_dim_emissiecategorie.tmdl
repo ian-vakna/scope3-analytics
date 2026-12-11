@@ -1,0 +1,109 @@
+table ghg_dim_emissiecategorie
+	lineageTag: 2d7d1262-800d-4639-9921-e65600482383
+
+	column categorie_id
+		dataType: string
+		lineageTag: 714fabbf-1d40-42dc-9869-16420371d447
+		summarizeBy: none
+		sourceColumn: categorie_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column scope_nr
+		dataType: int64
+		formatString: 0
+		lineageTag: 731ed2a7-d308-491b-ba51-7b6f3b7e3b20
+		summarizeBy: sum
+		sourceColumn: scope_nr
+
+		annotation SummarizationSetBy = Automatic
+
+	column scope_naam
+		dataType: string
+		lineageTag: 8a8c459a-fd39-48b2-a179-6279feeda0ee
+		summarizeBy: none
+		sourceColumn: scope_naam
+
+		annotation SummarizationSetBy = Automatic
+
+	column scope_omschrijving
+		dataType: string
+		lineageTag: 0d0c7e19-d67a-48ab-a893-d855902cfef7
+		summarizeBy: none
+		sourceColumn: scope_omschrijving
+
+		annotation SummarizationSetBy = Automatic
+
+	column categorie_nr
+		dataType: int64
+		formatString: 0
+		lineageTag: 98887fcd-3e45-42f4-813b-70b8a62cbe7a
+		summarizeBy: sum
+		sourceColumn: categorie_nr
+
+		annotation SummarizationSetBy = Automatic
+
+	column categorie_naam
+		dataType: string
+		lineageTag: 1c20d822-2ec5-48ce-917b-d8c9ccf254b3
+		summarizeBy: none
+		sourceColumn: categorie_naam
+
+		annotation SummarizationSetBy = Automatic
+
+	column categorie_label
+		dataType: string
+		lineageTag: 1048fa08-8ae8-4a45-998d-77934174c40a
+		summarizeBy: none
+		sourceColumn: categorie_label
+		sortByColumn: sortering
+
+		annotation SummarizationSetBy = Automatic
+
+	column ketenrichting
+		dataType: string
+		lineageTag: 1eeae782-0b95-477c-86e2-11ffb272c694
+		summarizeBy: none
+		sourceColumn: ketenrichting
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_relevant
+		dataType: string
+		lineageTag: 30223bb9-002d-47ee-b0fa-5da0db0af644
+		summarizeBy: none
+		sourceColumn: is_relevant
+
+		annotation SummarizationSetBy = Automatic
+
+	column onderbouwing_relevantie
+		dataType: string
+		lineageTag: 872caef4-3215-4bb2-81eb-2b8f94ebc243
+		summarizeBy: none
+		sourceColumn: onderbouwing_relevantie
+
+		annotation SummarizationSetBy = Automatic
+
+	column sortering
+		dataType: int64
+		formatString: 0
+		lineageTag: 998abbb3-1912-478f-bc72-d376eb627720
+		summarizeBy: sum
+		sourceColumn: sortering
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ghg_dim_emissiecategorie = m
+		mode: import
+		source =
+				let
+				    Bron = scope3_dimensies,
+				    dim_emissiecategorie_Table = Bron{[Item="dim_emissiecategorie",Kind="Table"]}[Data],
+				    #"Type gewijzigd" = Table.TransformColumnTypes(dim_emissiecategorie_Table,{{"categorie_id", type text}, {"scope_nr", Int64.Type}, {"scope_naam", type text}, {"scope_omschrijving", type text}, {"categorie_nr", Int64.Type}, {"categorie_naam", type text}, {"categorie_label", type text}, {"ketenrichting", type text}, {"is_relevant", type text}, {"onderbouwing_relevantie", type text}, {"sortering", Int64.Type}})
+				in
+				    #"Type gewijzigd"
+
+	annotation PBI_NavigationStepName = Navigatie
+
+	annotation PBI_ResultType = Table
+

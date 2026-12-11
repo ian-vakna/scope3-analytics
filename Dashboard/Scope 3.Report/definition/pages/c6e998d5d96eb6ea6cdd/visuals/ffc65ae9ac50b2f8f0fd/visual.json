@@ -1,0 +1,279 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "ffc65ae9ac50b2f8f0fd",
+  "position": {
+    "x": 49.389067524115752,
+    "y": 20.064308681672024,
+    "z": 0,
+    "height": 998.58520900321537,
+    "width": 1835.112540192926,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "AOC"
+                }
+              },
+              "queryRef": "spend_fct_dummy.AOC",
+              "nativeQueryRef": "AOC"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "AOC Omschrijving"
+                }
+              },
+              "queryRef": "spend_fct_dummy.AOC Omschrijving",
+              "nativeQueryRef": "AOC Omschrijving"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "Artikel"
+                }
+              },
+              "queryRef": "spend_fct_dummy.Artikel",
+              "nativeQueryRef": "Artikel"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "Artikelomschrijving"
+                }
+              },
+              "queryRef": "spend_fct_dummy.Artikelomschrijving",
+              "nativeQueryRef": "Artikelomschrijving"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "Artikelsoort"
+                }
+              },
+              "queryRef": "spend_fct_dummy.Artikelsoort",
+              "nativeQueryRef": "Artikelsoort"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "Kost.soort"
+                }
+              },
+              "queryRef": "spend_fct_dummy.Kost.soort",
+              "nativeQueryRef": "Kost.soort"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "Kostensoortomschr."
+                }
+              },
+              "queryRef": "spend_fct_dummy.Kostensoortomschr.",
+              "nativeQueryRef": "Kostensoortomschr."
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "Kpl of WBS"
+                }
+              },
+              "queryRef": "spend_fct_dummy.Kpl of WBS",
+              "nativeQueryRef": "Kpl of WBS"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "Kpl of WBS omschrijving"
+                }
+              },
+              "queryRef": "spend_fct_dummy.Kpl of WBS omschrijving",
+              "nativeQueryRef": "Kpl of WBS omschrijving"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "Kst categorie4"
+                }
+              },
+              "queryRef": "spend_fct_dummy.Kst categorie4",
+              "nativeQueryRef": "Kst categorie4"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "Kst categorie5"
+                }
+              },
+              "queryRef": "spend_fct_dummy.Kst categorie5",
+              "nativeQueryRef": "Kst categorie5"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "Kst categorie6"
+                }
+              },
+              "queryRef": "spend_fct_dummy.Kst categorie6",
+              "nativeQueryRef": "Kst categorie6"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "master_naam"
+                }
+              },
+              "queryRef": "spend_fct_dummy.master_naam",
+              "nativeQueryRef": "master_naam"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "UNSPSC"
+                }
+              },
+              "queryRef": "spend_fct_dummy.UNSPSC",
+              "nativeQueryRef": "UNSPSC"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "spend_fct_dummy"
+                    }
+                  },
+                  "Property": "UNSPSC description"
+                }
+              },
+              "queryRef": "spend_fct_dummy.UNSPSC description",
+              "nativeQueryRef": "UNSPSC description"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ghg_dim_exiobase_factoren"
+                    }
+                  },
+                  "Property": "exiobase_product"
+                }
+              },
+              "queryRef": "ghg_dim_exiobase_factoren.exiobase_product",
+              "nativeQueryRef": "exiobase_product"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "184.49522829544713D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "spend_fct_dummy.Artikelsoort"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
